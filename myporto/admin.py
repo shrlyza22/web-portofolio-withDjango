@@ -1,6 +1,5 @@
 from django.contrib import admin
-from .models import Skill, Project, Article
+from .models import Skill, Project
 
 admin.site.register(Skill)
 admin.site.register(Project)
-admin.site.register(Article)

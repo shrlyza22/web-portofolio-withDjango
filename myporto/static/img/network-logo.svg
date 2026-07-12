@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="40" height="40">
+  <defs>
+    <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#fb7185"/>
+    </linearGradient>
+    <style>
+      .logo-line { stroke: url(#logoGrad); stroke-width: 3; stroke-linecap: round; }
+      .logo-node { fill: url(#logoGrad); }
+      .logo-core { fill: #fb7185; animation: logoPulse 2.2s ease-in-out infinite; transform-origin: 50px 50px; }
+      @keyframes logoPulse {
+        0%, 100% { r: 8; opacity: 1; }
+        50% { r: 10; opacity: 0.75; }
+      }
+    </style>
+  </defs>
+
+  <g class="logo-line">
+    <line x1="50" y1="50" x2="18" y2="26"></line>
+    <line x1="50" y1="50" x2="82" y2="26"></line>
+    <line x1="50" y1="50" x2="18" y2="74"></line>
+    <line x1="50" y1="50" x2="82" y2="74"></line>
+  </g>
+
+  <circle class="logo-node" cx="18" cy="26" r="7"></circle>
+  <circle class="logo-node" cx="82" cy="26" r="7"></circle>
+  <circle class="logo-node" cx="18" cy="74" r="7"></circle>
+  <circle class="logo-node" cx="82" cy="74" r="7"></circle>
+  <circle class="logo-core" cx="50" cy="50" r="9"></circle>
+</svg>

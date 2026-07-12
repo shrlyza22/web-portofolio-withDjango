@@ -10,11 +10,11 @@
                 :class="shown ? 'opacity-100 scale-100' : 'opacity-0 scale-90'">
                 
                 <div class="mb-2">
-                    <h2 class="text-textMuted text-xl font-medium inline-block border-r-2 border-accent pr-1 animate-pulse" id="typewriter-text"></h2>
+                    <h2 class="text-textMuted text-xl font-mono font-medium inline-block border-r-2 border-accent pr-1 animate-pulse" id="typewriter-text"></h2>
                 </div>
-                
+
                 <div class="inline-block w-full" style="animation-duration: 3s;">
-                    <h1 class="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-bold text-textMain mb-4 flex flex-wrap justify-center md:justify-start gap-y-2" style="font-family: 'Dancing Script', cursive;">
+                    <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-tight text-textMain mb-4 flex flex-wrap justify-center md:justify-start gap-y-2">
                         <span class="flex">
                             <span class="falling-letter" style="animation-delay: 0.2s;">S</span>
                             <span class="falling-letter" style="animation-delay: 0.4s;">h</span>
@@ -33,11 +33,11 @@
                     </h1>
                 </div>
                 
-                <p class="text-lg sm:text-xl md:text-2xl text-textMuted mb-8 md:mb-10 text-center md:text-left px-4 md:px-0">
+                <p class="text-base sm:text-lg md:text-xl text-textMuted mb-8 md:mb-10 text-center md:text-left px-4 md:px-0 font-light leading-relaxed">
                     Seorang mahasiswa Teknologi Informasi dengan minat mendalam pada eksplorasi infrastruktur jaringan modern.<span class="text-accent font-semibold block sm:inline mt-2 sm:mt-0"> Berfokus pada inovasi dan implementasi Software-Defined Networking (SDN) serta ekosistem Cloud-Native.</span>
                 </p>
                 <div class="flex flex-col md:flex-row items-center md:items-start gap-6">
-                    <a href="#tentang" class="inline-block bg-accent hover:bg-pink-500 text-white font-bold py-3 px-10 rounded-full shadow-lg shadow-pink-300/50 transition duration-300 transform hover:scale-105">
+                    <a href="#tentang" class="inline-block bg-gradient-to-r from-indigo-600 via-purple-700 to-pink-600 hover:brightness-110 text-white font-semibold py-3.5 px-10 rounded-full shadow-lg shadow-indigo-500/20 transition duration-300 transform hover:scale-105">
                         Mulai Kenalan
                     </a>
                     <div class="flex gap-4 items-center md:h-12">
@@ -56,12 +56,38 @@
 
             <div class="flex justify-center md:justify-end transition-all duration-1000 delay-300 transform mt-12 md:mt-0"
                 :class="shown ? 'opacity-100 scale-100' : 'opacity-0 scale-90'">
-                <div class="relative w-full max-w-[16rem] sm:max-w-xs md:max-w-md aspect-square flex items-center justify-center p-4">
-                    <!-- Bingkai Cantik Animasi -->
-                    <div class="absolute inset-0 rounded-full border-[4px] sm:border-[6px] border-dashed border-pink-300 animate-[spin_15s_linear_infinite] opacity-60 z-0"></div>
-                    <div class="absolute inset-2 rounded-[40%_60%_70%_30%/40%_50%_60%_50%] border-[4px] sm:border-[6px] border-pink-200 animate-[spin_20s_linear_infinite_reverse] opacity-60 z-0"></div>
+                
+                <div class="relative w-full max-w-[18rem] sm:max-w-xs md:max-w-sm aspect-[4/5] flex flex-col bg-slate-900/90 rounded-xl overflow-hidden border border-slate-700/80 shadow-[0_20px_50px_rgba(129,140,248,0.15)] transition-all duration-300 hover:border-accent/50 hover:shadow-[0_20px_50px_rgba(129,140,248,0.25)] z-10">
+                    <!-- Terminal Header Bar -->
+                    <div class="flex items-center justify-between px-4 py-3 bg-slate-950 border-b border-slate-800/80 select-none">
+                        <div class="flex gap-2">
+                            <span class="w-3 h-3 rounded-full bg-[#FF5F56]"></span>
+                            <span class="w-3 h-3 rounded-full bg-[#FFBD2E]"></span>
+                            <span class="w-3 h-3 rounded-full bg-[#27C93F]"></span>
+                        </div>
+                        <span class="text-[10px] font-mono text-textMuted tracking-wider">pod/sheren-aulia</span>
+                        <div class="flex items-center gap-1.5 bg-emerald-500/10 text-emerald-400 text-[10px] font-mono font-bold px-2 py-0.5 rounded-full border border-emerald-500/20">
+                            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+                            RUNNING
+                        </div>
+                    </div>
                     
-                    <img src="{% static 'img/profile.jpg' %}" alt="Sheren Aulia" class="shape-blob w-full h-full object-cover relative z-10 border-4 border-white shadow-[0_0_30px_rgba(244,114,182,0.4)]">
+                    <!-- Photo Body -->
+                    <div class="relative flex-1 overflow-hidden group">
+                        <!-- Terminal scan lines effect overlay -->
+                        <div class="absolute inset-0 bg-gradient-to-b from-transparent via-slate-950/5 to-slate-950/20 pointer-events-none z-20"></div>
+                        <div class="absolute inset-0 opacity-[0.03] pointer-events-none z-20" style="background: linear-gradient(rgba(18, 24, 38, 0) 50%, rgba(34, 211, 238, 0.25) 50%), linear-gradient(90deg, rgba(18, 24, 38, 0) 50%, rgba(34, 211, 238, 0.25) 50%); background-size: 4px 4px;"></div>
+                        
+                        <img src="{% static 'img/profile.jpg' %}" alt="Sheren Aulia" class="w-full h-full object-cover transition-all duration-500 group-hover:scale-105 filter brightness-95 contrast-105">
+                        
+                        <!-- Technical Overlay/Grid Accents -->
+                        <div class="absolute bottom-3 left-3 z-20 font-mono text-[9px] text-accent/80 bg-slate-950/80 px-1.5 py-0.5 rounded backdrop-blur-sm border border-slate-800/80">
+                            LOC: IDN // IP: 10.244.0.5
+                        </div>
+                        <div class="absolute bottom-3 right-3 z-20 font-mono text-[9px] text-accent2/80 bg-slate-950/80 px-1.5 py-0.5 rounded backdrop-blur-sm border border-slate-800/80">
+                            PORT: 8000
+                        </div>
+                    </div>
                 </div>
             </div>
 

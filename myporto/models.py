@@ -15,12 +15,3 @@ class Project(models.Model):
     
     def __str__(self):
         return self.title
-
-class Article(models.Model):
-    title = models.CharField(max_length=200)
-    publisher = models.CharField(max_length=100)
-    link = models.URLField()
-    date_published = models.DateField(blank=True, null=True)
-
-    def __str__(self):
-        return self.title
