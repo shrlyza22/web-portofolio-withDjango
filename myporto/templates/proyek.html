@@ -6,14 +6,24 @@
                 <div class="w-16 h-1 bg-accent mx-auto rounded-full"></div>
             </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="flex flex-wrap justify-center gap-8">
                 
-                <!-- Project 1 (SDN, Ryu, Mininet) -->
-                <div class="glass-card rounded-2xl p-6 relative group hover:-translate-y-2 transition-transform duration-300" data-aos="fade-up" data-aos-delay="100">
-                    <!-- Kita akan menggunakan kombinasi logo atau logo Ryu asli. Silakan simpan logo ryu.png di folder img -->
+                <!-- Riset 5G-SDN (Open5GS, UERANSIM, OVS, Ryu) -->
+                <div class="w-full md:w-[calc((100%-4rem)/3)] glass-card rounded-2xl p-6 relative group hover:-translate-y-2 transition-transform duration-300" data-aos="fade-up" data-aos-delay="100">
+                    <div class="h-40 bg-accent/10 rounded-xl mb-6 flex items-center justify-center gap-6 overflow-hidden p-4">
+                        <svg class="h-20 w-20 text-accent group-hover:scale-110 transition-transform duration-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.9 16.1a10 10 0 0 1 0-14.2M7.8 13.2a6 6 0 0 1 0-8.4M16.2 4.8a6 6 0 0 1 0 8.4M19.1 1.9a10 10 0 0 1 0 14.2"/><circle cx="12" cy="9" r="2"/><path d="M12 11l-4 11M12 11l4 11M9.5 18h5"/></svg>
+                        <span class="text-4xl font-extrabold text-textMain">5G</span>
+                    </div>
+                    <span class="text-xs font-bold text-accent bg-accent/10 px-2 py-1 rounded-full mb-3 inline-block font-mono">Network/SDN</span>
+                    <h3 class="text-xl font-bold text-textMain mb-3">Riset 5G-SDN</h3>
+                    <p class="text-textMuted text-sm">Integrasi jaringan inti 5G Open5GS dan simulator UERANSIM di Docker dengan Open vSwitch (OVS) dan controller Ryu, dijalankan dalam satu VM.</p>
+                </div>
+
+                <!-- SDN, Ryu, Mininet -->
+                <div class="w-full md:w-[calc((100%-4rem)/3)] glass-card rounded-2xl p-6 relative group hover:-translate-y-2 transition-transform duration-300" data-aos="fade-up" data-aos-delay="200">
                     <div class="h-40 bg-accent/10 rounded-xl mb-6 flex flex-col items-center justify-center gap-2 overflow-hidden p-2">
-                        <img src="{% static 'img/ryu.png' %}" alt="Ryu Logo" class="h-14 w-auto group-hover:scale-110 transition-transform duration-300 object-contain" onerror="this.outerHTML='<span class=\'text-xs font-bold text-accent\'>[Silakan simpan ryu.png di folder img]</span>'">
-                        <img src="{% static 'img/mininet.png' %}" alt="Mininet Logo" class="h-10 w-auto group-hover:scale-110 transition-transform duration-300 object-contain" onerror="this.outerHTML='<span class=\'text-xs font-bold text-accent\'>[Silakan simpan mininet.png di folder img]</span>'">
+                        <img src="{% static 'img/ryu.png' %}" alt="Ryu Logo" class="h-14 w-auto group-hover:scale-110 transition-transform duration-300 object-contain">
+                        <img src="{% static 'img/mininet.png' %}" alt="Mininet Logo" class="h-10 w-auto group-hover:scale-110 transition-transform duration-300 object-contain">
                     </div>
                     <span class="text-xs font-bold text-accent bg-accent/10 px-2 py-1 rounded-full mb-3 inline-block font-mono">Network/SDN</span>
                     <h3 class="text-xl font-bold text-textMain mb-3">Implementasi SDN (Ryu & Mininet)</h3>
@@ -24,8 +34,19 @@
                     </a>
                 </div>
 
-                <!-- Project 2 (Django & Docker) -->
-                <div class="glass-card rounded-2xl p-6 relative group hover:-translate-y-2 transition-transform duration-300" data-aos="fade-up" data-aos-delay="200">
+                <!-- Penyiram Tanaman Otomatis (ESP32, Node-RED) -->
+                <div class="w-full md:w-[calc((100%-4rem)/3)] glass-card rounded-2xl p-6 relative group hover:-translate-y-2 transition-transform duration-300" data-aos="fade-up" data-aos-delay="300">
+                    <div class="h-40 bg-emerald-400/10 rounded-xl mb-6 flex items-center justify-center gap-6 overflow-hidden p-4">
+                        <img src="{% static 'img/espressif.svg' %}" alt="ESP32 (Espressif)" class="h-20 w-auto group-hover:scale-110 transition-transform duration-300">
+                        <img src="{% static 'img/nodered.svg' %}" alt="Node-RED" class="h-20 w-auto group-hover:scale-110 transition-transform duration-300">
+                    </div>
+                    <span class="text-xs font-bold text-emerald-400 bg-emerald-400/10 px-2 py-1 rounded-full mb-3 inline-block font-mono">IoT</span>
+                    <h3 class="text-xl font-bold text-textMain mb-3">Penyiram Tanaman Otomatis</h3>
+                    <p class="text-textMuted text-sm">Sistem penyiraman tanaman otomatis berbasis ESP32 yang dilengkapi dashboard Node-RED.</p>
+                </div>
+
+                <!-- Django & Docker -->
+                <div class="w-full md:w-[calc((100%-4rem)/3)] glass-card rounded-2xl p-6 relative group hover:-translate-y-2 transition-transform duration-300" data-aos="fade-up" data-aos-delay="100">
                     <div class="h-40 bg-cyan-400/10 rounded-xl mb-6 flex items-center justify-center gap-4 overflow-hidden p-4">
                         <i class="devicon-django-plain text-[80px] text-[#44b78b] drop-shadow-[0_0_12px_rgba(68,183,139,0.6)] transition-transform duration-300 group-hover:scale-110"></i>
                     </div>
@@ -37,8 +58,8 @@
                     </a>
                 </div>
 
-                <!-- Project 3 (Docker) -->
-                <div class="glass-card rounded-2xl p-6 relative group hover:-translate-y-2 transition-transform duration-300" data-aos="fade-up" data-aos-delay="300">
+                <!-- Docker -->
+                <div class="w-full md:w-[calc((100%-4rem)/3)] glass-card rounded-2xl p-6 relative group hover:-translate-y-2 transition-transform duration-300" data-aos="fade-up" data-aos-delay="200">
                     <div class="h-40 bg-accent2/10 rounded-xl mb-6 flex items-center justify-center overflow-hidden p-4">
                         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker Logo" class="h-24 w-auto group-hover:scale-110 transition-transform duration-300 drop-shadow-[0_0_12px_rgba(56,189,248,0.6)]">
                     </div>

@@ -6,12 +6,12 @@
         <h2 class="text-4xl font-bold text-textMain mb-2 font-display">Keahlian <span class="text-accent">Teknis</span></h2>
         <div class="w-16 h-1 bg-accent mx-auto rounded-full mb-12"></div>
 
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto px-4">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto px-4">
 
             <div class="bg-slate-900/60 backdrop-blur-lg border border-slate-700/50 rounded-3xl p-8 relative group hover:-translate-y-2 transition-all duration-300 shadow-lg hover:shadow-2xl border-t-4 border-t-accent flex flex-col items-center justify-center min-h-[200px]">
                 <h3 class="text-2xl font-bold text-textMain mb-8">Networking & SDN</h3>
 
-                <div class="flex justify-center items-center gap-6">
+                <div class="flex flex-wrap justify-center items-center gap-6">
                     <svg xmlns="http://www.w3.org/2000/svg" class="h-14 w-14 text-accent group-hover:scale-110 transition-transform duration-300 drop-shadow-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" title="Network Architecture">
                         <rect x="16" y="16" width="6" height="6" rx="1"></rect>
                         <rect x="2" y="16" width="6" height="6" rx="1"></rect>
@@ -27,7 +27,7 @@
             <div class="bg-slate-900/60 backdrop-blur-lg border border-slate-700/50 rounded-3xl p-8 relative group hover:-translate-y-2 transition-all duration-300 shadow-lg hover:shadow-2xl border-t-4 border-t-cyan-400 flex flex-col items-center justify-center min-h-[200px]">
                 <h3 class="text-2xl font-bold text-textMain mb-8">System & DevOps</h3>
                 
-                <div class="flex justify-center items-center gap-6">
+                <div class="flex flex-wrap justify-center items-center gap-6">
                     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ubuntu/ubuntu-original.svg" alt="Ubuntu Linux" class="h-14 w-auto group-hover:scale-110 transition-transform duration-300 drop-shadow-[0_0_8px_rgba(234,88,12,0.5)]" title="Ubuntu">
                     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker" class="h-14 w-auto group-hover:scale-110 transition-transform duration-300 drop-shadow-[0_0_8px_rgba(56,189,248,0.5)]" title="Docker">
                     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="VS Code" class="h-14 w-auto group-hover:scale-110 transition-transform duration-300 drop-shadow-[0_0_8px_rgba(37,99,235,0.4)]" title="VS Code">
@@ -38,11 +38,22 @@
             <div class="bg-slate-900/60 backdrop-blur-lg border border-slate-700/50 rounded-3xl p-8 relative group hover:-translate-y-2 transition-all duration-300 shadow-lg hover:shadow-2xl border-t-4 border-t-accent2 flex flex-col items-center justify-center min-h-[200px]">
                 <h3 class="text-2xl font-bold text-textMain mb-8">Programming & Backend</h3>
                 
-                <div class="flex justify-center items-center gap-6">
+                <div class="flex flex-wrap justify-center items-center gap-6">
                     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" class="h-14 w-auto group-hover:scale-110 transition-transform duration-300 drop-shadow-[0_0_8px_rgba(250,204,21,0.4)]" title="Python">
                     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original-wordmark.svg" alt="Go" class="h-14 w-auto group-hover:scale-110 transition-transform duration-300 drop-shadow-[0_0_8px_rgba(34,211,238,0.4)]" title="Go">
                     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" alt="C++" class="h-14 w-auto group-hover:scale-110 transition-transform duration-300 drop-shadow-[0_0_8px_rgba(37,99,235,0.4)]" title="C++">
                     <i class="devicon-django-plain text-[56px] text-[#44b78b] drop-shadow-[0_0_8px_rgba(68,183,139,0.5)] transition-transform duration-300 group-hover:scale-110" title="Django"></i>
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" alt="Laravel" class="h-14 w-auto group-hover:scale-110 transition-transform duration-300 drop-shadow-[0_0_8px_rgba(255,45,32,0.4)]" title="Laravel">
+                </div>
+            </div>
+
+            <div class="bg-slate-900/60 backdrop-blur-lg border border-slate-700/50 rounded-3xl p-8 relative group hover:-translate-y-2 transition-all duration-300 shadow-lg hover:shadow-2xl border-t-4 border-t-emerald-400 flex flex-col items-center justify-center min-h-[200px]">
+                <h3 class="text-2xl font-bold text-textMain mb-8">IoT & Embedded</h3>
+
+                <div class="flex flex-wrap justify-center items-center gap-6">
+                    <img src="{% static 'img/espressif.svg' %}" alt="ESP32" class="h-14 w-auto group-hover:scale-110 transition-transform duration-300 drop-shadow-[0_0_8px_rgba(231,53,44,0.4)]" title="ESP32">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-original.svg" alt="Arduino" class="h-14 w-auto group-hover:scale-110 transition-transform duration-300 drop-shadow-[0_0_8px_rgba(0,151,157,0.4)]" title="Arduino">
+                    <img src="{% static 'img/nodered.svg' %}" alt="Node-RED" class="h-14 w-auto group-hover:scale-110 transition-transform duration-300 drop-shadow-[0_0_8px_rgba(143,0,0,0.4)]" title="Node-RED">
                 </div>
             </div>
 
