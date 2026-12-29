@@ -79,7 +79,6 @@
             home: 'Halo, aku Ubu! Klik aku untuk lanjut ke bagian berikutnya.',
             tentang: 'Singkatnya, Sheren suka jaringan, SDN, dan cloud.',
             pendidikan: 'Sheren kuliah di Telkom University sejak 2024.',
-            pengalaman: 'Tahun 2025 belajar di NetSchool, tahun 2026 jadi pengajarnya!',
             keahlian: `Ada ${$$('.keping').length} keahlian. Pilih kategori, atau lempar-lempar saja.`,
             proyek: `Ada ${$$('.panel').length} proyek. Dompetku bisa langsung dicoba, dan tanamannya bisa disiram.`,
             kontak: 'Mau kolaborasi? Kirim email ke Sheren, ya.',

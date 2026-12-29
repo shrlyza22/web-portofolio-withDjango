@@ -33,7 +33,7 @@
 
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&family=Gabarito:wght@600..900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="static/style.css?v=13.0">
+    <link rel="stylesheet" href="static/style.css?v=14.0">
 
     <!-- Alpine.js untuk menu di HP -->
     <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
@@ -47,7 +47,6 @@
         <ul class="hidden lg:flex gap-8 text-base">
             <li><a href="#tentang" class="hover:text-ceri hover:underline underline-offset-8 decoration-2">Tentang</a></li>
             <li><a href="#pendidikan" class="hover:text-ceri hover:underline underline-offset-8 decoration-2">Pendidikan</a></li>
-            <li><a href="#pengalaman" class="hover:text-ceri hover:underline underline-offset-8 decoration-2">Pengalaman</a></li>
             <li><a href="#keahlian" class="hover:text-ceri hover:underline underline-offset-8 decoration-2">Keahlian</a></li>
             <li><a href="#proyek" class="hover:text-ceri hover:underline underline-offset-8 decoration-2">Proyek</a></li>
             <li><a href="#kontak" class="hover:text-ceri hover:underline underline-offset-8 decoration-2">Kontak</a></li>
@@ -65,7 +64,6 @@
     <ul x-show="open" x-cloak @click.outside="open = false" class="lg:hidden px-6 pb-6 text-lg">
         <li><a @click="open = false" href="#tentang" class="block py-2.5">Tentang</a></li>
         <li><a @click="open = false" href="#pendidikan" class="block py-2.5">Pendidikan</a></li>
-        <li><a @click="open = false" href="#pengalaman" class="block py-2.5">Pengalaman</a></li>
         <li><a @click="open = false" href="#keahlian" class="block py-2.5">Keahlian</a></li>
         <li><a @click="open = false" href="#proyek" class="block py-2.5">Proyek</a></li>
         <li><a @click="open = false" href="#kontak" class="block py-2.5">Kontak</a></li>
@@ -118,7 +116,7 @@
     </div>
 </section>
 
-        <section id="pendidikan" class="renda bg-sage pt-24 lg:pt-28 pb-12 scroll-mt-20 overflow-x-clip">
+        <section id="pendidikan" class="renda bg-sage pt-24 lg:pt-28 pb-24 lg:pb-32 scroll-mt-20 overflow-x-clip">
     <div class="max-w-6xl mx-auto px-6">
         <h2 class="text-4xl md:text-5xl font-semibold tracking-tight mb-12">Riwayat pendidikan</h2>
         <ul class="grid md:grid-cols-2 gap-8">
@@ -131,25 +129,6 @@
                 <p class="text-5xl md:text-6xl font-semibold tracking-tight leading-none mb-8 kartu-tahun">2021 - 2024</p>
                 <h3 class="text-3xl font-semibold tracking-tight leading-tight">SMAN 1 Indramayu</h3>
                 <p class="text-lg">Jurusan MIPA</p>
-            </li>
-        </ul>
-    </div>
-</section>
-
-        <section id="pengalaman" class="bg-sage pt-12 pb-24 lg:pb-32 scroll-mt-20 overflow-x-clip">
-    <div class="max-w-6xl mx-auto px-6">
-        <h2 class="text-4xl md:text-5xl font-semibold tracking-tight mb-12">Pengalaman</h2>
-        <ul>
-            <li class="kartu miring-dikit bg-ceri text-white grid md:grid-cols-[1fr_1.2fr] gap-8 items-end">
-                <div>
-                    <p class="text-5xl md:text-6xl font-semibold tracking-tight leading-none mb-8 kartu-tahun">2025 - 2026</p>
-                    <h3 class="text-3xl font-semibold tracking-tight leading-tight">NetSchool</h3>
-                    <p class="text-lg">Adaptive Network Laboratory</p>
-                </div>
-                <ul class="text-lg divide-y divide-white/25">
-                    <li class="pb-4"><strong class="block text-xl">NetSchool 2025</strong>Mempelajari dasar jaringan komputer, Linux, dan Python.</li>
-                    <li class="pt-4"><strong class="block text-xl">NetSchool 2026</strong>Mengajar Python.</li>
-                </ul>
             </li>
         </ul>
     </div>
@@ -334,6 +313,6 @@
 
 
     <script src="static/vendor/matter.min.js"></script>
-    <script src="static/script.js?v=13.0"></script>
+    <script src="static/script.js?v=14.0"></script>
 </body>
 </html>
