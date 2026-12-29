@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portofolio Sheren Aulia Azahra, mahasiswa Teknologi Informasi Telkom University yang berfokus pada Software-Defined Networking (SDN) dan Cloud-Native.">
+    <meta name="description" content="Portofolio Sheren Aulia Azahra, mahasiswa Teknologi Informasi Telkom University yang berfokus pada Software-Defined Networking (SDN), infrastruktur jaringan, dan DevOps.">
     <meta name="theme-color" content="#f5b8c0">
     <title>Portofolio | Sheren Aulia</title>
     <link rel="canonical" href="https://shrlyza-portfolio.vercel.app/">
@@ -16,7 +16,7 @@
     <meta property="og:locale" content="id_ID">
     <meta property="og:url" content="https://shrlyza-portfolio.vercel.app/">
     <meta property="og:title" content="Portofolio Sheren Aulia">
-    <meta property="og:description" content="Mahasiswa Teknologi Informasi Telkom University yang berfokus pada Software-Defined Networking (SDN) dan Cloud-Native.">
+    <meta property="og:description" content="Mahasiswa Teknologi Informasi Telkom University yang berfokus pada Software-Defined Networking (SDN), infrastruktur jaringan, dan DevOps.">
     <meta property="og:image" content="https://shrlyza-portfolio.vercel.app/static/img/pratinjau.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -48,7 +48,7 @@
 
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&family=Gabarito:wght@600..900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="static/style.css?v=14.0">
+    <link rel="stylesheet" href="static/style.css?v=15.0">
 
     <!-- Alpine.js untuk menu di HP -->
     <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
@@ -103,7 +103,7 @@
     </div>
     <div class="hero-teks">
         <p class="text-lg font-medium mb-7">
-            Halo! Aku mahasiswa Teknologi Informasi Telkom University yang berfokus pada Software-Defined Networking (SDN) dan Cloud-Native.
+            Halo! Aku mahasiswa Teknologi Informasi Telkom University yang berfokus pada Software-Defined Networking (SDN), infrastruktur jaringan, dan DevOps.
         </p>
         <div class="flex flex-wrap items-center gap-x-6 gap-y-4">
             <a href="#proyek" class="inline-block bg-ceri text-white font-semibold rounded-full px-7 py-3 hover:bg-marun transition-colors">Lihat proyek</a>
@@ -154,7 +154,7 @@
     <div class="max-w-6xl mx-auto px-6">
         <div class="flex flex-wrap items-end justify-between gap-x-10 gap-y-4 mb-8">
             <h2 class="text-4xl md:text-5xl font-semibold tracking-tight ">Keahlian teknis</h2>
-            <p id="petunjuk-keahlian" class="text-lg" hidden>Seret dan lempar saja, nggak bakal rusak.</p>
+            <p id="petunjuk-keahlian" class="text-lg" hidden>Yang pernah kupakai di proyek, riset, dan kuliah. Pilih kategori untuk menyorotnya, atau seret kepingnya.</p>
         </div>
         <div class="flex flex-wrap gap-3" role="group" aria-label="Sorot kategori keahlian">
             <button type="button" class="kategori k-net" data-kategori="net" aria-pressed="false">Networking &amp; SDN</button>
@@ -165,10 +165,14 @@
     </div>
     <ul id="kolam" class="kolam">
         <li class="keping k-net" data-kategori="net"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="16" y="16" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="9" y="2" width="6" height="6" rx="1"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3M12 12V8"/></svg><span>SDN</span></li>
-        <li class="keping k-net" data-kategori="net"><img src="static/img/logo/linux.svg" alt="" draggable="false"><span>Linux</span></li>
-        <li class="keping k-net" data-kategori="net"><img src="static/img/logo/bash.svg" alt="" draggable="false"><span>Bash</span></li>
+        <li class="keping k-net" data-kategori="net"><img src="static/img/ryu.png" alt="" draggable="false"><span>Ryu</span></li>
+        <li class="keping k-net" data-kategori="net"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><circle cx="4.5" cy="5" r="2"/><circle cx="19.5" cy="5" r="2"/><circle cx="4.5" cy="19" r="2"/><circle cx="19.5" cy="19" r="2"/><path d="M6 6.4l3.8 3.6M18 6.4L14.200 10M6 17.600l3.800-3.600M18 17.600L14.200 14"/></svg><span>Mininet</span></li>
+        <li class="keping k-sys" data-kategori="sys"><img src="static/img/logo/linux.svg" alt="" draggable="false"><span>Linux</span></li>
+        <li class="keping k-sys" data-kategori="sys"><img src="static/img/logo/bash.svg" alt="" draggable="false"><span>Bash</span></li>
         <li class="keping k-sys" data-kategori="sys"><img src="static/img/logo/ubuntu.svg" alt="" draggable="false"><span>Ubuntu</span></li>
         <li class="keping k-sys" data-kategori="sys"><img src="static/img/logo/docker.svg" alt="" draggable="false"><span>Docker</span></li>
+        <li class="keping k-sys" data-kategori="sys"><img src="static/img/logo/prometheus.svg" alt="" draggable="false"><span>Prometheus</span></li>
+        <li class="keping k-sys" data-kategori="sys"><img src="static/img/logo/grafana.svg" alt="" draggable="false"><span>Grafana</span></li>
         <li class="keping k-sys" data-kategori="sys"><img src="static/img/logo/git.svg" alt="" draggable="false"><span>Git</span></li>
         <li class="keping k-sys" data-kategori="sys"><img src="static/img/logo/vscode.svg" alt="" draggable="false"><span>VS Code</span></li>
         <li class="keping k-prog" data-kategori="prog"><img src="static/img/logo/python.svg" alt="" draggable="false"><span>Python</span></li>
@@ -209,7 +213,7 @@
                 <div class="panel-teks">
                     <h3>Dashboard Monitoring SDN</h3>
                     <p class="opacity-80 mb-4">Jaringan, monitoring, dan web</p>
-                    <p class="max-w-[32rem]">Dashboard web untuk memantau jaringan SDN secara real-time: topologi, throughput, latency, packet loss, serta pemakaian CPU dan memori. Trafiknya dibagi ke dua jalur dengan skenario 70/30 dan 50/50.</p>
+                    <dl class="rinci"><div><dt>Masalah</dt><dd>Trafik bisa menumpuk di satu jalur, dan kondisi jaringan sulit dipantau.</dd></div><div><dt>Peranku</dt><dd>Memimpin backend Django yang mengambil data real-time dari controller SDN.</dd></div><div><dt>Hasil</dt><dd>Trafik terbagi 70/30 dan 50/50 sesuai konfigurasi, dengan 0% packet loss antar host.</dd></div></dl>
                     <ul class="tag" aria-label="Teknologi"><li>Ryu</li><li>Mininet</li><li>Open vSwitch</li><li>Prometheus</li><li>Grafana</li><li>Django</li><li>Docker</li></ul>
                     <p class="mt-7 flex flex-wrap items-center gap-x-6 gap-y-4"><a href="https://github.com/shrlyza22/Final-Project-Netdev" target="_blank" rel="noopener" class="font-semibold underline underline-offset-4 decoration-2 hover:no-underline">Lihat source code</a></p>
                 </div>
@@ -227,7 +231,7 @@
                 <div class="panel-teks">
                     <h3>Dompetku</h3>
                     <p class="opacity-80 mb-4">Web dengan Laravel</p>
-                    <p class="max-w-[32rem]">Aplikasi manajemen keuangan pribadi berbasis Laravel dan MySQL, dengan pencatatan multi-dompet, limit anggaran, laporan PDF, dan bot Telegram.</p>
+                    <dl class="rinci"><div><dt>Masalah</dt><dd>Uang tersebar di tunai, bank, dan e-wallet, jadi susah dipantau.</dd></div><div><dt>Peranku</dt><dd>Membangun web dengan multi-dompet, limit anggaran, laporan PDF, dan bot Telegram.</dd></div><div><dt>Hasil</dt><dd>Sudah online dan bisa dicoba tanpa daftar.</dd></div></dl>
                     <ul class="tag" aria-label="Teknologi"><li>Laravel 12</li><li>MySQL</li><li>Tailwind CSS</li><li>Telegram Bot</li></ul>
                     <p class="mt-7 flex flex-wrap items-center gap-x-6 gap-y-4"><a href="https://web-production-d7f8e3d6.up.railway.app" target="_blank" rel="noopener" class="inline-block bg-pink text-marun font-semibold rounded-full px-7 py-3 hover:bg-white transition-colors">Coba demo</a><a href="https://github.com/shrlyza22/Dompetku" target="_blank" rel="noopener" class="font-semibold underline underline-offset-4 decoration-2 hover:no-underline">Source code</a></p>
                 </div>
@@ -239,7 +243,7 @@
                 <div class="panel-teks">
                     <h3>Riset 5G-SDN</h3>
                     <p class="opacity-80 mb-4">Network dan SDN</p>
-                    <p class="max-w-[32rem]">Integrasi jaringan inti 5G Open5GS dan simulator UERANSIM di Docker dengan Open vSwitch (OVS) dan controller Ryu.</p>
+                    <dl class="rinci"><div><dt>Masalah</dt><dd>Riset SDN dengan 5G dan IoT butuh jaringan uji yang bisa diatur.</dd></div><div><dt>Peranku</dt><dd>Mengembangkan dan merawat testbed virtual, serta ikut membuat trafik uji dan validasi eksperimen.</dd></div><div><dt>Hasil</dt><dd>Open5GS dan UERANSIM terhubung lewat OVS dan Ryu. Risetnya masih berjalan.</dd></div></dl>
                     <ul class="tag" aria-label="Teknologi"><li>Open5GS</li><li>UERANSIM</li><li>Docker</li><li>OVS</li><li>Ryu</li></ul>
                 </div>
                 <div class="panel-gambar"><svg viewBox="0 0 460 300" class="topologi" role="img" aria-label="Alur paket dari UERANSIM lewat OVS ke Open5GS, dikendalikan controller Ryu">
@@ -334,6 +338,6 @@
 
 
     <script src="static/vendor/matter.min.js"></script>
-    <script src="static/script.js?v=14.0"></script>
+    <script src="static/script.js?v=15.0"></script>
 </body>
 </html>

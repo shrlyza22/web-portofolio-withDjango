@@ -138,7 +138,7 @@ body { background: linear-gradient(#f5b8c0 0 40rem, #fbeced 40rem); }
 .keping > img, .keping > svg { width: 2.75rem; height: 2.75rem; padding: .5rem; border-radius: 50%; background: #fff; color: #b02a47; object-fit: contain; }
 .k-prog.keping > img { background: #fbeced; }
 .keping.redup { opacity: .22; }
-.kolam.main { position: relative; display: block; max-width: none; height: 40rem; padding: 0; overflow: clip; }
+.kolam.main { position: relative; display: block; max-width: none; height: 50rem; padding: 0; overflow: clip; }
 .kolam.main .keping { position: absolute; left: 0; top: 0; cursor: grab; touch-action: none; user-select: none; -webkit-user-select: none; will-change: transform; }
 .kolam.main .keping.dipegang { cursor: grabbing; z-index: 2; }
 @media (min-width: 768px) {
@@ -148,6 +148,9 @@ body { background: linear-gradient(#f5b8c0 0 40rem, #fbeced 40rem); }
 }
 
 /* ---------- Proyek ---------- */
+.rinci { display: grid; gap: .55rem; max-width: 33rem; line-height: 1.45; }
+.rinci div { display: grid; grid-template-columns: 5.2rem 1fr; gap: .75rem; }
+.rinci dt { font-weight: 700; }
 .panel { margin-bottom: 1.5rem; border-radius: 2rem; transform-origin: 50% 0; }
 .panel-isi { display: grid; gap: 1.5rem; padding: 1.75rem; }
 .panel h3 { font-size: clamp(2rem, 4.6vw, 3.6rem); font-weight: 800; line-height: 1; letter-spacing: -.02em; margin-bottom: .6rem; text-wrap: balance; }
@@ -155,6 +158,8 @@ body { background: linear-gradient(#f5b8c0 0 40rem, #fbeced 40rem); }
 @media (min-width: 900px) {
     .panel-isi { grid-template-columns: 1fr 1.05fr; gap: 3rem; padding: 3.25rem; height: min(34rem, 100svh - 11rem); }
     .panel-teks { align-self: end; }
+    .panel-isi:has(.rinci) { padding-block: 2.5rem; }
+    .panel:has(.rinci) h3 { font-size: clamp(2rem, 3.7vw, 3.2rem); }
 }
 @media (min-width: 900px) and (min-height: 640px) {
     .panel { position: sticky; top: calc(5.25rem + var(--n) * .7rem); }
