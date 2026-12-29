@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Portofolio Sheren Aulia">
-    <meta name="theme-color" content="#431a1f">
+    <meta name="theme-color" content="#f5b8c0">
     <title>Portofolio | Sheren Aulia</title>
 
     <script src="https://cdn.tailwindcss.com"></script>
@@ -16,6 +16,7 @@
                     colors: {
                         marun: '#431a1f',
                         bata: '#74303a',
+                        ceri: '#b02a47',
                         pink: '#f5b8c0',
                         blush: '#fbeced',
                         sage: '#dfe8d9',
@@ -23,6 +24,7 @@
                     },
                     fontFamily: {
                         sans: ['"Instrument Sans"', 'sans-serif'],
+                        judul: ['Gabarito', 'sans-serif'],
                     }
                 }
             }
@@ -30,25 +32,25 @@
     </script>
 
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="static/style.css?v=5.0">
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&family=Gabarito:wght@600..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="static/style.css?v=6.0">
 
     <!-- Alpine.js untuk menu di HP -->
     <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
 </head>
 <body class="font-sans bg-blush text-marun text-[17px] leading-relaxed antialiased overflow-x-clip">
 
-    <header x-data="{ open: false }" class="sticky top-0 z-50 bg-marun text-blush">
-    <nav class="max-w-6xl mx-auto px-6 py-5 flex justify-between items-center" aria-label="Navigasi utama">
+    <header x-data="{ open: false }" class="kepala sticky top-3 z-50">
+    <nav class="px-6 py-3 flex justify-between items-center" aria-label="Navigasi utama">
         <a href="#home" class="text-xl font-semibold">Sheren Aulia</a>
 
         <ul class="hidden lg:flex gap-8 text-base">
-            <li><a href="#tentang" class="hover:text-pink hover:underline underline-offset-8">Tentang</a></li>
-            <li><a href="#pendidikan" class="hover:text-pink hover:underline underline-offset-8">Pendidikan</a></li>
-            <li><a href="#pengalaman" class="hover:text-pink hover:underline underline-offset-8">Pengalaman</a></li>
-            <li><a href="#keahlian" class="hover:text-pink hover:underline underline-offset-8">Keahlian</a></li>
-            <li><a href="#proyek" class="hover:text-pink hover:underline underline-offset-8">Proyek</a></li>
-            <li><a href="#kontak" class="hover:text-pink hover:underline underline-offset-8">Kontak</a></li>
+            <li><a href="#tentang" class="hover:text-ceri hover:underline underline-offset-8 decoration-2">Tentang</a></li>
+            <li><a href="#pendidikan" class="hover:text-ceri hover:underline underline-offset-8 decoration-2">Pendidikan</a></li>
+            <li><a href="#pengalaman" class="hover:text-ceri hover:underline underline-offset-8 decoration-2">Pengalaman</a></li>
+            <li><a href="#keahlian" class="hover:text-ceri hover:underline underline-offset-8 decoration-2">Keahlian</a></li>
+            <li><a href="#proyek" class="hover:text-ceri hover:underline underline-offset-8 decoration-2">Proyek</a></li>
+            <li><a href="#kontak" class="hover:text-ceri hover:underline underline-offset-8 decoration-2">Kontak</a></li>
         </ul>
 
         <button @click="open = !open" :aria-expanded="open" aria-label="Buka atau tutup menu" class="lg:hidden p-2 -mr-2">
@@ -73,29 +75,26 @@
 
     <main>
         
-<section id="home" class="hero bg-marun text-blush scroll-mt-20">
+<section id="home" class="hero bg-pink scroll-mt-20">
     <div class="hero-panggung">
         <h1 aria-label="Sheren Aulia">
-            <span class="nama nama-1" aria-hidden="true"><span class="huruf" style="--i:0">S</span><span class="huruf" style="--i:1">h</span><span class="huruf" style="--i:2">e</span><span class="huruf" style="--i:3">r</span><span class="huruf" style="--i:4">e</span><span class="huruf" style="--i:5">n</span></span>
-            <span class="nama nama-2" aria-hidden="true"><span class="huruf" style="--i:6">A</span><span class="huruf" style="--i:7">u</span><span class="huruf" style="--i:8">l</span><span class="huruf" style="--i:9">i</span><span class="huruf" style="--i:10">a</span></span>
+            <span class="nama nama-1" aria-hidden="true"><span class="huruf" data-h="S" style="--i:0">S</span><span class="huruf" data-h="h" style="--i:1">h</span><span class="huruf" data-h="e" style="--i:2">e</span><span class="huruf" data-h="r" style="--i:3">r</span><span class="huruf" data-h="e" style="--i:4">e</span><span class="huruf" data-h="n" style="--i:5">n</span></span>
+            <span class="nama nama-2" aria-hidden="true"><span class="huruf" data-h="A" style="--i:6">A</span><span class="huruf" data-h="u" style="--i:7">u</span><span class="huruf" data-h="l" style="--i:8">l</span><span class="huruf" data-h="i" style="--i:9">i</span><span class="huruf" data-h="a" style="--i:10">a</span></span>
         </h1>
         <img src="static/img/profile.jpg?v=2" width="570" height="590" alt="Sheren Aulia berpose dengan kedua tangan di dekat wajah" class="hero-foto">
-        <svg class="kabel" aria-label="Jaringan antar teknologi"></svg>
-        <span class="simpul simpul-a" data-simpul="docker" data-nama="Docker" data-besar="71,13" data-kecil="91,24"><img src="static/img/logo/docker.svg" alt="Docker" draggable="false"></span>
-        <span class="simpul simpul-b" data-simpul="git" data-nama="Git" data-besar="90,15" data-kecil=""><img src="static/img/logo/git.svg" alt="Git" draggable="false"></span>
-        <span class="simpul simpul-c" data-simpul="esp32" data-nama="ESP32" data-besar="81,34" data-kecil="91,56"><img src="static/img/espressif.svg" alt="ESP32" draggable="false"></span>
-        <span class="simpul simpul-b" data-simpul="laravel" data-nama="Laravel" data-besar="27,49" data-kecil="9,42"><img src="static/img/logo/laravel.svg" alt="Laravel" draggable="false"></span>
-        <span class="simpul simpul-a" data-simpul="linux" data-nama="Linux" data-besar="7,49" data-kecil=""><img src="static/img/logo/linux.svg" alt="Linux" draggable="false"></span>
-        <span class="simpul simpul-d" data-simpul="python" data-nama="Python" data-besar="33,83" data-kecil="9,84"><img src="static/img/logo/python.svg" alt="Python" draggable="false"></span>
-        <p class="info-jaringan" aria-live="polite" hidden>Klik kabel untuk memutusnya, atau tarik logonya.</p>
+        <button type="button" class="hero-hati" aria-label="Kirim hati"></button>
+        <span class="stiker stiker-1 bentuk-awan" data-gerak="40" aria-hidden="true"><img src="static/img/logo/docker.svg" alt=""></span>
+        <span class="stiker stiker-2 bentuk-bunga" data-gerak="-28" aria-hidden="true"><img src="static/img/logo/laravel.svg" alt=""></span>
+        <span class="stiker stiker-3 bentuk-bulat" data-gerak="52" aria-hidden="true"><img src="static/img/espressif.svg" alt=""></span>
+        <span class="stiker stiker-4 bentuk-bunga" data-gerak="-46" aria-hidden="true"><img src="static/img/logo/python.svg" alt=""></span>
     </div>
     <div class="hero-teks">
-        <p class="text-lg mb-7">
-            Halo! Aku mahasiswa Teknologi Informasi yang berfokus pada Software-Defined Networking (SDN) dan ekosistem Cloud-Native.
+        <p class="text-lg font-medium mb-7">
+            Halo! Aku mahasiswa Teknologi Informasi Telkom University yang berfokus pada Software-Defined Networking (SDN) dan Cloud-Native.
         </p>
         <div class="flex flex-wrap items-center gap-x-6 gap-y-4">
-            <a href="#proyek" class="inline-block bg-pink text-marun font-semibold rounded-full px-7 py-3 hover:bg-white transition-colors">Lihat proyek</a>
-            <a href="static/assets/cv.pdf" target="_blank" rel="noopener" class="font-semibold underline underline-offset-4 hover:text-pink">Unduh CV</a>
+            <a href="#proyek" class="inline-block bg-ceri text-white font-semibold rounded-full px-7 py-3 hover:bg-marun transition-colors">Lihat proyek</a>
+            <a href="static/assets/cv.pdf" target="_blank" rel="noopener" class="font-semibold underline underline-offset-4 hover:text-ceri">Unduh CV</a>
         </div>
     </div>
 </section>
@@ -117,14 +116,14 @@
                 Minat utama saya berpusat pada <strong>Networking dan DevOps</strong>, khususnya dalam pemanfaatan Software-Defined Networking (SDN) serta teknologi Cloud. Bagi saya, ini adalah ruang yang tepat untuk mengaplikasikan kemampuan teknis dan analitis guna membangun infrastruktur sistem yang andal dan efisien.
             </p>
             <div class="flex flex-wrap items-center gap-x-6 gap-y-4 max-w-[42rem] lg:ml-auto">
-                <a href="static/assets/cv.pdf" target="_blank" rel="noopener" class="inline-block bg-bata text-white font-semibold rounded-full px-7 py-3 hover:bg-marun transition-colors">Unduh CV</a>
-                <a href="static/assets/portopdf.pdf" target="_blank" rel="noopener" class="font-semibold underline underline-offset-4 hover:text-bata">Unduh portofolio (PDF)</a>
+                <a href="static/assets/cv.pdf" target="_blank" rel="noopener" class="inline-block bg-ceri text-white font-semibold rounded-full px-7 py-3 hover:bg-marun transition-colors">Unduh CV</a>
+                <a href="static/assets/portopdf.pdf" target="_blank" rel="noopener" class="font-semibold underline underline-offset-4 hover:text-ceri">Unduh portofolio (PDF)</a>
             </div>
         </div>
     </div>
 </section>
 
-        <section id="pendidikan" class="bg-white pt-24 lg:pt-28 pb-12 scroll-mt-20 overflow-x-clip">
+        <section id="pendidikan" class="renda bg-sage pt-24 lg:pt-28 pb-12 scroll-mt-20 overflow-x-clip">
     <div class="max-w-6xl mx-auto px-6">
         <h2 class="text-4xl md:text-5xl font-semibold tracking-tight mb-12">Riwayat pendidikan</h2>
         <ul class="grid md:grid-cols-2 gap-8">
@@ -133,7 +132,7 @@
                 <h3 class="text-3xl font-semibold tracking-tight leading-tight">Universitas Telkom</h3>
                 <p class="text-lg">S1 Teknologi Informasi</p>
             </li>
-            <li class="kartu miring-kanan bg-sage">
+            <li class="kartu miring-kanan bg-white">
                 <p class="text-5xl md:text-6xl font-semibold tracking-tight leading-none mb-8 kartu-tahun">2021 - 2024</p>
                 <h3 class="text-3xl font-semibold tracking-tight leading-tight">SMAN 1 Indramayu</h3>
                 <p class="text-lg">Jurusan MIPA</p>
@@ -142,15 +141,15 @@
     </div>
 </section>
 
-        <section id="pengalaman" class="bg-white pt-12 pb-24 lg:pb-32 scroll-mt-20 overflow-x-clip">
+        <section id="pengalaman" class="bg-sage pt-12 pb-24 lg:pb-32 scroll-mt-20 overflow-x-clip">
     <div class="max-w-6xl mx-auto px-6">
         <h2 class="text-4xl md:text-5xl font-semibold tracking-tight mb-12">Pengalaman</h2>
         <ul>
-            <li class="kartu miring-dikit bg-bata text-white grid md:grid-cols-[1fr_1.2fr] gap-8 items-end">
+            <li class="kartu miring-dikit bg-ceri text-white grid md:grid-cols-[1fr_1.2fr] gap-8 items-end">
                 <div>
-                    <p class="text-5xl md:text-6xl font-semibold tracking-tight leading-none mb-8">2025 - 2026</p>
+                    <p class="text-5xl md:text-6xl font-semibold tracking-tight leading-none mb-8 kartu-tahun">2025 - 2026</p>
                     <h3 class="text-3xl font-semibold tracking-tight leading-tight">NetSchool</h3>
-                    <p class="text-lg text-pink">Adaptive Network Laboratory</p>
+                    <p class="text-lg">Adaptive Network Laboratory</p>
                 </div>
                 <ul class="text-lg divide-y divide-white/25">
                     <li class="pb-4"><strong class="block text-xl">NetSchool 2025</strong>Mempelajari dasar jaringan komputer, Linux, dan Python.</li>
@@ -162,7 +161,7 @@
 </section>
 
         
-<section id="keahlian" class="bg-sage pt-24 lg:pt-28 scroll-mt-20">
+<section id="keahlian" class="renda bg-ceri text-white pt-24 lg:pt-28 scroll-mt-20">
     <div class="max-w-6xl mx-auto px-6">
         <div class="flex flex-wrap items-end justify-between gap-x-10 gap-y-4 mb-8">
             <h2 class="text-4xl md:text-5xl font-semibold tracking-tight ">Keahlian teknis</h2>
@@ -195,15 +194,16 @@
 </section>
 
         
-<section id="proyek" class="pt-24 lg:pt-32 pb-24 lg:pb-32 scroll-mt-10">
+<section id="proyek" class="renda bg-blush pt-24 lg:pt-32 pb-24 lg:pb-32 scroll-mt-10">
     <div class="max-w-6xl mx-auto px-4 sm:px-6">
         <h2 class="text-4xl md:text-5xl font-semibold tracking-tight mb-10 px-2 sm:px-0">Proyek</h2>
-        <article class="panel bg-bata text-white" style="--n:0">
+        <article class="panel bg-ceri text-white" style="--n:0">
             <div class="panel-isi">
                 <div class="panel-teks">
                     <h3>Dompetku</h3>
                     <p class="opacity-80 mb-4">Web dengan Laravel</p>
                     <p class="max-w-[32rem]">Aplikasi manajemen keuangan pribadi berbasis Laravel dan MySQL, dengan pencatatan multi-dompet, limit anggaran, laporan PDF, dan bot Telegram.</p>
+                    <ul class="tag" aria-label="Teknologi"><li>Laravel 12</li><li>MySQL</li><li>Tailwind CSS</li><li>Telegram Bot</li></ul>
                     <p class="mt-7 flex flex-wrap items-center gap-x-6 gap-y-4"><a href="https://web-production-d7f8e3d6.up.railway.app" target="_blank" rel="noopener" class="inline-block bg-pink text-marun font-semibold rounded-full px-7 py-3 hover:bg-white transition-colors">Coba demo</a><a href="https://github.com/shrlyza22/Dompetku" target="_blank" rel="noopener" class="font-semibold underline underline-offset-4 decoration-2 hover:no-underline">Source code</a></p>
                 </div>
                 <div class="panel-gambar"><img src="static/img/dompetku.jpg" alt="Dashboard Dompetku dengan ringkasan saldo dan grafik pengeluaran" class="layar"></div>
@@ -215,6 +215,7 @@
                     <h3>Riset 5G-SDN</h3>
                     <p class="opacity-80 mb-4">Network dan SDN</p>
                     <p class="max-w-[32rem]">Integrasi jaringan inti 5G Open5GS dan simulator UERANSIM di Docker dengan Open vSwitch (OVS) dan controller Ryu, dijalankan dalam satu VM.</p>
+                    <ul class="tag" aria-label="Teknologi"><li>Open5GS</li><li>UERANSIM</li><li>Docker</li><li>OVS</li><li>Ryu</li></ul>
                 </div>
                 <div class="panel-gambar"><svg viewBox="0 0 460 300" class="topologi" role="img" aria-label="Alur paket dari UERANSIM lewat OVS ke Open5GS, dikendalikan controller Ryu">
 <g fill="none" stroke="#f5b8c0" stroke-width="3"><path id="jalur" d="M70 210H390"/><path d="M230 210V80" stroke-dasharray="3 9" stroke-linecap="round"/></g>
@@ -230,12 +231,13 @@
                     <h3>Penyiram Tanaman Otomatis</h3>
                     <p class="opacity-80 mb-4">IoT</p>
                     <p class="max-w-[32rem]">Sistem penyiraman tanaman otomatis berbasis ESP32 yang dilengkapi dashboard Node-RED.</p>
+                    <ul class="tag" aria-label="Teknologi"><li>ESP32</li><li>Node-RED</li></ul>
                 </div>
                 <div class="panel-gambar"><div class="tanaman" data-tahap="0"><svg viewBox="0 0 300 300" role="img" aria-label="Tanaman yang tumbuh saat disiram">
 <g class="air" fill="#4b93b8"><path d="M110 40c8 12 12 18 12 25a12 12 0 0 1-24 0c0-7 4-13 12-25z"/><path d="M150 20c8 12 12 18 12 25a12 12 0 0 1-24 0c0-7 4-13 12-25z"/><path d="M190 40c8 12 12 18 12 25a12 12 0 0 1-24 0c0-7 4-13 12-25z"/></g>
 <g class="batang"><path d="M150 214V92" fill="none" stroke="#465c40" stroke-width="7" stroke-linecap="round"/><path class="d1" d="M150 186c-40 2-56-20-58-44 38-2 58 14 58 44z" fill="#6d8a62"/><path class="d2" d="M150 160c36 0 54-20 55-44-36-1-55 16-55 44z" fill="#5a7650"/><path class="d3" d="M150 128c-28 0-42-16-43-36 28 0 43 12 43 36z" fill="#7f9c73"/>
-<g class="bunga"><g fill="#f5b8c0"><circle cx="150" cy="58" r="15"/><circle cx="173" cy="75" r="15"/><circle cx="164" cy="102" r="15"/><circle cx="136" cy="102" r="15"/><circle cx="127" cy="75" r="15"/></g><circle cx="150" cy="82" r="14" fill="#74303a"/></g></g>
-<path d="M92 208h116l-13 74a10 10 0 0 1-10 8h-70a10 10 0 0 1-10-8z" fill="#74303a"/><rect x="84" y="200" width="132" height="24" rx="8" fill="#8d404b"/></svg>
+<g class="bunga"><g fill="#f5b8c0"><circle cx="150" cy="58" r="15"/><circle cx="173" cy="75" r="15"/><circle cx="164" cy="102" r="15"/><circle cx="136" cy="102" r="15"/><circle cx="127" cy="75" r="15"/></g><circle cx="150" cy="82" r="14" fill="#b02a47"/></g></g>
+<path d="M92 208h116l-13 74a10 10 0 0 1-10 8h-70a10 10 0 0 1-10-8z" fill="#b02a47"/><rect x="84" y="200" width="132" height="24" rx="8" fill="#8d404b"/></svg>
 <button type="button" class="siram">Siram tanaman</button></div></div>
             </div>
         </article>
@@ -245,6 +247,7 @@
                     <h3>Implementasi SDN (Ryu &amp; Mininet)</h3>
                     <p class="opacity-80 mb-4">Network dan SDN</p>
                     <p class="max-w-[32rem]">Simulasi dan implementasi Software Defined Networking (SDN) menggunakan arsitektur controller Ryu dan Mininet untuk mengelola topologi jaringan.</p>
+                    <ul class="tag" aria-label="Teknologi"><li>Ryu</li><li>Mininet</li><li>OpenFlow</li></ul>
                     <p class="mt-7 flex flex-wrap items-center gap-x-6 gap-y-4"><a href="https://hackmd.io/@pw69oc8DQC24u8J4Fwx-fQ/B19w99VJzl" target="_blank" rel="noopener" class="font-semibold underline underline-offset-4 decoration-2 hover:no-underline">Baca di HackMD</a></p>
                 </div>
                 <div class="panel-gambar"><div class="ryu"><img src="static/img/ryu.png" alt="Logo Ryu"><img src="static/img/mininet.png" alt="Mininet"></div></div>
@@ -256,47 +259,68 @@
                     <h3>Website Monitoring Jaringan</h3>
                     <p class="opacity-80 mb-4">Backend dan monitoring</p>
                     <p class="max-w-[32rem]">Membangun sistem monitoring jaringan berbasis website menggunakan framework Django yang diintegrasikan dengan environment Docker.</p>
+                    <ul class="tag" aria-label="Teknologi"><li>Django</li><li>Docker</li></ul>
                     <p class="mt-7 flex flex-wrap items-center gap-x-6 gap-y-4"><a href="https://github.com/shrlyza22/Final-Project-Netdev.git" target="_blank" rel="noopener" class="font-semibold underline underline-offset-4 decoration-2 hover:no-underline">Lihat source code</a></p>
                 </div>
                 <div class="panel-gambar"><div class="duet"><img src="static/img/logo/django.svg" alt="Django"><img src="static/img/logo/docker.svg" alt="Docker"></div></div>
             </div>
         </article>
-        <article class="panel bg-bata text-white" style="--n:5">
+        <article class="panel bg-ceri text-white" style="--n:5">
             <div class="panel-isi">
                 <div class="panel-teks">
                     <h3>Learning Containerization</h3>
                     <p class="opacity-80 mb-4">DevOps dan containerization</p>
                     <p class="max-w-[32rem]">Dokumentasi komprehensif mengenai perjalanan belajar Docker dan arsitektur Django, dicatat secara mendetail menggunakan HackMD.</p>
+                    <ul class="tag" aria-label="Teknologi"><li>Docker</li><li>Django</li></ul>
                     <p class="mt-7 flex flex-wrap items-center gap-x-6 gap-y-4"><a href="https://hackmd.io/@shrlyza22/ByO8lBqUWg" target="_blank" rel="noopener" class="font-semibold underline underline-offset-4 decoration-2 hover:no-underline">Baca di HackMD</a></p>
                 </div>
                 <div class="panel-gambar"><div class="kontainer" aria-hidden="true"><span style="--k:0"></span><span style="--k:1"></span><span style="--k:2"></span><span style="--k:3"></span><span style="--k:4"></span><img src="static/img/logo/docker.svg" alt=""></div></div>
             </div>
         </article>
         <p class="mt-14">
-            <a href="static/assets/portopdf.pdf" target="_blank" rel="noopener" class="inline-block bg-bata text-white font-semibold rounded-full px-7 py-3 hover:bg-marun transition-colors">Lihat portofolio lengkap (PDF)</a>
+            <a href="static/assets/portopdf.pdf" target="_blank" rel="noopener" class="inline-block bg-ceri text-white font-semibold rounded-full px-7 py-3 hover:bg-marun transition-colors">Lihat portofolio lengkap (PDF)</a>
         </p>
     </div>
 </section>
 
-        <section id="kontak" class="bg-marun text-blush pt-24 lg:pt-32 pb-20 scroll-mt-20">
+        <section id="kontak" class="renda bg-pink text-marun pt-24 lg:pt-32 pb-20 scroll-mt-20">
     <div class="max-w-6xl mx-auto px-6">
         <h2 class="ajakan" aria-label="Mari terhubung"><span aria-hidden="true"><span class="inline-block whitespace-nowrap"><span class="gelombang" style="--i:0">M</span><span class="gelombang" style="--i:1">a</span><span class="gelombang" style="--i:2">r</span><span class="gelombang" style="--i:3">i</span></span> <span class="inline-block whitespace-nowrap"><span class="gelombang" style="--i:4">t</span><span class="gelombang" style="--i:5">e</span><span class="gelombang" style="--i:6">r</span><span class="gelombang" style="--i:7">h</span><span class="gelombang" style="--i:8">u</span><span class="gelombang" style="--i:9">b</span><span class="gelombang" style="--i:10">u</span><span class="gelombang" style="--i:11">n</span><span class="gelombang" style="--i:12">g</span></span></span></h2>
         <p class="text-lg max-w-[34rem] mb-9">Tertarik untuk kolaborasi atau ada pertanyaan soal proyekku? Jangan ragu buat sapa aku ya!</p>
         <div class="flex flex-wrap gap-4">
-            <a href="mailto:sherenauliaazahra@gmail.com" class="inline-block bg-pink text-marun font-semibold rounded-full px-7 py-3 hover:bg-white transition-colors">Kirim email</a>
-            <a href="https://www.linkedin.com/in/shrlyza/" target="_blank" rel="noopener" class="inline-block border-2 border-pink rounded-full px-7 py-3 font-semibold hover:bg-pink hover:text-marun transition-colors">LinkedIn</a>
-            <a href="https://github.com/shrlyza22" target="_blank" rel="noopener" class="inline-block border-2 border-pink rounded-full px-7 py-3 font-semibold hover:bg-pink hover:text-marun transition-colors">GitHub</a>
+            <a href="mailto:sherenauliaazahra@gmail.com" class="inline-block bg-ceri text-white font-semibold rounded-full px-7 py-3 hover:bg-marun transition-colors">Kirim email</a>
+            <a href="https://www.linkedin.com/in/shrlyza/" target="_blank" rel="noopener" class="inline-block border-2 border-marun rounded-full px-7 py-3 font-semibold hover:bg-marun hover:text-white transition-colors">LinkedIn</a>
+            <a href="https://github.com/shrlyza22" target="_blank" rel="noopener" class="inline-block border-2 border-marun rounded-full px-7 py-3 font-semibold hover:bg-marun hover:text-white transition-colors">GitHub</a>
         </div>
     </div>
 </section>
 
     </main>
 
-    <footer class="bg-marun text-pink text-center text-sm px-6 pb-8">
+    <footer class="bg-pink text-marun text-center text-sm px-6 pb-28 md:pb-8">
         <p>&copy; 2026 Sheren Aulia Azahra. Dibuat dengan Django dan Tailwind.</p>
     </footer>
 
+    <!-- Ubu, ubur-ubur pemandu halaman -->
+<div class="ubu" hidden>
+    <p class="ubu-bicara sembunyi"><span class="ubu-teks"></span><button type="button" class="ubu-tutup" aria-label="Tutup pesan">&times;</button></p>
+    <button type="button" class="ubu-tombol" aria-label="Ke bagian berikutnya">
+        <svg viewBox="0 0 120 130" aria-hidden="true">
+            <g class="tentakel" fill="none" stroke-linecap="round" stroke-width="9">
+                <path d="M32 72c-8 14 8 22 0 42" stroke="#f5b8c0"/><path d="M50 74c8 14-8 24 0 48" stroke="#b02a47"/><path d="M70 74c-8 14 8 24 0 48" stroke="#f5b8c0"/><path d="M88 72c8 14-8 22 0 42" stroke="#b02a47"/>
+            </g>
+            <path d="M60 8C28 8 10 32 10 60c0 14 6 20 14 20 7 0 8-6 14-6s7 8 22 8 16-8 22-8 7 6 14 6c8 0 14-6 14-20C110 32 92 8 60 8z" fill="#ff9fb0" stroke="#fff" stroke-width="5"/>
+            <path d="M30 34c5-8 12-12 19-14" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+            <circle cx="32" cy="60" r="6" fill="#f0607c"/><circle cx="88" cy="60" r="6" fill="#f0607c"/>
+            <circle cx="45" cy="50" r="9" fill="#fff"/><circle cx="75" cy="50" r="9" fill="#fff"/>
+            <g class="mata" fill="#431a1f"><circle cx="45" cy="50" r="5.5"/><circle cx="75" cy="50" r="5.5"/></g>
+            <path d="M54 62c2 5 10 5 12 0" fill="none" stroke="#431a1f" stroke-width="3.5" stroke-linecap="round"/>
+        </svg>
+    </button>
+</div>
+
+
     <script src="static/vendor/matter.min.js"></script>
-    <script src="static/script.js?v=5.0"></script>
+    <script src="static/script.js?v=6.0"></script>
 </body>
 </html>

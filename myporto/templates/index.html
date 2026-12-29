@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Portofolio Sheren Aulia">
-    <meta name="theme-color" content="#431a1f">
+    <meta name="theme-color" content="#f5b8c0">
     <title>Portofolio | Sheren Aulia</title>
 
     <script src="https://cdn.tailwindcss.com"></script>
@@ -16,6 +16,7 @@
                     colors: {
                         marun: '#431a1f',
                         bata: '#74303a',
+                        ceri: '#b02a47',
                         pink: '#f5b8c0',
                         blush: '#fbeced',
                         sage: '#dfe8d9',
@@ -23,6 +24,7 @@
                     },
                     fontFamily: {
                         sans: ['"Instrument Sans"', 'sans-serif'],
+                        judul: ['Gabarito', 'sans-serif'],
                     }
                 }
             }
@@ -30,8 +32,8 @@
     </script>
 
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="{% static 'style.css' %}?v=5.0">
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&family=Gabarito:wght@600..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{% static 'style.css' %}?v=6.0">
 
     <!-- Alpine.js untuk menu di HP -->
     <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
@@ -50,11 +52,13 @@
         {% include 'kontak.html' %}
     </main>
 
-    <footer class="bg-marun text-pink text-center text-sm px-6 pb-8">
+    <footer class="bg-pink text-marun text-center text-sm px-6 pb-28 md:pb-8">
         <p>&copy; 2026 Sheren Aulia Azahra. Dibuat dengan Django dan Tailwind.</p>
     </footer>
 
+    {% include 'maskot.html' %}
+
     <script src="{% static 'vendor/matter.min.js' %}"></script>
-    <script src="{% static 'script.js' %}?v=5.0"></script>
+    <script src="{% static 'script.js' %}?v=6.0"></script>
 </body>
 </html>

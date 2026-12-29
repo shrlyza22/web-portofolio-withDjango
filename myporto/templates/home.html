@@ -1,27 +1,24 @@
 {% load static %}
-<section id="home" class="hero bg-marun text-blush scroll-mt-20">
+<section id="home" class="hero bg-pink scroll-mt-20">
     <div class="hero-panggung">
         <h1 aria-label="Sheren Aulia">
-            <span class="nama nama-1" aria-hidden="true"><span class="huruf" style="--i:0">S</span><span class="huruf" style="--i:1">h</span><span class="huruf" style="--i:2">e</span><span class="huruf" style="--i:3">r</span><span class="huruf" style="--i:4">e</span><span class="huruf" style="--i:5">n</span></span>
-            <span class="nama nama-2" aria-hidden="true"><span class="huruf" style="--i:6">A</span><span class="huruf" style="--i:7">u</span><span class="huruf" style="--i:8">l</span><span class="huruf" style="--i:9">i</span><span class="huruf" style="--i:10">a</span></span>
+            <span class="nama nama-1" aria-hidden="true"><span class="huruf" data-h="S" style="--i:0">S</span><span class="huruf" data-h="h" style="--i:1">h</span><span class="huruf" data-h="e" style="--i:2">e</span><span class="huruf" data-h="r" style="--i:3">r</span><span class="huruf" data-h="e" style="--i:4">e</span><span class="huruf" data-h="n" style="--i:5">n</span></span>
+            <span class="nama nama-2" aria-hidden="true"><span class="huruf" data-h="A" style="--i:6">A</span><span class="huruf" data-h="u" style="--i:7">u</span><span class="huruf" data-h="l" style="--i:8">l</span><span class="huruf" data-h="i" style="--i:9">i</span><span class="huruf" data-h="a" style="--i:10">a</span></span>
         </h1>
         <img src="{% static 'img/profile.jpg' %}?v=2" width="570" height="590" alt="Sheren Aulia berpose dengan kedua tangan di dekat wajah" class="hero-foto">
-        <svg class="kabel" aria-label="Jaringan antar teknologi"></svg>
-        <span class="simpul simpul-a" data-simpul="docker" data-nama="Docker" data-besar="71,13" data-kecil="91,24"><img src="{% static 'img/logo/docker.svg' %}" alt="Docker" draggable="false"></span>
-        <span class="simpul simpul-b" data-simpul="git" data-nama="Git" data-besar="90,15" data-kecil=""><img src="{% static 'img/logo/git.svg' %}" alt="Git" draggable="false"></span>
-        <span class="simpul simpul-c" data-simpul="esp32" data-nama="ESP32" data-besar="81,34" data-kecil="91,56"><img src="{% static 'img/espressif.svg' %}" alt="ESP32" draggable="false"></span>
-        <span class="simpul simpul-b" data-simpul="laravel" data-nama="Laravel" data-besar="27,49" data-kecil="9,42"><img src="{% static 'img/logo/laravel.svg' %}" alt="Laravel" draggable="false"></span>
-        <span class="simpul simpul-a" data-simpul="linux" data-nama="Linux" data-besar="7,49" data-kecil=""><img src="{% static 'img/logo/linux.svg' %}" alt="Linux" draggable="false"></span>
-        <span class="simpul simpul-d" data-simpul="python" data-nama="Python" data-besar="33,83" data-kecil="9,84"><img src="{% static 'img/logo/python.svg' %}" alt="Python" draggable="false"></span>
-        <p class="info-jaringan" aria-live="polite" hidden>Klik kabel untuk memutusnya, atau tarik logonya.</p>
+        <button type="button" class="hero-hati" aria-label="Kirim hati"></button>
+        <span class="stiker stiker-1 bentuk-awan" data-gerak="40" aria-hidden="true"><img src="{% static 'img/logo/docker.svg' %}" alt=""></span>
+        <span class="stiker stiker-2 bentuk-bunga" data-gerak="-28" aria-hidden="true"><img src="{% static 'img/logo/laravel.svg' %}" alt=""></span>
+        <span class="stiker stiker-3 bentuk-bulat" data-gerak="52" aria-hidden="true"><img src="{% static 'img/espressif.svg' %}" alt=""></span>
+        <span class="stiker stiker-4 bentuk-bunga" data-gerak="-46" aria-hidden="true"><img src="{% static 'img/logo/python.svg' %}" alt=""></span>
     </div>
     <div class="hero-teks">
-        <p class="text-lg mb-7">
-            Halo! Aku mahasiswa Teknologi Informasi yang berfokus pada Software-Defined Networking (SDN) dan ekosistem Cloud-Native.
+        <p class="text-lg font-medium mb-7">
+            Halo! Aku mahasiswa Teknologi Informasi Telkom University yang berfokus pada Software-Defined Networking (SDN) dan Cloud-Native.
         </p>
         <div class="flex flex-wrap items-center gap-x-6 gap-y-4">
-            <a href="#proyek" class="inline-block bg-pink text-marun font-semibold rounded-full px-7 py-3 hover:bg-white transition-colors">Lihat proyek</a>
-            <a href="{% static 'assets/cv.pdf' %}" target="_blank" rel="noopener" class="font-semibold underline underline-offset-4 hover:text-pink">Unduh CV</a>
+            <a href="#proyek" class="inline-block bg-ceri text-white font-semibold rounded-full px-7 py-3 hover:bg-marun transition-colors">Lihat proyek</a>
+            <a href="{% static 'assets/cv.pdf' %}" target="_blank" rel="noopener" class="font-semibold underline underline-offset-4 hover:text-ceri">Unduh CV</a>
         </div>
     </div>
 </section>

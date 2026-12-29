@@ -1,13 +1,14 @@
 {% load static %}
-<section id="proyek" class="pt-24 lg:pt-32 pb-24 lg:pb-32 scroll-mt-10">
+<section id="proyek" class="renda bg-blush pt-24 lg:pt-32 pb-24 lg:pb-32 scroll-mt-10">
     <div class="max-w-6xl mx-auto px-4 sm:px-6">
         <h2 class="text-4xl md:text-5xl font-semibold tracking-tight mb-10 px-2 sm:px-0">Proyek</h2>
-        <article class="panel bg-bata text-white" style="--n:0">
+        <article class="panel bg-ceri text-white" style="--n:0">
             <div class="panel-isi">
                 <div class="panel-teks">
                     <h3>Dompetku</h3>
                     <p class="opacity-80 mb-4">Web dengan Laravel</p>
                     <p class="max-w-[32rem]">Aplikasi manajemen keuangan pribadi berbasis Laravel dan MySQL, dengan pencatatan multi-dompet, limit anggaran, laporan PDF, dan bot Telegram.</p>
+                    <ul class="tag" aria-label="Teknologi"><li>Laravel 12</li><li>MySQL</li><li>Tailwind CSS</li><li>Telegram Bot</li></ul>
                     <p class="mt-7 flex flex-wrap items-center gap-x-6 gap-y-4"><a href="https://web-production-d7f8e3d6.up.railway.app" target="_blank" rel="noopener" class="inline-block bg-pink text-marun font-semibold rounded-full px-7 py-3 hover:bg-white transition-colors">Coba demo</a><a href="https://github.com/shrlyza22/Dompetku" target="_blank" rel="noopener" class="font-semibold underline underline-offset-4 decoration-2 hover:no-underline">Source code</a></p>
                 </div>
                 <div class="panel-gambar"><img src="{% static 'img/dompetku.jpg' %}" alt="Dashboard Dompetku dengan ringkasan saldo dan grafik pengeluaran" class="layar"></div>
@@ -19,6 +20,7 @@
                     <h3>Riset 5G-SDN</h3>
                     <p class="opacity-80 mb-4">Network dan SDN</p>
                     <p class="max-w-[32rem]">Integrasi jaringan inti 5G Open5GS dan simulator UERANSIM di Docker dengan Open vSwitch (OVS) dan controller Ryu, dijalankan dalam satu VM.</p>
+                    <ul class="tag" aria-label="Teknologi"><li>Open5GS</li><li>UERANSIM</li><li>Docker</li><li>OVS</li><li>Ryu</li></ul>
                 </div>
                 <div class="panel-gambar"><svg viewBox="0 0 460 300" class="topologi" role="img" aria-label="Alur paket dari UERANSIM lewat OVS ke Open5GS, dikendalikan controller Ryu">
 <g fill="none" stroke="#f5b8c0" stroke-width="3"><path id="jalur" d="M70 210H390"/><path d="M230 210V80" stroke-dasharray="3 9" stroke-linecap="round"/></g>
@@ -34,12 +36,13 @@
                     <h3>Penyiram Tanaman Otomatis</h3>
                     <p class="opacity-80 mb-4">IoT</p>
                     <p class="max-w-[32rem]">Sistem penyiraman tanaman otomatis berbasis ESP32 yang dilengkapi dashboard Node-RED.</p>
+                    <ul class="tag" aria-label="Teknologi"><li>ESP32</li><li>Node-RED</li></ul>
                 </div>
                 <div class="panel-gambar"><div class="tanaman" data-tahap="0"><svg viewBox="0 0 300 300" role="img" aria-label="Tanaman yang tumbuh saat disiram">
 <g class="air" fill="#4b93b8"><path d="M110 40c8 12 12 18 12 25a12 12 0 0 1-24 0c0-7 4-13 12-25z"/><path d="M150 20c8 12 12 18 12 25a12 12 0 0 1-24 0c0-7 4-13 12-25z"/><path d="M190 40c8 12 12 18 12 25a12 12 0 0 1-24 0c0-7 4-13 12-25z"/></g>
 <g class="batang"><path d="M150 214V92" fill="none" stroke="#465c40" stroke-width="7" stroke-linecap="round"/><path class="d1" d="M150 186c-40 2-56-20-58-44 38-2 58 14 58 44z" fill="#6d8a62"/><path class="d2" d="M150 160c36 0 54-20 55-44-36-1-55 16-55 44z" fill="#5a7650"/><path class="d3" d="M150 128c-28 0-42-16-43-36 28 0 43 12 43 36z" fill="#7f9c73"/>
-<g class="bunga"><g fill="#f5b8c0"><circle cx="150" cy="58" r="15"/><circle cx="173" cy="75" r="15"/><circle cx="164" cy="102" r="15"/><circle cx="136" cy="102" r="15"/><circle cx="127" cy="75" r="15"/></g><circle cx="150" cy="82" r="14" fill="#74303a"/></g></g>
-<path d="M92 208h116l-13 74a10 10 0 0 1-10 8h-70a10 10 0 0 1-10-8z" fill="#74303a"/><rect x="84" y="200" width="132" height="24" rx="8" fill="#8d404b"/></svg>
+<g class="bunga"><g fill="#f5b8c0"><circle cx="150" cy="58" r="15"/><circle cx="173" cy="75" r="15"/><circle cx="164" cy="102" r="15"/><circle cx="136" cy="102" r="15"/><circle cx="127" cy="75" r="15"/></g><circle cx="150" cy="82" r="14" fill="#b02a47"/></g></g>
+<path d="M92 208h116l-13 74a10 10 0 0 1-10 8h-70a10 10 0 0 1-10-8z" fill="#b02a47"/><rect x="84" y="200" width="132" height="24" rx="8" fill="#8d404b"/></svg>
 <button type="button" class="siram">Siram tanaman</button></div></div>
             </div>
         </article>
@@ -49,6 +52,7 @@
                     <h3>Implementasi SDN (Ryu &amp; Mininet)</h3>
                     <p class="opacity-80 mb-4">Network dan SDN</p>
                     <p class="max-w-[32rem]">Simulasi dan implementasi Software Defined Networking (SDN) menggunakan arsitektur controller Ryu dan Mininet untuk mengelola topologi jaringan.</p>
+                    <ul class="tag" aria-label="Teknologi"><li>Ryu</li><li>Mininet</li><li>OpenFlow</li></ul>
                     <p class="mt-7 flex flex-wrap items-center gap-x-6 gap-y-4"><a href="https://hackmd.io/@pw69oc8DQC24u8J4Fwx-fQ/B19w99VJzl" target="_blank" rel="noopener" class="font-semibold underline underline-offset-4 decoration-2 hover:no-underline">Baca di HackMD</a></p>
                 </div>
                 <div class="panel-gambar"><div class="ryu"><img src="{% static 'img/ryu.png' %}" alt="Logo Ryu"><img src="{% static 'img/mininet.png' %}" alt="Mininet"></div></div>
@@ -60,24 +64,26 @@
                     <h3>Website Monitoring Jaringan</h3>
                     <p class="opacity-80 mb-4">Backend dan monitoring</p>
                     <p class="max-w-[32rem]">Membangun sistem monitoring jaringan berbasis website menggunakan framework Django yang diintegrasikan dengan environment Docker.</p>
+                    <ul class="tag" aria-label="Teknologi"><li>Django</li><li>Docker</li></ul>
                     <p class="mt-7 flex flex-wrap items-center gap-x-6 gap-y-4"><a href="https://github.com/shrlyza22/Final-Project-Netdev.git" target="_blank" rel="noopener" class="font-semibold underline underline-offset-4 decoration-2 hover:no-underline">Lihat source code</a></p>
                 </div>
                 <div class="panel-gambar"><div class="duet"><img src="{% static 'img/logo/django.svg' %}" alt="Django"><img src="{% static 'img/logo/docker.svg' %}" alt="Docker"></div></div>
             </div>
         </article>
-        <article class="panel bg-bata text-white" style="--n:5">
+        <article class="panel bg-ceri text-white" style="--n:5">
             <div class="panel-isi">
                 <div class="panel-teks">
                     <h3>Learning Containerization</h3>
                     <p class="opacity-80 mb-4">DevOps dan containerization</p>
                     <p class="max-w-[32rem]">Dokumentasi komprehensif mengenai perjalanan belajar Docker dan arsitektur Django, dicatat secara mendetail menggunakan HackMD.</p>
+                    <ul class="tag" aria-label="Teknologi"><li>Docker</li><li>Django</li></ul>
                     <p class="mt-7 flex flex-wrap items-center gap-x-6 gap-y-4"><a href="https://hackmd.io/@shrlyza22/ByO8lBqUWg" target="_blank" rel="noopener" class="font-semibold underline underline-offset-4 decoration-2 hover:no-underline">Baca di HackMD</a></p>
                 </div>
                 <div class="panel-gambar"><div class="kontainer" aria-hidden="true"><span style="--k:0"></span><span style="--k:1"></span><span style="--k:2"></span><span style="--k:3"></span><span style="--k:4"></span><img src="{% static 'img/logo/docker.svg' %}" alt=""></div></div>
             </div>
         </article>
         <p class="mt-14">
-            <a href="{% static 'assets/portopdf.pdf' %}" target="_blank" rel="noopener" class="inline-block bg-bata text-white font-semibold rounded-full px-7 py-3 hover:bg-marun transition-colors">Lihat portofolio lengkap (PDF)</a>
+            <a href="{% static 'assets/portopdf.pdf' %}" target="_blank" rel="noopener" class="inline-block bg-ceri text-white font-semibold rounded-full px-7 py-3 hover:bg-marun transition-colors">Lihat portofolio lengkap (PDF)</a>
         </p>
     </div>
 </section>
