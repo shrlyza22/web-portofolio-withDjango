@@ -31,14 +31,12 @@
 
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&display=swap" rel="stylesheet">
-    <!-- Devicon untuk logo teknologi -->
-    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
-    <link rel="stylesheet" href="{% static 'style.css' %}?v=3.0">
+    <link rel="stylesheet" href="{% static 'style.css' %}?v=4.0">
 
     <!-- Alpine.js untuk menu di HP -->
     <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
 </head>
-<body class="font-sans bg-blush text-marun text-[17px] leading-relaxed antialiased">
+<body class="font-sans bg-blush text-marun text-[17px] leading-relaxed antialiased overflow-x-clip">
 
     {% include 'navbar.html' %}
 
@@ -55,5 +53,8 @@
     <footer class="bg-marun text-pink text-center text-sm px-6 pb-8">
         <p>&copy; 2026 Sheren Aulia Azahra. Dibuat dengan Django dan Tailwind.</p>
     </footer>
+
+    <script src="{% static 'vendor/matter.min.js' %}"></script>
+    <script src="{% static 'script.js' %}?v=4.0"></script>
 </body>
 </html>

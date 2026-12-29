@@ -1,17 +1,28 @@
 {% load static %}
-<section id="home" class="bg-marun text-blush overflow-hidden scroll-mt-20">
-    <div class="max-w-6xl mx-auto px-6 pt-10 lg:pt-6 grid lg:grid-cols-[1fr_auto] gap-x-12 gap-y-12 items-end">
-        <div class="lg:pb-20">
-            <p class="text-pink text-xl mb-5">Halo, perkenalkan aku</p>
-            <h1 class="hero-name font-semibold mb-8">Sheren<br>Aulia</h1>
-            <p class="max-w-[34rem] text-lg mb-8">
-                Mahasiswa Teknologi Informasi dengan minat mendalam pada infrastruktur jaringan modern. Berfokus pada inovasi dan implementasi Software-Defined Networking (SDN) serta ekosistem Cloud-Native.
-            </p>
-            <div class="flex flex-wrap items-center gap-x-6 gap-y-4">
-                <a href="#proyek" class="inline-block bg-pink text-marun font-semibold rounded-full px-7 py-3 hover:bg-white transition-colors">Lihat proyek</a>
-                <a href="{% static 'assets/cv.pdf' %}" target="_blank" rel="noopener" class="font-semibold underline underline-offset-4 hover:text-pink">Unduh CV</a>
-            </div>
+<section id="home" class="hero bg-marun text-blush scroll-mt-20">
+    <div class="hero-panggung">
+        <h1 aria-label="Sheren Aulia">
+            <span class="nama nama-1" aria-hidden="true"><span class="huruf" style="--i:0">S</span><span class="huruf" style="--i:1">h</span><span class="huruf" style="--i:2">e</span><span class="huruf" style="--i:3">r</span><span class="huruf" style="--i:4">e</span><span class="huruf" style="--i:5">n</span></span>
+            <span class="nama nama-2" aria-hidden="true"><span class="huruf" style="--i:6">A</span><span class="huruf" style="--i:7">u</span><span class="huruf" style="--i:8">l</span><span class="huruf" style="--i:9">i</span><span class="huruf" style="--i:10">a</span></span>
+        </h1>
+        <img src="{% static 'img/profile.jpg' %}?v=2" width="570" height="590" alt="Sheren Aulia berpose dengan kedua tangan di dekat wajah" class="hero-foto">
+        <span class="stiker stiker-1" data-gerak="38" aria-hidden="true"><img src="{% static 'img/logo/docker.svg' %}" alt=""></span>
+        <span class="stiker stiker-2" data-gerak="-26" aria-hidden="true"><img src="{% static 'img/logo/laravel.svg' %}" alt=""></span>
+        <span class="stiker stiker-3" data-gerak="50" aria-hidden="true"><img src="{% static 'img/espressif.svg' %}" alt=""></span>
+        <span class="stiker stiker-4" data-gerak="-44" aria-hidden="true"><img src="{% static 'img/logo/python.svg' %}" alt=""></span>
+    </div>
+    <div class="hero-teks">
+        <p class="text-lg mb-7">
+            Halo! Aku mahasiswa Teknologi Informasi yang berfokus pada Software-Defined Networking (SDN) dan ekosistem Cloud-Native.
+        </p>
+        <div class="flex flex-wrap items-center gap-x-6 gap-y-4">
+            <a href="#proyek" class="inline-block bg-pink text-marun font-semibold rounded-full px-7 py-3 hover:bg-white transition-colors">Lihat proyek</a>
+            <a href="{% static 'assets/cv.pdf' %}" target="_blank" rel="noopener" class="font-semibold underline underline-offset-4 hover:text-pink">Unduh CV</a>
         </div>
-        <img src="{% static 'img/profile.jpg' %}?v=2" width="570" height="590" alt="Sheren Aulia berpose dengan kedua tangan di dekat wajah" class="w-full max-w-[26rem] lg:max-w-none lg:w-[30rem] mx-auto rounded-t-full">
     </div>
 </section>
+
+<!-- Pita yang bergeser mengikuti scroll -->
+<div class="pita" aria-hidden="true">
+    <div class="pita-isi"><span>Networking</span><i></i><span>SDN</span><i></i><span>Cloud-Native</span><i></i><span>DevOps</span><i></i><span>IoT</span><i></i><span>Networking</span><i></i><span>SDN</span><i></i><span>Cloud-Native</span><i></i><span>DevOps</span><i></i><span>IoT</span><i></i><span>Networking</span><i></i><span>SDN</span><i></i><span>Cloud-Native</span><i></i><span>DevOps</span><i></i><span>IoT</span><i></i><span>Networking</span><i></i><span>SDN</span><i></i><span>Cloud-Native</span><i></i><span>DevOps</span><i></i><span>IoT</span><i></i></div>
+</div>

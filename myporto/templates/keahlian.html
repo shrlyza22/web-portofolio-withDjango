@@ -1,43 +1,32 @@
 {% load static %}
-<section id="keahlian" class="bg-sage py-20 lg:py-24 scroll-mt-20">
+<section id="keahlian" class="bg-sage pt-24 lg:pt-28 scroll-mt-20">
     <div class="max-w-6xl mx-auto px-6">
-        <h2 class="text-4xl md:text-5xl font-semibold tracking-tight mb-12">Keahlian teknis</h2>
-        <div class="grid md:grid-cols-2 gap-x-16 gap-y-12">
-            <div>
-                <h3 class="text-2xl font-semibold mb-5">Networking &amp; SDN</h3>
-                <ul class="flex flex-wrap gap-x-7 gap-y-5">
-                    <li class="flex items-center gap-2.5"><svg class="h-9 w-9 text-bata" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="16" y="16" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="9" y="2" width="6" height="6" rx="1"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3M12 12V8"/></svg><span>SDN</span></li>
-                    <li class="flex items-center gap-2.5"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" alt="" class="h-9 w-9 object-contain"><span>Linux</span></li>
-                    <li class="flex items-center gap-2.5"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg" alt="" class="h-9 w-9 object-contain"><span>Bash</span></li>
-                </ul>
-            </div>
-            <div>
-                <h3 class="text-2xl font-semibold mb-5">System &amp; DevOps</h3>
-                <ul class="flex flex-wrap gap-x-7 gap-y-5">
-                    <li class="flex items-center gap-2.5"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ubuntu/ubuntu-original.svg" alt="" class="h-9 w-9 object-contain"><span>Ubuntu</span></li>
-                    <li class="flex items-center gap-2.5"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="" class="h-9 w-9 object-contain"><span>Docker</span></li>
-                    <li class="flex items-center gap-2.5"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="" class="h-9 w-9 object-contain"><span>Git</span></li>
-                    <li class="flex items-center gap-2.5"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="" class="h-9 w-9 object-contain"><span>VS Code</span></li>
-                </ul>
-            </div>
-            <div>
-                <h3 class="text-2xl font-semibold mb-5">Programming &amp; Backend</h3>
-                <ul class="flex flex-wrap gap-x-7 gap-y-5">
-                    <li class="flex items-center gap-2.5"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="" class="h-9 w-9 object-contain"><span>Python</span></li>
-                    <li class="flex items-center gap-2.5"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original.svg" alt="" class="h-9 w-9 object-contain"><span>Go</span></li>
-                    <li class="flex items-center gap-2.5"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" alt="" class="h-9 w-9 object-contain"><span>C++</span></li>
-                    <li class="flex items-center gap-2.5"><i class="devicon-django-plain text-[36px] leading-none text-[#0c4b33]" aria-hidden="true"></i><span>Django</span></li>
-                    <li class="flex items-center gap-2.5"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" alt="" class="h-9 w-9 object-contain"><span>Laravel</span></li>
-                </ul>
-            </div>
-            <div>
-                <h3 class="text-2xl font-semibold mb-5">IoT &amp; Embedded</h3>
-                <ul class="flex flex-wrap gap-x-7 gap-y-5">
-                    <li class="flex items-center gap-2.5"><img src="{% static 'img/espressif.svg' %}" alt="" class="h-9 w-9 object-contain"><span>ESP32</span></li>
-                    <li class="flex items-center gap-2.5"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-original.svg" alt="" class="h-9 w-9 object-contain"><span>Arduino</span></li>
-                    <li class="flex items-center gap-2.5"><img src="{% static 'img/nodered.svg' %}" alt="" class="h-9 w-9 object-contain"><span>Node-RED</span></li>
-                </ul>
-            </div>
+        <div class="flex flex-wrap items-end justify-between gap-x-10 gap-y-4 mb-8">
+            <h2 class="text-4xl md:text-5xl font-semibold tracking-tight ">Keahlian teknis</h2>
+            <p id="petunjuk-keahlian" class="text-lg" hidden>Seret dan lempar saja, nggak bakal rusak.</p>
+        </div>
+        <div class="flex flex-wrap gap-3" role="group" aria-label="Sorot kategori keahlian">
+            <button type="button" class="kategori k-net" data-kategori="net" aria-pressed="false">Networking &amp; SDN</button>
+            <button type="button" class="kategori k-sys" data-kategori="sys" aria-pressed="false">System &amp; DevOps</button>
+            <button type="button" class="kategori k-prog" data-kategori="prog" aria-pressed="false">Programming &amp; Backend</button>
+            <button type="button" class="kategori k-iot" data-kategori="iot" aria-pressed="false">IoT &amp; Embedded</button>
         </div>
     </div>
+    <ul id="kolam" class="kolam">
+        <li class="keping k-net" data-kategori="net"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="16" y="16" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="9" y="2" width="6" height="6" rx="1"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3M12 12V8"/></svg><span>SDN</span></li>
+        <li class="keping k-net" data-kategori="net"><img src="{% static 'img/logo/linux.svg' %}" alt="" draggable="false"><span>Linux</span></li>
+        <li class="keping k-net" data-kategori="net"><img src="{% static 'img/logo/bash.svg' %}" alt="" draggable="false"><span>Bash</span></li>
+        <li class="keping k-sys" data-kategori="sys"><img src="{% static 'img/logo/ubuntu.svg' %}" alt="" draggable="false"><span>Ubuntu</span></li>
+        <li class="keping k-sys" data-kategori="sys"><img src="{% static 'img/logo/docker.svg' %}" alt="" draggable="false"><span>Docker</span></li>
+        <li class="keping k-sys" data-kategori="sys"><img src="{% static 'img/logo/git.svg' %}" alt="" draggable="false"><span>Git</span></li>
+        <li class="keping k-sys" data-kategori="sys"><img src="{% static 'img/logo/vscode.svg' %}" alt="" draggable="false"><span>VS Code</span></li>
+        <li class="keping k-prog" data-kategori="prog"><img src="{% static 'img/logo/python.svg' %}" alt="" draggable="false"><span>Python</span></li>
+        <li class="keping k-prog" data-kategori="prog"><img src="{% static 'img/logo/go.svg' %}" alt="" draggable="false"><span>Go</span></li>
+        <li class="keping k-prog" data-kategori="prog"><img src="{% static 'img/logo/cplusplus.svg' %}" alt="" draggable="false"><span>C++</span></li>
+        <li class="keping k-prog" data-kategori="prog"><img src="{% static 'img/logo/django.svg' %}" alt="" draggable="false"><span>Django</span></li>
+        <li class="keping k-prog" data-kategori="prog"><img src="{% static 'img/logo/laravel.svg' %}" alt="" draggable="false"><span>Laravel</span></li>
+        <li class="keping k-iot" data-kategori="iot"><img src="{% static 'img/espressif.svg' %}" alt="" draggable="false"><span>ESP32</span></li>
+        <li class="keping k-iot" data-kategori="iot"><img src="{% static 'img/logo/arduino.svg' %}" alt="" draggable="false"><span>Arduino</span></li>
+        <li class="keping k-iot" data-kategori="iot"><img src="{% static 'img/nodered.svg' %}" alt="" draggable="false"><span>Node-RED</span></li>
+    </ul>
 </section>
