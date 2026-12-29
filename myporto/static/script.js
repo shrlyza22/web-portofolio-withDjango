@@ -170,7 +170,7 @@
         const benda = new Map();
 
         function ukurKolam() {
-            L = kolam.clientWidth; T = kolam.clientHeight;
+            L = kolam.clientWidth; T = kolam.clientHeight - 24; // di atas tepi renda
             Composite.remove(mesin.world, dinding);
             const o = { isStatic: true, friction: 0.5 };
             dinding = [
