@@ -163,17 +163,8 @@ body { background: linear-gradient(#f5b8c0 0 40rem, #fbeced 40rem); }
 .tag li { padding: .3rem .85rem; border: 1.5px solid; border-radius: 99px; font-size: .95rem; font-weight: 600; line-height: 1.4; }
 .layar { width: 100%; border-radius: 1rem; rotate: 4deg; transition: rotate .5s cubic-bezier(.3, 1.6, .5, 1), scale .5s cubic-bezier(.3, 1.6, .5, 1); }
 .panel:hover .layar { rotate: 0deg; scale: 1.04; }
-.zta { width: min(100%, 27rem); padding: 1.5rem; border-radius: 1.75rem; background: #fff; }
-.zta-pilih { display: grid; grid-template-columns: repeat(3, 1fr); gap: .25rem; padding: .25rem; border-radius: 99px; background: #fbeced; }
-.zta-pilih button { min-height: 44px; border-radius: 99px; font-weight: 600; transition: background-color .2s, color .2s; }
-.zta-pilih button[aria-pressed="true"] { background: #b02a47; color: #fff; }
-.zta-skor { display: flex; align-items: baseline; gap: .75rem; margin: 1.25rem 0 1rem; font-weight: 600; }
-.zta-skor span { font-family: Gabarito, sans-serif; font-size: clamp(4rem, 9vw, 6rem); font-weight: 900; line-height: .9; letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
-.zta ul { display: grid; gap: .5rem; }
-.zta li { display: flex; justify-content: space-between; padding: .75rem 1.1rem; border-radius: 1rem; background: #dfe8d9; font-weight: 600; transition: background-color .3s; }
-.zta b::before { content: "Terbuka"; }
-.zta[data-tingkat="1"] li:first-child, .zta[data-tingkat="2"] li { background: #f7d3d8; }
-.zta[data-tingkat="1"] li:first-child b::before, .zta[data-tingkat="2"] b::before { content: "Diblokir"; }
+.perisai { width: min(62%, 17rem); rotate: -6deg; transition: rotate .4s; }
+.panel:hover .perisai { rotate: 4deg; }
 .topologi { width: 100%; max-width: 32rem; }
 .tanaman { display: grid; justify-items: center; gap: 1rem; }
 .tanaman svg { height: clamp(12rem, 36svh, 20rem); overflow: visible; }
