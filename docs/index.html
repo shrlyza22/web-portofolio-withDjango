@@ -70,16 +70,17 @@
             <span>SHEREN<span class="navbar-logo-accent">.DEV</span></span>
         </a>
 
-        <ul class="hidden md:flex space-x-6 text-sm font-semibold font-mono">
+        <ul class="hidden lg:flex space-x-6 text-sm font-semibold font-mono">
             <li><a href="#home" class="hover:text-accent transition duration-300">~/beranda</a></li>
             <li><a href="#tentang" class="hover:text-accent transition duration-300">~/tentang</a></li>
             <li><a href="#pendidikan" class="hover:text-accent transition duration-300">~/pendidikan</a></li>
+            <li><a href="#pengalaman" class="hover:text-accent transition duration-300">~/pengalaman</a></li>
             <li><a href="#keahlian" class="hover:text-accent transition duration-300">~/keahlian</a></li>
             <li><a href="#proyek" class="hover:text-accent transition duration-300">~/proyek</a></li>
             <li><a href="#kontak" class="hover:text-accent transition duration-300">~/kontak</a></li>
         </ul>
 
-        <div class="md:hidden flex items-center">
+        <div class="lg:hidden flex items-center">
             <button @click="open = !open" class="text-textMain focus:outline-none hover:text-accent transition">
                 <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" :class="{'hidden': open, 'inline-flex': !open }" d="M4 6h16M4 12h16m-7 6h7"></path>
@@ -90,11 +91,12 @@
     </div>
 
     <!-- Mobile Menu -->
-    <div x-show="open" @click.away="open = false" x-transition class="md:hidden glass-card border-t border-slate-700/50 shadow-lg">
+    <div x-show="open" @click.away="open = false" x-transition class="lg:hidden glass-card border-t border-slate-700/50 shadow-lg">
         <ul class="flex flex-col space-y-4 px-4 py-6 text-sm font-semibold text-center font-mono">
             <li><a @click="open = false" href="#home" class="block hover:text-accent transition duration-300">~/beranda</a></li>
             <li><a @click="open = false" href="#tentang" class="block hover:text-accent transition duration-300">~/tentang</a></li>
             <li><a @click="open = false" href="#pendidikan" class="block hover:text-accent transition duration-300">~/pendidikan</a></li>
+            <li><a @click="open = false" href="#pengalaman" class="block hover:text-accent transition duration-300">~/pengalaman</a></li>
             <li><a @click="open = false" href="#keahlian" class="block hover:text-accent transition duration-300">~/keahlian</a></li>
             <li><a @click="open = false" href="#proyek" class="block hover:text-accent transition duration-300">~/proyek</a></li>
             <li><a @click="open = false" href="#kontak" class="block hover:text-accent transition duration-300">~/kontak</a></li>
@@ -305,7 +307,7 @@ document.addEventListener("DOMContentLoaded", function() {
         <section id="pendidikan" class="py-24 scroll-mt-24 bg-slate-900/40 relative z-10 overflow-hidden" data-aos="fade-left" data-aos-duration="1200">
         <div class="max-w-4xl mx-auto px-4">
             <div class="text-center mb-16" data-aos="fade-up">
-                <h2 class="text-4xl font-bold text-textMain mb-2 font-display">Pendidikan <span class="text-accent">& Pengalaman</span></h2>
+                <h2 class="text-4xl font-bold text-textMain mb-2 font-display">Riwayat <span class="text-accent">Pendidikan</span></h2>
                 <div class="w-16 h-1 bg-accent mx-auto rounded-full"></div>
             </div>
 
@@ -324,6 +326,31 @@ document.addEventListener("DOMContentLoaded", function() {
                     </div>
                 </div>
 
+                <!-- Timeline Item 2 (SMA/SMK) -->
+                <div class="mb-10 ml-8 relative group">
+                    <span class="absolute -left-[42px] top-1.5 flex items-center justify-center w-8 h-8 rounded-full bg-slate-900 border-4 border-accent2 shadow-lg group-hover:scale-125 transition-transform duration-300"></span>
+                    <div class="glass-card rounded-2xl p-6 shadow-sm hover:shadow-lg hover:shadow-accent2/20 transition-all duration-300 transform group-hover:-translate-y-1">
+                        <div class="flex flex-col md:flex-row md:items-center justify-between mb-2">
+                            <h3 class="text-xl font-bold text-textMain">SMAN 1 Indramayu</h3>
+                            <span class="text-accent2 font-semibold bg-slate-800/60 px-3 py-1 rounded-full text-sm mt-2 md:mt-0 w-fit font-mono">2021 - 2024</span>
+                        </div>
+                        <h4 class="text-lg text-textMuted font-medium mb-3">Jurusan MIPA</h4>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+        <section id="pengalaman" class="py-24 scroll-mt-24 relative z-10 overflow-hidden" data-aos="fade-up" data-aos-duration="1200">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl font-bold text-textMain mb-2 font-display">Pengalaman <span class="text-accent">Saya</span></h2>
+                <div class="w-16 h-1 bg-accent mx-auto rounded-full"></div>
+            </div>
+
+            <div class="relative border-l-4 border-accent/25 ml-4 md:ml-8" data-aos="fade-up" data-aos-delay="200">
+
                 <!-- Timeline Item (NetSchool) -->
                 <div class="mb-10 ml-8 relative group">
                     <span class="absolute -left-[42px] top-1.5 flex items-center justify-center w-8 h-8 rounded-full bg-slate-900 border-4 border-cyan-400 shadow-lg group-hover:scale-125 transition-transform duration-300"></span>
@@ -337,18 +364,6 @@ document.addEventListener("DOMContentLoaded", function() {
                             <li>NetSchool 2025: mempelajari dasar jaringan komputer, Linux, dan Python.</li>
                             <li>NetSchool 26: mengajar Python.</li>
                         </ul>
-                    </div>
-                </div>
-
-                <!-- Timeline Item 2 (SMA/SMK) -->
-                <div class="mb-10 ml-8 relative group">
-                    <span class="absolute -left-[42px] top-1.5 flex items-center justify-center w-8 h-8 rounded-full bg-slate-900 border-4 border-accent2 shadow-lg group-hover:scale-125 transition-transform duration-300"></span>
-                    <div class="glass-card rounded-2xl p-6 shadow-sm hover:shadow-lg hover:shadow-accent2/20 transition-all duration-300 transform group-hover:-translate-y-1">
-                        <div class="flex flex-col md:flex-row md:items-center justify-between mb-2">
-                            <h3 class="text-xl font-bold text-textMain">SMAN 1 Indramayu</h3>
-                            <span class="text-accent2 font-semibold bg-slate-800/60 px-3 py-1 rounded-full text-sm mt-2 md:mt-0 w-fit font-mono">2021 - 2024</span>
-                        </div>
-                        <h4 class="text-lg text-textMuted font-medium mb-3">Jurusan MIPA</h4>
                     </div>
                 </div>
 
@@ -439,19 +454,20 @@ document.addEventListener("DOMContentLoaded", function() {
                     <p class="text-textMuted text-sm">Integrasi jaringan inti 5G Open5GS dan simulator UERANSIM di Docker dengan Open vSwitch (OVS) dan controller Ryu, dijalankan dalam satu VM.</p>
                 </div>
 
-                <!-- SDN, Ryu, Mininet -->
+                <!-- Dompetku (Laravel) -->
                 <div class="w-full md:w-[calc((100%-4rem)/3)] glass-card rounded-2xl p-6 relative group hover:-translate-y-2 transition-transform duration-300" data-aos="fade-up" data-aos-delay="200">
-                    <div class="h-40 bg-accent/10 rounded-xl mb-6 flex flex-col items-center justify-center gap-2 overflow-hidden p-2">
-                        <img src="/static/img/ryu.png" alt="Ryu Logo" class="h-14 w-auto group-hover:scale-110 transition-transform duration-300 object-contain">
-                        <img src="/static/img/mininet.png" alt="Mininet Logo" class="h-10 w-auto group-hover:scale-110 transition-transform duration-300 object-contain">
+                    <div class="h-40 bg-accent2/10 rounded-xl mb-6 overflow-hidden">
+                        <img src="/static/img/dompetku.jpg" alt="Tampilan dashboard Dompetku" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-300">
                     </div>
-                    <span class="text-xs font-bold text-accent bg-accent/10 px-2 py-1 rounded-full mb-3 inline-block font-mono">Network/SDN</span>
-                    <h3 class="text-xl font-bold text-textMain mb-3">Implementasi SDN (Ryu & Mininet)</h3>
-                    <p class="text-textMuted text-sm mb-4">Simulasi dan implementasi Software Defined Networking (SDN) menggunakan arsitektur controller Ryu dan Mininet untuk mengelola topologi jaringan.</p>
-                    <a href="https://hackmd.io/@pw69oc8DQC24u8J4Fwx-fQ/B19w99VJzl" target="_blank" class="inline-flex items-center gap-2 text-accent font-semibold hover:text-accent2 transition-colors">
-                        <svg class="w-6 h-6 fill-current" viewBox="0 0 208 128"><path d="M30 98V30h20l20 25 20-25h20v68H90V59L70 84 50 59v39H30zm125 0l-30-33h20V30h20v35h20l-30 33z"/></svg>
-                        Baca di HackMD
-                    </a>
+                    <span class="text-xs font-bold text-accent2 bg-accent2/10 px-2 py-1 rounded-full mb-3 inline-block font-mono">Web/Laravel</span>
+                    <h3 class="text-xl font-bold text-textMain mb-3">Dompetku</h3>
+                    <p class="text-textMuted text-sm mb-4">Aplikasi manajemen keuangan pribadi berbasis Laravel dan MySQL, dengan pencatatan multi-dompet, limit anggaran, laporan PDF, dan bot Telegram.</p>
+                    <div class="flex flex-wrap gap-x-5 gap-y-2">
+                        <a href="https://web-production-d7f8e3d6.up.railway.app" target="_blank" class="inline-flex items-center gap-2 text-accent font-semibold hover:text-accent2 transition-colors">Coba Demo</a>
+                        <a href="https://github.com/shrlyza22/Dompetku" target="_blank" class="inline-flex items-center gap-2 text-accent font-semibold hover:text-accent2 transition-colors">
+                            <i class="devicon-github-original text-xl"></i> Source Code
+                        </a>
+                    </div>
                 </div>
 
                 <!-- Penyiram Tanaman Otomatis (ESP32, Node-RED) -->
@@ -465,8 +481,23 @@ document.addEventListener("DOMContentLoaded", function() {
                     <p class="text-textMuted text-sm">Sistem penyiraman tanaman otomatis berbasis ESP32 yang dilengkapi dashboard Node-RED.</p>
                 </div>
 
-                <!-- Django & Docker -->
+                <!-- SDN, Ryu, Mininet -->
                 <div class="w-full md:w-[calc((100%-4rem)/3)] glass-card rounded-2xl p-6 relative group hover:-translate-y-2 transition-transform duration-300" data-aos="fade-up" data-aos-delay="100">
+                    <div class="h-40 bg-accent/10 rounded-xl mb-6 flex flex-col items-center justify-center gap-2 overflow-hidden p-2">
+                        <img src="/static/img/ryu.png" alt="Ryu Logo" class="h-14 w-auto group-hover:scale-110 transition-transform duration-300 object-contain">
+                        <img src="/static/img/mininet.png" alt="Mininet Logo" class="h-10 w-auto group-hover:scale-110 transition-transform duration-300 object-contain">
+                    </div>
+                    <span class="text-xs font-bold text-accent bg-accent/10 px-2 py-1 rounded-full mb-3 inline-block font-mono">Network/SDN</span>
+                    <h3 class="text-xl font-bold text-textMain mb-3">Implementasi SDN (Ryu & Mininet)</h3>
+                    <p class="text-textMuted text-sm mb-4">Simulasi dan implementasi Software Defined Networking (SDN) menggunakan arsitektur controller Ryu dan Mininet untuk mengelola topologi jaringan.</p>
+                    <a href="https://hackmd.io/@pw69oc8DQC24u8J4Fwx-fQ/B19w99VJzl" target="_blank" class="inline-flex items-center gap-2 text-accent font-semibold hover:text-accent2 transition-colors">
+                        <svg class="w-6 h-6 fill-current" viewBox="0 0 208 128"><path d="M30 98V30h20l20 25 20-25h20v68H90V59L70 84 50 59v39H30zm125 0l-30-33h20V30h20v35h20l-30 33z"/></svg>
+                        Baca di HackMD
+                    </a>
+                </div>
+
+                <!-- Django & Docker -->
+                <div class="w-full md:w-[calc((100%-4rem)/3)] glass-card rounded-2xl p-6 relative group hover:-translate-y-2 transition-transform duration-300" data-aos="fade-up" data-aos-delay="200">
                     <div class="h-40 bg-cyan-400/10 rounded-xl mb-6 flex items-center justify-center gap-4 overflow-hidden p-4">
                         <i class="devicon-django-plain text-[80px] text-[#44b78b] drop-shadow-[0_0_12px_rgba(68,183,139,0.6)] transition-transform duration-300 group-hover:scale-110"></i>
                     </div>
@@ -479,7 +510,7 @@ document.addEventListener("DOMContentLoaded", function() {
                 </div>
 
                 <!-- Docker -->
-                <div class="w-full md:w-[calc((100%-4rem)/3)] glass-card rounded-2xl p-6 relative group hover:-translate-y-2 transition-transform duration-300" data-aos="fade-up" data-aos-delay="200">
+                <div class="w-full md:w-[calc((100%-4rem)/3)] glass-card rounded-2xl p-6 relative group hover:-translate-y-2 transition-transform duration-300" data-aos="fade-up" data-aos-delay="300">
                     <div class="h-40 bg-accent2/10 rounded-xl mb-6 flex items-center justify-center overflow-hidden p-4">
                         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker Logo" class="h-24 w-auto group-hover:scale-110 transition-transform duration-300 drop-shadow-[0_0_12px_rgba(56,189,248,0.6)]">
                     </div>
