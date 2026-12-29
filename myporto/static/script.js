@@ -14,11 +14,9 @@
     }
 
     // Semua efek yang mengikuti scroll, dihitung sekali per frame
-    const pita = $('.pita-isi');
     const panel = $$('.panel');
     const bertumpuk = matchMedia('(min-width: 900px) and (min-height: 640px)');
     function saatScroll() {
-        if (pita) pita.style.transform = `translateX(${-scrollY * 0.45 % (pita.scrollWidth / 4)}px)`;
         if (kata.length) {
             const r = cerita.getBoundingClientRect();
             const maju = (innerHeight * 0.85 - r.top) / (r.height + innerHeight * 0.3);

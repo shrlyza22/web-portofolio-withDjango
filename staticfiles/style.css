@@ -111,11 +111,6 @@ body { background: linear-gradient(#f5b8c0 0 40rem, #fbeced 40rem); }
     .hero-teks { position: absolute; bottom: 4.75rem; left: max(5%, calc(50% - 40rem)); width: 24vw; min-width: 17rem; max-width: 20rem; padding: 0; }
 }
 
-/* ---------- Pita ---------- */
-.pita { position: relative; z-index: 5; overflow: clip; margin: -1.6rem -2vw -2.4rem; background: #b02a47; color: #fff; rotate: -1.6deg; }
-.pita-isi { display: flex; align-items: center; width: max-content; gap: 2rem; padding: .7rem 0 .9rem; font-size: clamp(1.9rem, 4vw, 3.25rem); font-family: Gabarito, sans-serif; font-weight: 700; letter-spacing: -.02em; line-height: 1.1; will-change: transform; }
-.pita-isi i { width: .85em; height: .85em; background: #f5b8c0; mask: var(--bunga) center / contain no-repeat; }
-
 /* ---------- Tentang ---------- */
 .cerita { font-family: Gabarito, sans-serif; font-size: clamp(1.75rem, 4.1vw, 3.4rem); font-weight: 700; line-height: 1.16; letter-spacing: -.03em; text-wrap: pretty; }
 .cerita span { transition: color .35s; }
