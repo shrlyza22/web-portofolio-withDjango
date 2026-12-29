@@ -31,7 +31,7 @@
 
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="static/style.css?v=4.0">
+    <link rel="stylesheet" href="static/style.css?v=5.0">
 
     <!-- Alpine.js untuk menu di HP -->
     <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
@@ -80,10 +80,14 @@
             <span class="nama nama-2" aria-hidden="true"><span class="huruf" style="--i:6">A</span><span class="huruf" style="--i:7">u</span><span class="huruf" style="--i:8">l</span><span class="huruf" style="--i:9">i</span><span class="huruf" style="--i:10">a</span></span>
         </h1>
         <img src="static/img/profile.jpg?v=2" width="570" height="590" alt="Sheren Aulia berpose dengan kedua tangan di dekat wajah" class="hero-foto">
-        <span class="stiker stiker-1" data-gerak="38" aria-hidden="true"><img src="static/img/logo/docker.svg" alt=""></span>
-        <span class="stiker stiker-2" data-gerak="-26" aria-hidden="true"><img src="static/img/logo/laravel.svg" alt=""></span>
-        <span class="stiker stiker-3" data-gerak="50" aria-hidden="true"><img src="static/img/espressif.svg" alt=""></span>
-        <span class="stiker stiker-4" data-gerak="-44" aria-hidden="true"><img src="static/img/logo/python.svg" alt=""></span>
+        <svg class="kabel" aria-label="Jaringan antar teknologi"></svg>
+        <span class="simpul simpul-a" data-simpul="docker" data-nama="Docker" data-besar="71,13" data-kecil="91,24"><img src="static/img/logo/docker.svg" alt="Docker" draggable="false"></span>
+        <span class="simpul simpul-b" data-simpul="git" data-nama="Git" data-besar="90,15" data-kecil=""><img src="static/img/logo/git.svg" alt="Git" draggable="false"></span>
+        <span class="simpul simpul-c" data-simpul="esp32" data-nama="ESP32" data-besar="81,34" data-kecil="91,56"><img src="static/img/espressif.svg" alt="ESP32" draggable="false"></span>
+        <span class="simpul simpul-b" data-simpul="laravel" data-nama="Laravel" data-besar="27,49" data-kecil="9,42"><img src="static/img/logo/laravel.svg" alt="Laravel" draggable="false"></span>
+        <span class="simpul simpul-a" data-simpul="linux" data-nama="Linux" data-besar="7,49" data-kecil=""><img src="static/img/logo/linux.svg" alt="Linux" draggable="false"></span>
+        <span class="simpul simpul-d" data-simpul="python" data-nama="Python" data-besar="33,83" data-kecil="9,84"><img src="static/img/logo/python.svg" alt="Python" draggable="false"></span>
+        <p class="info-jaringan" aria-live="polite" hidden>Klik kabel untuk memutusnya, atau tarik logonya.</p>
     </div>
     <div class="hero-teks">
         <p class="text-lg mb-7">
@@ -293,6 +297,6 @@
     </footer>
 
     <script src="static/vendor/matter.min.js"></script>
-    <script src="static/script.js?v=4.0"></script>
+    <script src="static/script.js?v=5.0"></script>
 </body>
 </html>

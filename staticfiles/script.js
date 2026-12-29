@@ -44,16 +44,158 @@
         saatScroll();
     }
 
-    // Stiker di hero ikut bergeser dengan kursor
-    const hero = $('.hero');
-    if (hero && !tenang) {
-        hero.addEventListener('pointermove', e => {
-            const x = e.clientX / innerWidth - 0.5, y = e.clientY / innerHeight - 0.5;
-            $$('.stiker').forEach(s => {
-                s.style.setProperty('--x', x * s.dataset.gerak + 'px');
-                s.style.setProperty('--y', y * s.dataset.gerak + 'px');
-            });
+    // Jaringan di hero: logo bisa ditarik, kabel bisa diputus, paket mencari jalan lain
+    const panggung = $('.hero-panggung');
+    if (panggung) {
+        const svg = $('.kabel'), info = $('.info-jaringan'), foto = $('.hero-foto');
+        const NS = 'http://www.w3.org/2000/svg';
+        const buat = (n, induk, kelas) => { const e = document.createElementNS(NS, n); if (kelas) e.setAttribute('class', kelas); induk.append(e); return e; };
+        const lebar = matchMedia('(min-width: 1024px)');
+        const simpul = { foto: { nama: 'foto', x: 0, y: 0, vx: 0, vy: 0 } };
+        $$('.simpul').forEach((el, i) => { simpul[el.dataset.simpul] = { el, nama: el.dataset.nama, x: 0, y: 0, vx: 0, vy: 0, dorong: i % 2 ? -22 : 30, miring: [-10, 8, 12, -7, 9, -9][i] }; });
+        const daftarKabel = [['foto', 'docker'], ['docker', 'git'], ['git', 'esp32'], ['docker', 'esp32'], ['foto', 'esp32'], ['foto', 'laravel'], ['laravel', 'linux'], ['foto', 'python'], ['laravel', 'python']];
+        const gKabel = buat('g', svg), gPaket = buat('g', svg);
+        const kabel = daftarKabel.map(([a, b]) => {
+            const g = buat('g', gKabel), sentuh = buat('path', g, 'sentuh'), garis = buat('path', g, 'garis');
+            const k = { a, b, g, sentuh, garis, putus: false };
+            sentuh.setAttribute('tabindex', '0');
+            sentuh.setAttribute('role', 'button');
+            sentuh.addEventListener('click', () => ubah(k));
+            sentuh.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); ubah(k); } });
+            return k;
         });
+        const kursor = { x: 0, y: 0 };
+        let W = 0, H = 0, paket = [], nyala = false, tampak = false, waktu = 0, tunggu = 0;
+
+        const ada = id => id === 'foto' || lebar.matches || simpul[id].el.dataset.kecil;
+        const hidup = k => !k.putus && ada(k.a) && ada(k.b);
+        function ukur(langsung) {
+            W = panggung.clientWidth; H = panggung.clientHeight;
+            for (const id in simpul) {
+                const s = simpul[id];
+                if (id === 'foto') { s.x = s.rx = W / 2; s.y = s.ry = H - foto.offsetHeight * 0.5; continue; }
+                if (!ada(id)) continue;
+                const [px, py] = (lebar.matches ? s.el.dataset.besar : s.el.dataset.kecil).split(',').map(Number);
+                s.rx = W * px / 100; s.ry = H * py / 100; s.r = s.el.offsetWidth / 2;
+                if (langsung) { s.x = s.rx; s.y = s.ry; }
+            }
+            kabel.forEach(k => { k.g.style.display = ada(k.a) && ada(k.b) ? '' : 'none'; });
+            paket.forEach(p => p.el.remove());
+            paket = [];
+        }
+        // Jalur terpendek lewat kabel yang masih tersambung
+        function jalur(dari, ke) {
+            const asal = { [dari]: null }, antre = [dari];
+            while (antre.length) {
+                const n = antre.shift();
+                if (n === ke) { const j = [n]; while (asal[j[0]]) j.unshift(asal[j[0]]); return j; }
+                kabel.forEach(k => {
+                    if (!hidup(k)) return;
+                    const t = k.a === n ? k.b : k.b === n ? k.a : null;
+                    if (t && !(t in asal)) { asal[t] = n; antre.push(t); }
+                });
+            }
+            return null;
+        }
+        const cari = (a, b) => kabel.find(k => (k.a === a && k.b === b) || (k.a === b && k.b === a));
+        const tengah = (a, b) => ({ x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 + 14 + Math.hypot(a.x - b.x, a.y - b.y) * 0.07 });
+        function ubah(k) {
+            k.putus = !k.putus;
+            k.g.classList.toggle('putus', k.putus);
+            for (const id in simpul) if (simpul[id].el && ada(id)) simpul[id].el.classList.toggle('lepas', !jalur('foto', id));
+            const terlepas = Object.keys(simpul).filter(id => simpul[id].el && ada(id) && !jalur('foto', id)).map(id => simpul[id].nama);
+            info.textContent = terlepas.length ? `${terlepas.join(' dan ')} terputus. Klik kabelnya untuk menyambung lagi.`
+                : kabel.some(x => x.putus) ? 'Kabel putus, tapi paketnya menemukan jalan lain.' : 'Semua tersambung lagi.';
+            // Paket di kabel yang putus kembali ke simpul terakhir lalu dialihkan
+            paket.forEach(p => {
+                const sisa = jalur(p.j[p.i], p.j.at(-1));
+                const terkena = p.j.slice(p.i).some((n, i, r) => r[i + 1] && !hidup(cari(n, r[i + 1])));
+                if (!terkena) return;
+                if (!sisa || sisa.length < 2) { p.mati = true; return; }
+                p.j = sisa; p.i = 0; p.t = 0;
+            });
+            gambar();
+        }
+        function gambar() {
+            for (const id in simpul) {
+                const s = simpul[id];
+                if (s.el && ada(id)) s.el.style.transform = `translate(${s.x - s.r}px, ${s.y - s.r}px) rotate(${s.miring + s.vx * 0.6}deg)`;
+            }
+            kabel.forEach(k => {
+                const a = simpul[k.a], b = simpul[k.b], m = tengah(a, b);
+                const utuh = `M${a.x} ${a.y}Q${m.x} ${m.y} ${b.x} ${b.y}`;
+                k.sentuh.setAttribute('d', utuh);
+                const ujung = (p, q) => `M${p.x} ${p.y}Q${p.x + (q.x - p.x) * 0.3} ${p.y + (q.y - p.y) * 0.3} ${p.x + (q.x - p.x) * 0.36} ${p.y + (q.y - p.y) * 0.36 + 34}`;
+                k.garis.setAttribute('d', k.putus ? ujung(a, b) + ujung(b, a) : utuh);
+                k.sentuh.setAttribute('aria-label', `${k.putus ? 'Sambungkan' : 'Putuskan'} kabel ${a.nama} ke ${b.nama}`);
+            });
+            paket.forEach(p => {
+                const a = simpul[p.j[p.i]], b = simpul[p.j[p.i + 1]], m = tengah(a, b), t = p.t, u = 1 - t;
+                p.el.setAttribute('cx', u * u * a.x + 2 * u * t * m.x + t * t * b.x);
+                p.el.setAttribute('cy', u * u * a.y + 2 * u * t * m.y + t * t * b.y);
+            });
+        }
+        function langkah(kini) {
+            if (!tampak) { nyala = false; return; }
+            const dt = Math.min(0.033, (kini - waktu) / 1000 || 0.016);
+            waktu = kini;
+            const f = dt * 60;
+            for (const id in simpul) {
+                const s = simpul[id];
+                if (!s.el || !ada(id) || s.pegang) continue;
+                s.vx = (s.vx + (s.rx + kursor.x * s.dorong - s.x) * 0.055 * f) * Math.pow(0.86, f);
+                s.vy = (s.vy + (s.ry + kursor.y * s.dorong - s.y) * 0.055 * f) * Math.pow(0.86, f);
+                s.x += s.vx * f; s.y += s.vy * f;
+            }
+            tunggu -= dt;
+            if (tunggu <= 0 && paket.length < 9) {
+                tunggu = 0.45;
+                const id = Object.keys(simpul).filter(ada);
+                const dari = id[Math.random() * id.length | 0], ke = id[Math.random() * id.length | 0];
+                const j = dari !== ke && jalur(dari, ke);
+                if (j) { const el = buat('circle', gPaket); el.setAttribute('r', 6); paket.push({ j, i: 0, t: 0, el }); }
+            }
+            paket = paket.filter(p => {
+                const a = simpul[p.j[p.i]], b = simpul[p.j[p.i + 1]];
+                p.t += dt * 210 / Math.max(60, Math.hypot(a.x - b.x, a.y - b.y));
+                if (p.t >= 1) { p.t = 0; p.i++; }
+                if (p.mati || p.i >= p.j.length - 1) { p.el.remove(); return false; }
+                return true;
+            });
+            gambar();
+            requestAnimationFrame(langkah);
+        }
+
+        for (const id in simpul) {
+            const s = simpul[id];
+            if (!s.el) continue;
+            s.el.addEventListener('pointerdown', e => { s.pegang = { x: e.clientX - s.x, y: e.clientY - s.y }; s.el.setPointerCapture(e.pointerId); });
+            s.el.addEventListener('pointermove', e => {
+                if (!s.pegang) return;
+                const x = e.clientX - s.pegang.x, y = e.clientY - s.pegang.y;
+                s.vx = Math.max(-25, Math.min(25, x - s.x)); s.vy = Math.max(-25, Math.min(25, y - s.y));
+                s.x = x; s.y = y;
+                if (tenang) gambar();
+            });
+            const lepas = () => { s.pegang = null; if (tenang) { s.x = s.rx; s.y = s.ry; s.vx = 0; gambar(); } };
+            s.el.addEventListener('pointerup', lepas);
+            s.el.addEventListener('pointercancel', lepas);
+        }
+        info.hidden = false;
+        ukur(true);
+        gambar();
+        new ResizeObserver(() => { ukur(true); gambar(); }).observe(panggung);
+        foto.addEventListener('load', () => { ukur(true); gambar(); });
+        if (!tenang) {
+            $('.hero').addEventListener('pointermove', e => {
+                if (e.pointerType !== 'mouse') return;
+                kursor.x = e.clientX / innerWidth - 0.5; kursor.y = e.clientY / innerHeight - 0.5;
+            });
+            new IntersectionObserver(([e]) => {
+                tampak = e.isIntersecting;
+                if (tampak && !nyala) { nyala = true; requestAnimationFrame(t => { waktu = t; langkah(t); }); }
+            }).observe(panggung);
+        }
     }
 
     // Huruf "Mari terhubung" terangkat di dekat kursor
