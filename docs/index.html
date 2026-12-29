@@ -23,35 +23,14 @@
     <meta property="og:image:alt" content="Sheren Aulia, portofolio">
     <meta name="twitter:card" content="summary_large_image">
 
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        marun: '#431a1f',
-                        bata: '#74303a',
-                        ceri: '#b02a47',
-                        pink: '#f5b8c0',
-                        blush: '#fbeced',
-                        sage: '#dfe8d9',
-                        daun: '#465c40',
-                    },
-                    fontFamily: {
-                        sans: ['"Instrument Sans"', 'sans-serif'],
-                        judul: ['Gabarito', 'sans-serif'],
-                    }
-                }
-            }
-        }
-    </script>
-
+    <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&family=Gabarito:wght@600..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="static/tailwind.css?v=15.0">
     <link rel="stylesheet" href="static/style.css?v=15.0">
 
     <!-- Alpine.js untuk menu di HP -->
-    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    <script defer src="static/vendor/alpine.min.js"></script>
 </head>
 <body class="font-sans bg-blush text-marun text-[17px] leading-relaxed antialiased overflow-x-clip">
 
@@ -137,7 +116,7 @@
         <ul class="grid md:grid-cols-2 gap-8">
             <li class="kartu miring-kiri bg-pink">
                 <p class="text-5xl md:text-6xl font-semibold tracking-tight leading-none mb-8 kartu-tahun">2024 - Sekarang</p>
-                <h3 class="text-3xl font-semibold tracking-tight leading-tight">Universitas Telkom</h3>
+                <h3 class="text-3xl font-semibold tracking-tight leading-tight">Telkom University</h3>
                 <p class="text-lg">S1 Teknologi Informasi</p>
             </li>
             <li class="kartu miring-kanan bg-white">
@@ -165,24 +144,24 @@
     </div>
     <ul id="kolam" class="kolam">
         <li class="keping k-net" data-kategori="net"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="16" y="16" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="9" y="2" width="6" height="6" rx="1"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3M12 12V8"/></svg><span>SDN</span></li>
-        <li class="keping k-net" data-kategori="net"><img src="static/img/ryu.png" alt="" draggable="false"><span>Ryu</span></li>
+        <li class="keping k-net" data-kategori="net"><img loading="lazy" src="static/img/ryu.png" alt="" draggable="false"><span>Ryu</span></li>
         <li class="keping k-net" data-kategori="net"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><circle cx="4.5" cy="5" r="2"/><circle cx="19.5" cy="5" r="2"/><circle cx="4.5" cy="19" r="2"/><circle cx="19.5" cy="19" r="2"/><path d="M6 6.4l3.8 3.6M18 6.4L14.200 10M6 17.600l3.800-3.600M18 17.600L14.200 14"/></svg><span>Mininet</span></li>
-        <li class="keping k-sys" data-kategori="sys"><img src="static/img/logo/linux.svg" alt="" draggable="false"><span>Linux</span></li>
-        <li class="keping k-sys" data-kategori="sys"><img src="static/img/logo/bash.svg" alt="" draggable="false"><span>Bash</span></li>
-        <li class="keping k-sys" data-kategori="sys"><img src="static/img/logo/ubuntu.svg" alt="" draggable="false"><span>Ubuntu</span></li>
-        <li class="keping k-sys" data-kategori="sys"><img src="static/img/logo/docker.svg" alt="" draggable="false"><span>Docker</span></li>
-        <li class="keping k-sys" data-kategori="sys"><img src="static/img/logo/prometheus.svg" alt="" draggable="false"><span>Prometheus</span></li>
-        <li class="keping k-sys" data-kategori="sys"><img src="static/img/logo/grafana.svg" alt="" draggable="false"><span>Grafana</span></li>
-        <li class="keping k-sys" data-kategori="sys"><img src="static/img/logo/git.svg" alt="" draggable="false"><span>Git</span></li>
-        <li class="keping k-sys" data-kategori="sys"><img src="static/img/logo/vscode.svg" alt="" draggable="false"><span>VS Code</span></li>
-        <li class="keping k-prog" data-kategori="prog"><img src="static/img/logo/python.svg" alt="" draggable="false"><span>Python</span></li>
-        <li class="keping k-prog" data-kategori="prog"><img src="static/img/logo/go.svg" alt="" draggable="false"><span>Go</span></li>
-        <li class="keping k-prog" data-kategori="prog"><img src="static/img/logo/cplusplus.svg" alt="" draggable="false"><span>C++</span></li>
-        <li class="keping k-prog" data-kategori="prog"><img src="static/img/logo/django.svg" alt="" draggable="false"><span>Django</span></li>
-        <li class="keping k-prog" data-kategori="prog"><img src="static/img/logo/laravel.svg" alt="" draggable="false"><span>Laravel</span></li>
-        <li class="keping k-iot" data-kategori="iot"><img src="static/img/espressif.svg" alt="" draggable="false"><span>ESP32</span></li>
-        <li class="keping k-iot" data-kategori="iot"><img src="static/img/logo/arduino.svg" alt="" draggable="false"><span>Arduino</span></li>
-        <li class="keping k-iot" data-kategori="iot"><img src="static/img/blynk.svg" alt="" draggable="false"><span>Blynk</span></li>
+        <li class="keping k-sys" data-kategori="sys"><img loading="lazy" src="static/img/logo/linux.svg" alt="" draggable="false"><span>Linux</span></li>
+        <li class="keping k-sys" data-kategori="sys"><img loading="lazy" src="static/img/logo/bash.svg" alt="" draggable="false"><span>Bash</span></li>
+        <li class="keping k-sys" data-kategori="sys"><img loading="lazy" src="static/img/logo/ubuntu.svg" alt="" draggable="false"><span>Ubuntu</span></li>
+        <li class="keping k-sys" data-kategori="sys"><img loading="lazy" src="static/img/logo/docker.svg" alt="" draggable="false"><span>Docker</span></li>
+        <li class="keping k-sys" data-kategori="sys"><img loading="lazy" src="static/img/logo/prometheus.svg" alt="" draggable="false"><span>Prometheus</span></li>
+        <li class="keping k-sys" data-kategori="sys"><img loading="lazy" src="static/img/logo/grafana.svg" alt="" draggable="false"><span>Grafana</span></li>
+        <li class="keping k-sys" data-kategori="sys"><img loading="lazy" src="static/img/logo/git.svg" alt="" draggable="false"><span>Git</span></li>
+        <li class="keping k-sys" data-kategori="sys"><img loading="lazy" src="static/img/logo/vscode.svg" alt="" draggable="false"><span>VS Code</span></li>
+        <li class="keping k-prog" data-kategori="prog"><img loading="lazy" src="static/img/logo/python.svg" alt="" draggable="false"><span>Python</span></li>
+        <li class="keping k-prog" data-kategori="prog"><img loading="lazy" src="static/img/logo/go.svg" alt="" draggable="false"><span>Go</span></li>
+        <li class="keping k-prog" data-kategori="prog"><img loading="lazy" src="static/img/logo/cplusplus.svg" alt="" draggable="false"><span>C++</span></li>
+        <li class="keping k-prog" data-kategori="prog"><img loading="lazy" src="static/img/logo/django.svg" alt="" draggable="false"><span>Django</span></li>
+        <li class="keping k-prog" data-kategori="prog"><img loading="lazy" src="static/img/logo/laravel.svg" alt="" draggable="false"><span>Laravel</span></li>
+        <li class="keping k-iot" data-kategori="iot"><img loading="lazy" src="static/img/espressif.svg" alt="" draggable="false"><span>ESP32</span></li>
+        <li class="keping k-iot" data-kategori="iot"><img loading="lazy" src="static/img/logo/arduino.svg" alt="" draggable="false"><span>Arduino</span></li>
+        <li class="keping k-iot" data-kategori="iot"><img loading="lazy" src="static/img/blynk.svg" alt="" draggable="false"><span>Blynk</span></li>
     </ul>
 </section>
 
@@ -235,7 +214,7 @@
                     <ul class="tag" aria-label="Teknologi"><li>Laravel 12</li><li>MySQL</li><li>Tailwind CSS</li><li>Telegram Bot</li></ul>
                     <p class="mt-7 flex flex-wrap items-center gap-x-6 gap-y-4"><a href="https://web-production-d7f8e3d6.up.railway.app" target="_blank" rel="noopener" class="inline-block bg-pink text-marun font-semibold rounded-full px-7 py-3 hover:bg-white transition-colors">Coba demo</a><a href="https://github.com/shrlyza22/Dompetku" target="_blank" rel="noopener" class="font-semibold underline underline-offset-4 decoration-2 hover:no-underline">Source code</a></p>
                 </div>
-                <div class="panel-gambar"><img src="static/img/dompetku.jpg" alt="Dashboard Dompetku dengan ringkasan saldo dan grafik pengeluaran" class="layar"></div>
+                <div class="panel-gambar"><img loading="lazy" src="static/img/dompetku.jpg" alt="Dashboard Dompetku dengan ringkasan saldo dan grafik pengeluaran" class="layar"></div>
             </div>
         </article>
         <article class="panel bg-marun text-blush" style="--n:3">
@@ -275,11 +254,11 @@
                 <div class="panel-teks">
                     <h3>Implementasi SDN (Ryu &amp; Mininet)</h3>
                     <p class="opacity-80 mb-4">Network dan SDN</p>
-                    <p class="max-w-[32rem]">Simulasi dan implementasi Software Defined Networking (SDN) menggunakan arsitektur controller Ryu dan Mininet untuk mengelola topologi jaringan.</p>
+                    <p class="max-w-[32rem]">Simulasi dan implementasi Software-Defined Networking (SDN) menggunakan arsitektur controller Ryu dan Mininet untuk mengelola topologi jaringan.</p>
                     <ul class="tag" aria-label="Teknologi"><li>Ryu</li><li>Mininet</li><li>OpenFlow</li></ul>
                     <p class="mt-7 flex flex-wrap items-center gap-x-6 gap-y-4"><a href="https://hackmd.io/@pw69oc8DQC24u8J4Fwx-fQ/B19w99VJzl" target="_blank" rel="noopener" class="font-semibold underline underline-offset-4 decoration-2 hover:no-underline">Baca di HackMD</a></p>
                 </div>
-                <div class="panel-gambar"><div class="ryu"><img src="static/img/ryu.png" alt="Logo Ryu"><img src="static/img/mininet.png" alt="Mininet"></div></div>
+                <div class="panel-gambar"><div class="ryu"><img loading="lazy" src="static/img/ryu.png" alt="Logo Ryu"><img loading="lazy" src="static/img/mininet.png" alt="Mininet"></div></div>
             </div>
         </article>
         <article class="panel bg-ceri text-white" style="--n:6">
@@ -291,7 +270,7 @@
                     <ul class="tag" aria-label="Teknologi"><li>Docker</li><li>Django</li></ul>
                     <p class="mt-7 flex flex-wrap items-center gap-x-6 gap-y-4"><a href="https://hackmd.io/@shrlyza22/ByO8lBqUWg" target="_blank" rel="noopener" class="font-semibold underline underline-offset-4 decoration-2 hover:no-underline">Baca di HackMD</a></p>
                 </div>
-                <div class="panel-gambar"><div class="kontainer" aria-hidden="true"><span style="--k:0"></span><span style="--k:1"></span><span style="--k:2"></span><span style="--k:3"></span><span style="--k:4"></span><img src="static/img/logo/docker.svg" alt=""></div></div>
+                <div class="panel-gambar"><div class="kontainer" aria-hidden="true"><span style="--k:0"></span><span style="--k:1"></span><span style="--k:2"></span><span style="--k:3"></span><span style="--k:4"></span><img loading="lazy" src="static/img/logo/docker.svg" alt=""></div></div>
             </div>
         </article>
         <p class="mt-14">

@@ -23,35 +23,14 @@
     <meta property="og:image:alt" content="Sheren Aulia, portofolio">
     <meta name="twitter:card" content="summary_large_image">
 
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        marun: '#431a1f',
-                        bata: '#74303a',
-                        ceri: '#b02a47',
-                        pink: '#f5b8c0',
-                        blush: '#fbeced',
-                        sage: '#dfe8d9',
-                        daun: '#465c40',
-                    },
-                    fontFamily: {
-                        sans: ['"Instrument Sans"', 'sans-serif'],
-                        judul: ['Gabarito', 'sans-serif'],
-                    }
-                }
-            }
-        }
-    </script>
-
+    <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&family=Gabarito:wght@600..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{% static 'tailwind.css' %}?v=15.0">
     <link rel="stylesheet" href="{% static 'style.css' %}?v=15.0">
 
     <!-- Alpine.js untuk menu di HP -->
-    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    <script defer src="{% static 'vendor/alpine.min.js' %}"></script>
 </head>
 <body class="font-sans bg-blush text-marun text-[17px] leading-relaxed antialiased overflow-x-clip">
 

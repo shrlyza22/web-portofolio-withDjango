@@ -46,8 +46,10 @@ Lalu buka http://127.0.0.1:8000. Kalau memakai Docker, cukup jalankan `docker co
 ## Memperbarui web
 
 1. Ubah isi di `myporto/`.
-2. Di Windows, jalankan `deploy.bat` untuk membangun ulang folder `docs/`.
-3. Commit, lalu push ke `main`. Vercel memperbarui web secara otomatis.
+2. Kalau menambah class Tailwind baru, bangun ulang CSS-nya (butuh Node.js):
+   `npx tailwindcss@3 -c tailwind/tailwind.config.js -i tailwind/input.css -o myporto/static/tailwind.css --minify`
+3. Di Windows, jalankan `deploy.bat` untuk membangun ulang folder `docs/`.
+4. Commit, lalu push ke `main`. Vercel memperbarui web secara otomatis.
 
 ## Kontak
 
