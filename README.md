@@ -18,7 +18,7 @@ Web portofolio pribadi yang berisi proyek, riset, dan keahlianku di bidang Softw
 - django-distill untuk mengubahnya menjadi situs statis
 - Tailwind CSS dan Alpine.js untuk tampilan
 - Matter.js untuk efek fisika di bagian keahlian
-- Vercel dan GitHub Pages untuk hosting
+- Vercel untuk hosting
 
 ## Menjalankan di komputer sendiri
 
@@ -41,13 +41,13 @@ Lalu buka http://127.0.0.1:8000. Kalau memakai Docker, cukup jalankan `docker co
 | --- | --- |
 | `myporto/templates/` | Isi halaman, satu file untuk tiap bagian |
 | `myporto/static/` | CSS, JavaScript, gambar, CV, dan portofolio PDF |
-| `docs/` | Hasil build yang ditayangkan di Vercel dan GitHub Pages |
+| `docs/` | Hasil build yang ditayangkan di Vercel |
 
 ## Memperbarui web
 
 1. Ubah isi di `myporto/`.
 2. Di Windows, jalankan `deploy.bat` untuk membangun ulang folder `docs/`.
-3. Commit, lalu push ke `main`. Vercel dan GitHub Pages memperbarui web secara otomatis.
+3. Commit, lalu push ke `main`. Vercel memperbarui web secara otomatis.
 
 ## Kontak
 

@@ -1,6 +1,6 @@
 @echo off
 echo =======================================
-echo     BUILD SITUS STATIS (VERCEL DAN GITHUB PAGES)
+echo     BUILD SITUS STATIS (VERCEL)
 echo =======================================
 
 echo 1. Mengumpulkan file statis (CSS/JS/IMG) terbaru...
@@ -17,7 +17,7 @@ mkdir docs\static
 xcopy staticfiles\* docs\static\ /s /e /y /q >nul
 
 echo.
-echo 4. Membuat path statis relatif agar jalan di Vercel dan GitHub Pages...
+echo 4. Membuat path statis relatif agar jalan di Vercel...
 powershell -Command "(Get-Content docs\index.html) -replace '\"/static/', '\"static/' | Set-Content docs\index.html"
 
 echo.
