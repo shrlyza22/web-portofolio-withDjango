@@ -1,83 +1,18 @@
 {% load static %}
-<section id="tentang" 
-        x-data="{ shown: false }" 
-        x-intersect.once="shown = true" 
-        class="py-24 scroll-mt-24 relative z-10 transition-all duration-1000 transform"
-        :class="shown ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'">
-    
-    <div class="max-w-4xl mx-auto px-4 text-center">
-        <h2 class="text-4xl font-bold text-textMain mb-2 font-display">Tentang <span class="text-accent">Saya</span></h2>
-        <div class="w-16 h-1 bg-accent mx-auto rounded-full mb-10"></div>
-        
-        <div class="glass-card rounded-3xl p-8 md:p-12 text-left md:text-justify shadow-lg relative z-10">
-            <div id="tentang-container">
-                <p class="text-textMuted text-lg leading-relaxed mb-6">
-                    Saya <strong>Sheren Aulia Azahra</strong>, mahasiswa aktif S1 <strong>Teknologi Informasi</strong> di <strong>Telkom University</strong>. Didorong oleh rasa ingin tahu yang mendalam, saya sangat antusias mengeksplorasi arsitektur jaringan, infrastruktur modern, dan teknologi terkini.
-                </p>
-                <p class="text-textMuted text-lg leading-relaxed mb-8">
-                    Minat utama saya berpusat pada <strong>Networking dan DevOps</strong>, khususnya dalam pemanfaatan <strong>Software-Defined Networking (SDN)</strong> serta teknologi Cloud. Bagi saya, ini adalah ruang yang tepat untuk mengaplikasikan kemampuan teknis dan analitis guna membangun infrastruktur sistem yang andal dan efisien.
-                </p>
-            </div>
-            
-            <div class="mt-8 transition-all duration-1000 delay-700 transform flex flex-col sm:flex-row justify-center gap-4 w-full"
-                :class="shown ? 'scale-100 opacity-100' : 'scale-50 opacity-0'">
-                <a href="{% static 'assets/cv.pdf' %}" target="_blank" class="btn-shimmer inline-flex items-center justify-center gap-2 bg-slate-900/80 border border-accent/40 text-accent font-bold py-3 px-8 rounded-full shadow-lg hover:shadow-accent/30 transition duration-300 transform hover:-translate-y-1">
-                    📄 Unduh Curriculum Vitae
-                </a>
-                <a href="{% static 'assets/portopdf.pdf' %}" target="_blank" class="btn-shimmer inline-flex items-center justify-center gap-2 bg-gradient-to-r from-accent to-accent2 text-white font-bold py-3 px-8 rounded-full shadow-lg hover:shadow-accent2/30 transition duration-300 transform hover:-translate-y-1">
-                    📊 Unduh Portofolio (PPT)
-                </a>
+<section id="tentang" class="py-20 lg:py-24 scroll-mt-20">
+    <div class="max-w-6xl mx-auto px-6 grid lg:grid-cols-[20rem_1fr] gap-x-12 gap-y-8">
+        <h2 class="text-4xl md:text-5xl font-semibold tracking-tight ">Tentang saya</h2>
+        <div class="max-w-[42rem] text-lg space-y-5">
+            <p>
+                Saya <strong>Sheren Aulia Azahra</strong>, mahasiswa aktif S1 Teknologi Informasi di <strong>Telkom University</strong>. Didorong oleh rasa ingin tahu yang mendalam, saya sangat antusias mengeksplorasi arsitektur jaringan, infrastruktur modern, dan teknologi terkini.
+            </p>
+            <p>
+                Minat utama saya berpusat pada <strong>Networking dan DevOps</strong>, khususnya dalam pemanfaatan Software-Defined Networking (SDN) serta teknologi Cloud. Bagi saya, ini adalah ruang yang tepat untuk mengaplikasikan kemampuan teknis dan analitis guna membangun infrastruktur sistem yang andal dan efisien.
+            </p>
+            <div class="flex flex-wrap items-center gap-x-6 gap-y-4 pt-3">
+                <a href="{% static 'assets/cv.pdf' %}" target="_blank" rel="noopener" class="inline-block bg-bata text-white font-semibold rounded-full px-7 py-3 hover:bg-marun transition-colors">Unduh CV</a>
+                <a href="{% static 'assets/portopdf.pdf' %}" target="_blank" rel="noopener" class="font-semibold underline underline-offset-4 hover:text-bata">Unduh portofolio (PDF)</a>
             </div>
         </div>
     </div>
 </section>
-
-<script>
-document.addEventListener("DOMContentLoaded", function() {
-    const container = document.getElementById('tentang-container');
-    let globalDelay = 0;
-    
-    function processNode(node) {
-        if (node.nodeType === Node.TEXT_NODE) {
-            const text = node.textContent;
-            if (text.trim().length === 0) return; // Skip empty whitespace nodes
-            
-            const fragment = document.createDocumentFragment();
-            for (let i = 0; i < text.length; i++) {
-                const span = document.createElement('span');
-                // Gunakan spasi normal agar text-justify bisa bekerja meregangkan spasi
-                span.textContent = text[i];
-                // Jangan animasikan spasi kosong beruntun secara berlebihan
-                if (text[i] !== '\n' && text[i] !== ' ') {
-                    const isPunct = /[.,!?;:]/.test(text[i]);
-                    span.className = `letter-blur-in ${isPunct ? 'inline' : 'inline-block'}`;
-                    span.style.animationDelay = `${globalDelay}s`;
-                    globalDelay += 0.008; // Jeda 8ms per huruf (dipercepat)
-                } else if (text[i] === ' ') {
-                    // Beri class untuk spasi normal agar ukurannya tidak hilang
-                    span.className = 'inline';
-                }
-                fragment.appendChild(span);
-            }
-            node.parentNode.replaceChild(fragment, node);
-        } else if (node.nodeType === Node.ELEMENT_NODE) {
-            Array.from(node.childNodes).forEach(processNode);
-        }
-    }
-    
-    // Simpan clone untuk diproses agar tidak merusak loop
-    const paragraphs = Array.from(container.querySelectorAll('p'));
-    paragraphs.forEach(p => {
-        Array.from(p.childNodes).forEach(processNode);
-    });
-
-    const observer = new IntersectionObserver((entries) => {
-        if (entries[0].isIntersecting) {
-            container.classList.add('start-blur-anim');
-            observer.disconnect();
-        }
-    }, { threshold: 0.1 });
-    
-    observer.observe(container);
-});
-</script>

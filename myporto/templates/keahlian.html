@@ -1,62 +1,43 @@
 {% load static %}
-<section id="keahlian" class="py-24 scroll-mt-24 relative z-10 overflow-hidden" data-aos="fade-up" data-aos-duration="1000">
-    <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[400px] bg-gradient-to-r from-accent/20 to-accent2/20 blur-3xl -z-10 rounded-full"></div>
-
-    <div class="w-full text-center mb-16">
-        <h2 class="text-4xl font-bold text-textMain mb-2 font-display">Keahlian <span class="text-accent">Teknis</span></h2>
-        <div class="w-16 h-1 bg-accent mx-auto rounded-full mb-12"></div>
-
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto px-4">
-
-            <div class="bg-slate-900/60 backdrop-blur-lg border border-slate-700/50 rounded-3xl p-8 relative group hover:-translate-y-2 transition-all duration-300 shadow-lg hover:shadow-2xl border-t-4 border-t-accent flex flex-col items-center justify-center min-h-[200px]">
-                <h3 class="text-2xl font-bold text-textMain mb-8">Networking & SDN</h3>
-
-                <div class="flex flex-wrap justify-center items-center gap-6">
-                    <svg xmlns="http://www.w3.org/2000/svg" class="h-14 w-14 text-accent group-hover:scale-110 transition-transform duration-300 drop-shadow-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" title="Network Architecture">
-                        <rect x="16" y="16" width="6" height="6" rx="1"></rect>
-                        <rect x="2" y="16" width="6" height="6" rx="1"></rect>
-                        <rect x="9" y="2" width="6" height="6" rx="1"></rect>
-                        <path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"></path>
-                        <path d="M12 12V8"></path>
-                    </svg>
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" alt="Linux" class="h-14 w-auto group-hover:scale-110 transition-transform duration-300 drop-shadow-[0_0_8px_rgba(250,204,21,0.3)]" title="Linux">
-                    <i class="devicon-bash-plain text-[56px] text-emerald-400 drop-shadow-[0_0_8px_rgba(52,211,153,0.5)] transition-transform duration-300 group-hover:scale-110" title="Bash Scripting"></i>
-                </div>
+<section id="keahlian" class="bg-sage py-20 lg:py-24 scroll-mt-20">
+    <div class="max-w-6xl mx-auto px-6">
+        <h2 class="text-4xl md:text-5xl font-semibold tracking-tight mb-12">Keahlian teknis</h2>
+        <div class="grid md:grid-cols-2 gap-x-16 gap-y-12">
+            <div>
+                <h3 class="text-2xl font-semibold mb-5">Networking &amp; SDN</h3>
+                <ul class="flex flex-wrap gap-x-7 gap-y-5">
+                    <li class="flex items-center gap-2.5"><svg class="h-9 w-9 text-bata" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="16" y="16" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="9" y="2" width="6" height="6" rx="1"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3M12 12V8"/></svg><span>SDN</span></li>
+                    <li class="flex items-center gap-2.5"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" alt="" class="h-9 w-9 object-contain"><span>Linux</span></li>
+                    <li class="flex items-center gap-2.5"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg" alt="" class="h-9 w-9 object-contain"><span>Bash</span></li>
+                </ul>
             </div>
-
-            <div class="bg-slate-900/60 backdrop-blur-lg border border-slate-700/50 rounded-3xl p-8 relative group hover:-translate-y-2 transition-all duration-300 shadow-lg hover:shadow-2xl border-t-4 border-t-cyan-400 flex flex-col items-center justify-center min-h-[200px]">
-                <h3 class="text-2xl font-bold text-textMain mb-8">System & DevOps</h3>
-                
-                <div class="flex flex-wrap justify-center items-center gap-6">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ubuntu/ubuntu-original.svg" alt="Ubuntu Linux" class="h-14 w-auto group-hover:scale-110 transition-transform duration-300 drop-shadow-[0_0_8px_rgba(234,88,12,0.5)]" title="Ubuntu">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker" class="h-14 w-auto group-hover:scale-110 transition-transform duration-300 drop-shadow-[0_0_8px_rgba(56,189,248,0.5)]" title="Docker">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="VS Code" class="h-14 w-auto group-hover:scale-110 transition-transform duration-300 drop-shadow-[0_0_8px_rgba(37,99,235,0.4)]" title="VS Code">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" class="h-14 w-auto group-hover:scale-110 transition-transform duration-300 drop-shadow-[0_0_8px_rgba(240,80,50,0.4)]" title="Git">
-                </div>
+            <div>
+                <h3 class="text-2xl font-semibold mb-5">System &amp; DevOps</h3>
+                <ul class="flex flex-wrap gap-x-7 gap-y-5">
+                    <li class="flex items-center gap-2.5"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ubuntu/ubuntu-original.svg" alt="" class="h-9 w-9 object-contain"><span>Ubuntu</span></li>
+                    <li class="flex items-center gap-2.5"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="" class="h-9 w-9 object-contain"><span>Docker</span></li>
+                    <li class="flex items-center gap-2.5"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="" class="h-9 w-9 object-contain"><span>Git</span></li>
+                    <li class="flex items-center gap-2.5"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="" class="h-9 w-9 object-contain"><span>VS Code</span></li>
+                </ul>
             </div>
-
-            <div class="bg-slate-900/60 backdrop-blur-lg border border-slate-700/50 rounded-3xl p-8 relative group hover:-translate-y-2 transition-all duration-300 shadow-lg hover:shadow-2xl border-t-4 border-t-accent2 flex flex-col items-center justify-center min-h-[200px]">
-                <h3 class="text-2xl font-bold text-textMain mb-8">Programming & Backend</h3>
-                
-                <div class="flex flex-wrap justify-center items-center gap-6">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" class="h-14 w-auto group-hover:scale-110 transition-transform duration-300 drop-shadow-[0_0_8px_rgba(250,204,21,0.4)]" title="Python">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original-wordmark.svg" alt="Go" class="h-14 w-auto group-hover:scale-110 transition-transform duration-300 drop-shadow-[0_0_8px_rgba(34,211,238,0.4)]" title="Go">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" alt="C++" class="h-14 w-auto group-hover:scale-110 transition-transform duration-300 drop-shadow-[0_0_8px_rgba(37,99,235,0.4)]" title="C++">
-                    <i class="devicon-django-plain text-[56px] text-[#44b78b] drop-shadow-[0_0_8px_rgba(68,183,139,0.5)] transition-transform duration-300 group-hover:scale-110" title="Django"></i>
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" alt="Laravel" class="h-14 w-auto group-hover:scale-110 transition-transform duration-300 drop-shadow-[0_0_8px_rgba(255,45,32,0.4)]" title="Laravel">
-                </div>
+            <div>
+                <h3 class="text-2xl font-semibold mb-5">Programming &amp; Backend</h3>
+                <ul class="flex flex-wrap gap-x-7 gap-y-5">
+                    <li class="flex items-center gap-2.5"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="" class="h-9 w-9 object-contain"><span>Python</span></li>
+                    <li class="flex items-center gap-2.5"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original.svg" alt="" class="h-9 w-9 object-contain"><span>Go</span></li>
+                    <li class="flex items-center gap-2.5"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" alt="" class="h-9 w-9 object-contain"><span>C++</span></li>
+                    <li class="flex items-center gap-2.5"><i class="devicon-django-plain text-[36px] leading-none text-[#0c4b33]" aria-hidden="true"></i><span>Django</span></li>
+                    <li class="flex items-center gap-2.5"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" alt="" class="h-9 w-9 object-contain"><span>Laravel</span></li>
+                </ul>
             </div>
-
-            <div class="bg-slate-900/60 backdrop-blur-lg border border-slate-700/50 rounded-3xl p-8 relative group hover:-translate-y-2 transition-all duration-300 shadow-lg hover:shadow-2xl border-t-4 border-t-emerald-400 flex flex-col items-center justify-center min-h-[200px]">
-                <h3 class="text-2xl font-bold text-textMain mb-8">IoT & Embedded</h3>
-
-                <div class="flex flex-wrap justify-center items-center gap-6">
-                    <img src="{% static 'img/espressif.svg' %}" alt="ESP32" class="h-14 w-auto group-hover:scale-110 transition-transform duration-300 drop-shadow-[0_0_8px_rgba(231,53,44,0.4)]" title="ESP32">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-original.svg" alt="Arduino" class="h-14 w-auto group-hover:scale-110 transition-transform duration-300 drop-shadow-[0_0_8px_rgba(0,151,157,0.4)]" title="Arduino">
-                    <img src="{% static 'img/nodered.svg' %}" alt="Node-RED" class="h-14 w-auto group-hover:scale-110 transition-transform duration-300 drop-shadow-[0_0_8px_rgba(143,0,0,0.4)]" title="Node-RED">
-                </div>
+            <div>
+                <h3 class="text-2xl font-semibold mb-5">IoT &amp; Embedded</h3>
+                <ul class="flex flex-wrap gap-x-7 gap-y-5">
+                    <li class="flex items-center gap-2.5"><img src="{% static 'img/espressif.svg' %}" alt="" class="h-9 w-9 object-contain"><span>ESP32</span></li>
+                    <li class="flex items-center gap-2.5"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-original.svg" alt="" class="h-9 w-9 object-contain"><span>Arduino</span></li>
+                    <li class="flex items-center gap-2.5"><img src="{% static 'img/nodered.svg' %}" alt="" class="h-9 w-9 object-contain"><span>Node-RED</span></li>
+                </ul>
             </div>
-
         </div>
     </div>
 </section>

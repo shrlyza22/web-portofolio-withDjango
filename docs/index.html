@@ -5,562 +5,270 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Portofolio Sheren Aulia">
+    <meta name="theme-color" content="#431a1f">
     <title>Portofolio | Sheren Aulia</title>
-    
+
     <script src="https://cdn.tailwindcss.com"></script>
-
-    <script defer src="https://cdn.jsdelivr.net/npm/@alpinejs/intersect@3.x.x/dist/cdn.min.js"></script>
-    <!-- Google Fonts: Inter with multiple weights (300 to 900) -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-    <!-- Devicon for real tech logos -->
-    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
-
-    <!-- Alpine.js -->
-    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
-
     <script>
         tailwind.config = {
             theme: {
                 extend: {
                     colors: {
-                        accent: '#818cf8',
-                        accent2: '#fb7185',
-                        textMain: '#e2e8f0',
-                        textMuted: '#94a3b8',
+                        marun: '#431a1f',
+                        bata: '#74303a',
+                        pink: '#f5b8c0',
+                        blush: '#fbeced',
+                        sage: '#dfe8d9',
+                        daun: '#465c40',
                     },
                     fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                        display: ['Inter', 'sans-serif'],
-                        mono: ['Inter', 'sans-serif'],
-                        signature: ['Inter', 'sans-serif'],
+                        sans: ['"Instrument Sans"', 'sans-serif'],
                     }
                 }
             }
         }
     </script>
-    <link rel="stylesheet" href="static/style.css?v=2.0">
-    <!-- AOS CSS -->
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&display=swap" rel="stylesheet">
+    <!-- Devicon untuk logo teknologi -->
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+    <link rel="stylesheet" href="static/style.css?v=3.0">
+
+    <!-- Alpine.js untuk menu di HP -->
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
 </head>
-<body class="font-sans overflow-x-hidden text-textMain relative bg-slate-950">
-    <!-- Efek Latar Belakang: Dark Network Grid + Aurora Glow -->
-    <div class="fixed inset-0 z-0 overflow-hidden pointer-events-none bg-slate-950">
-        <!-- Grid teknis halus -->
-        <div class="absolute inset-0 opacity-[0.35]" style="background-image: linear-gradient(rgba(148,163,184,0.12) 1px, transparent 1px), linear-gradient(90deg, rgba(148,163,184,0.12) 1px, transparent 1px); background-size: 44px 44px;"></div>
+<body class="font-sans bg-blush text-marun text-[17px] leading-relaxed antialiased">
 
-        <!-- Aurora glow blobs (Indigo -> Rose signature) -->
-        <div class="aurora-blob w-[36rem] h-[36rem] bg-accent/25 top-[-12%] left-[-10%]" style="animation-duration: 26s;"></div>
-        <div class="aurora-blob w-[32rem] h-[32rem] bg-accent2/20 bottom-[-15%] right-[-10%]" style="animation-duration: 32s; animation-delay: -8s;"></div>
-        <div class="aurora-blob w-[24rem] h-[24rem] bg-cyan-400/10 top-[45%] left-[55%]" style="animation-duration: 38s; animation-delay: -4s;"></div>
+    <header x-data="{ open: false }" class="sticky top-0 z-50 bg-marun text-blush">
+    <nav class="max-w-6xl mx-auto px-6 py-5 flex justify-between items-center" aria-label="Navigasi utama">
+        <a href="#home" class="text-xl font-semibold">Sheren Aulia</a>
 
-        <!-- Dynamic DevOps Canvas Background -->
-        <canvas id="devops-bg" class="absolute inset-0 w-full h-full opacity-75"></canvas>
-    </div>
-
-    
-<nav x-data="{ open: false }" class="fixed w-full z-50 glass-card border-b border-slate-700/50 bg-slate-950/60 backdrop-blur-md">
-    <div class="w-full px-4 lg:px-5 py-5 flex justify-between items-center">
-
-        <a href="#home" class="text-xl font-bold tracking-wider text-textMain flex items-center gap-2 hover:opacity-80 transition duration-300 font-display">
-            <img
-                src="static/img/network-logo.svg"
-                alt="Network Logo"
-                class="h-9 w-auto jelly-float"
-            >
-            <span>SHEREN<span class="navbar-logo-accent">.DEV</span></span>
-        </a>
-
-        <ul class="hidden lg:flex space-x-6 text-sm font-semibold font-mono">
-            <li><a href="#home" class="hover:text-accent transition duration-300">~/beranda</a></li>
-            <li><a href="#tentang" class="hover:text-accent transition duration-300">~/tentang</a></li>
-            <li><a href="#pendidikan" class="hover:text-accent transition duration-300">~/pendidikan</a></li>
-            <li><a href="#pengalaman" class="hover:text-accent transition duration-300">~/pengalaman</a></li>
-            <li><a href="#keahlian" class="hover:text-accent transition duration-300">~/keahlian</a></li>
-            <li><a href="#proyek" class="hover:text-accent transition duration-300">~/proyek</a></li>
-            <li><a href="#kontak" class="hover:text-accent transition duration-300">~/kontak</a></li>
+        <ul class="hidden lg:flex gap-8 text-base">
+            <li><a href="#tentang" class="hover:text-pink hover:underline underline-offset-8">Tentang</a></li>
+            <li><a href="#pendidikan" class="hover:text-pink hover:underline underline-offset-8">Pendidikan</a></li>
+            <li><a href="#pengalaman" class="hover:text-pink hover:underline underline-offset-8">Pengalaman</a></li>
+            <li><a href="#keahlian" class="hover:text-pink hover:underline underline-offset-8">Keahlian</a></li>
+            <li><a href="#proyek" class="hover:text-pink hover:underline underline-offset-8">Proyek</a></li>
+            <li><a href="#kontak" class="hover:text-pink hover:underline underline-offset-8">Kontak</a></li>
         </ul>
 
-        <div class="lg:hidden flex items-center">
-            <button @click="open = !open" class="text-textMain focus:outline-none hover:text-accent transition">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" :class="{'hidden': open, 'inline-flex': !open }" d="M4 6h16M4 12h16m-7 6h7"></path>
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" :class="{'hidden': !open, 'inline-flex': open }" d="M6 18L18 6M6 6l12 12"></path>
-                </svg>
-            </button>
-        </div>
-    </div>
+        <button @click="open = !open" :aria-expanded="open" aria-label="Buka atau tutup menu" class="lg:hidden p-2 -mr-2">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" viewBox="0 0 24 24" aria-hidden="true">
+                <path x-show="!open" d="M4 7h16M4 12h16M4 17h16"></path>
+                <path x-show="open" x-cloak d="M6 6l12 12M18 6L6 18"></path>
+            </svg>
+        </button>
+    </nav>
 
-    <!-- Mobile Menu -->
-    <div x-show="open" @click.away="open = false" x-transition class="lg:hidden glass-card border-t border-slate-700/50 shadow-lg">
-        <ul class="flex flex-col space-y-4 px-4 py-6 text-sm font-semibold text-center font-mono">
-            <li><a @click="open = false" href="#home" class="block hover:text-accent transition duration-300">~/beranda</a></li>
-            <li><a @click="open = false" href="#tentang" class="block hover:text-accent transition duration-300">~/tentang</a></li>
-            <li><a @click="open = false" href="#pendidikan" class="block hover:text-accent transition duration-300">~/pendidikan</a></li>
-            <li><a @click="open = false" href="#pengalaman" class="block hover:text-accent transition duration-300">~/pengalaman</a></li>
-            <li><a @click="open = false" href="#keahlian" class="block hover:text-accent transition duration-300">~/keahlian</a></li>
-            <li><a @click="open = false" href="#proyek" class="block hover:text-accent transition duration-300">~/proyek</a></li>
-            <li><a @click="open = false" href="#kontak" class="block hover:text-accent transition duration-300">~/kontak</a></li>
-        </ul>
-    </div>
-</nav>
-    
-    
-<section id="home" 
-        x-data="{ shown: false }" 
-        x-intersect.once="shown = true" 
-        class="min-h-screen flex items-center justify-center pt-32 relative z-10">
-    <div class="max-w-6xl mx-auto px-4 w-full">
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
-            
-            <div class="text-center md:text-left transition-all duration-1000 transform" 
-                :class="shown ? 'opacity-100 scale-100' : 'opacity-0 scale-90'">
-                
-                <div class="mb-2">
-                    <h2 class="text-textMuted text-xl font-mono font-medium inline-block border-r-2 border-accent pr-1 animate-pulse" id="typewriter-text"></h2>
-                </div>
+    <!-- Menu HP -->
+    <ul x-show="open" x-cloak @click.outside="open = false" class="lg:hidden px-6 pb-6 text-lg">
+        <li><a @click="open = false" href="#tentang" class="block py-2.5">Tentang</a></li>
+        <li><a @click="open = false" href="#pendidikan" class="block py-2.5">Pendidikan</a></li>
+        <li><a @click="open = false" href="#pengalaman" class="block py-2.5">Pengalaman</a></li>
+        <li><a @click="open = false" href="#keahlian" class="block py-2.5">Keahlian</a></li>
+        <li><a @click="open = false" href="#proyek" class="block py-2.5">Proyek</a></li>
+        <li><a @click="open = false" href="#kontak" class="block py-2.5">Kontak</a></li>
+    </ul>
+</header>
 
-                <div class="inline-block w-full" style="animation-duration: 3s;">
-                    <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-tight text-textMain mb-4 flex flex-wrap justify-center md:justify-start gap-y-2">
-                        <span class="flex">
-                            <span class="falling-letter" style="animation-delay: 0.2s;">S</span>
-                            <span class="falling-letter" style="animation-delay: 0.4s;">h</span>
-                            <span class="falling-letter" style="animation-delay: 0.6s;">e</span>
-                            <span class="falling-letter" style="animation-delay: 0.8s;">r</span>
-                            <span class="falling-letter" style="animation-delay: 1.0s;">e</span>
-                            <span class="falling-letter" style="animation-delay: 1.2s;">n</span>
-                        </span>
-                        <span class="flex text-accent ml-2 md:ml-4">
-                            <span class="falling-letter" style="animation-delay: 1.6s;">A</span>
-                            <span class="falling-letter" style="animation-delay: 1.8s;">u</span>
-                            <span class="falling-letter" style="animation-delay: 2.0s;">l</span>
-                            <span class="falling-letter" style="animation-delay: 2.2s;">i</span>
-                            <span class="falling-letter" style="animation-delay: 2.4s;">a</span>
-                        </span>
-                    </h1>
-                </div>
-                
-                <p class="text-base sm:text-lg md:text-xl text-textMuted mb-8 md:mb-10 text-center md:text-left px-4 md:px-0 font-light leading-relaxed">
-                    Seorang mahasiswa Teknologi Informasi dengan minat mendalam pada eksplorasi infrastruktur jaringan modern.<span class="text-accent font-semibold block sm:inline mt-2 sm:mt-0"> Berfokus pada inovasi dan implementasi Software-Defined Networking (SDN) serta ekosistem Cloud-Native.</span>
-                </p>
-                <div class="flex flex-col md:flex-row items-center md:items-start gap-6">
-                    <a href="#tentang" class="inline-block bg-gradient-to-r from-indigo-600 via-purple-700 to-pink-600 hover:brightness-110 text-white font-semibold py-3.5 px-10 rounded-full shadow-lg shadow-indigo-500/20 transition duration-300 transform hover:scale-105">
-                        Mulai Kenalan
-                    </a>
-                    <div class="flex gap-4 items-center md:h-12">
-                        <a href="mailto:sherenauliaazahra@gmail.com" class="text-textMuted hover:text-[#EA4335] transition-colors duration-300 text-3xl hover:scale-110 transform flex items-center" title="Email Me">
-                            <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" class="w-[1.2em] h-[1.2em] fill-current inline-block"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg>
-                        </a>
-                        <a href="https://www.linkedin.com/in/shrlyza/" target="_blank" class="text-textMuted hover:text-[#0A66C2] transition-colors duration-300 text-4xl hover:scale-110 transform" title="LinkedIn">
-                            <i class="devicon-linkedin-plain"></i>
-                        </a>
-                        <a href="https://github.com/shrlyza22" target="_blank" class="text-textMuted hover:text-gray-900 transition-colors duration-300 text-4xl hover:scale-110 transform" title="GitHub">
-                            <i class="devicon-github-original"></i>
-                        </a>
-                    </div>
-                </div>
-            </div>
 
-            <div class="flex justify-center md:justify-end transition-all duration-1000 delay-300 transform mt-12 md:mt-0"
-                :class="shown ? 'opacity-100 scale-100' : 'opacity-0 scale-90'">
-                
-                <div class="relative w-full max-w-[18rem] sm:max-w-xs md:max-w-sm aspect-[4/5] flex flex-col bg-slate-900/90 rounded-xl overflow-hidden border border-slate-700/80 shadow-[0_20px_50px_rgba(129,140,248,0.15)] transition-all duration-300 hover:border-accent/50 hover:shadow-[0_20px_50px_rgba(129,140,248,0.25)] z-10">
-                    <!-- Terminal Header Bar -->
-                    <div class="flex items-center justify-between px-4 py-3 bg-slate-950 border-b border-slate-800/80 select-none">
-                        <div class="flex gap-2">
-                            <span class="w-3 h-3 rounded-full bg-[#FF5F56]"></span>
-                            <span class="w-3 h-3 rounded-full bg-[#FFBD2E]"></span>
-                            <span class="w-3 h-3 rounded-full bg-[#27C93F]"></span>
-                        </div>
-                        <span class="text-[10px] font-mono text-textMuted tracking-wider">pod/sheren-aulia</span>
-                        <div class="flex items-center gap-1.5 bg-emerald-500/10 text-emerald-400 text-[10px] font-mono font-bold px-2 py-0.5 rounded-full border border-emerald-500/20">
-                            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
-                            RUNNING
-                        </div>
-                    </div>
-                    
-                    <!-- Photo Body -->
-                    <div class="relative flex-1 overflow-hidden group">
-                        <!-- Terminal scan lines effect overlay -->
-                        <div class="absolute inset-0 bg-gradient-to-b from-transparent via-slate-950/5 to-slate-950/20 pointer-events-none z-20"></div>
-                        <div class="absolute inset-0 opacity-[0.03] pointer-events-none z-20" style="background: linear-gradient(rgba(18, 24, 38, 0) 50%, rgba(34, 211, 238, 0.25) 50%), linear-gradient(90deg, rgba(18, 24, 38, 0) 50%, rgba(34, 211, 238, 0.25) 50%); background-size: 4px 4px;"></div>
-                        
-                        <img src="static/img/profile.jpg" alt="Sheren Aulia" class="w-full h-full object-cover transition-all duration-500 group-hover:scale-105 filter brightness-95 contrast-105">
-                        
-                        <!-- Technical Overlay/Grid Accents -->
-                        <div class="absolute bottom-3 left-3 z-20 font-mono text-[9px] text-accent/80 bg-slate-950/80 px-1.5 py-0.5 rounded backdrop-blur-sm border border-slate-800/80">
-                            LOC: IDN // IP: 10.244.0.5
-                        </div>
-                        <div class="absolute bottom-3 right-3 z-20 font-mono text-[9px] text-accent2/80 bg-slate-950/80 px-1.5 py-0.5 rounded backdrop-blur-sm border border-slate-800/80">
-                            PORT: 8000
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-        </div>
-    </div>
-</section>
-
-<script>
-document.addEventListener("DOMContentLoaded", function() {
-    const text = "Halo, Perkenalkan Aku 👋";
-    let index = 0;
-    const element = document.getElementById("typewriter-text");
-    function typeWriter() {
-        if (index < text.length) {
-            element.innerHTML += text.charAt(index);
-            index++;
-            setTimeout(typeWriter, 100);
-        } else {
-            
-            setTimeout(() => {
-                element.classList.remove("border-r-2", "border-accent", "animate-pulse");
-            }, 2000);
-        }
-    }
-    setTimeout(typeWriter, 500); 
-});
-</script>
-    
-<section id="tentang" 
-        x-data="{ shown: false }" 
-        x-intersect.once="shown = true" 
-        class="py-24 scroll-mt-24 relative z-10 transition-all duration-1000 transform"
-        :class="shown ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'">
-    
-    <div class="max-w-4xl mx-auto px-4 text-center">
-        <h2 class="text-4xl font-bold text-textMain mb-2 font-display">Tentang <span class="text-accent">Saya</span></h2>
-        <div class="w-16 h-1 bg-accent mx-auto rounded-full mb-10"></div>
+    <main>
         
-        <div class="glass-card rounded-3xl p-8 md:p-12 text-left md:text-justify shadow-lg relative z-10">
-            <div id="tentang-container">
-                <p class="text-textMuted text-lg leading-relaxed mb-6">
-                    Saya <strong>Sheren Aulia Azahra</strong>, mahasiswa aktif S1 <strong>Teknologi Informasi</strong> di <strong>Telkom University</strong>. Didorong oleh rasa ingin tahu yang mendalam, saya sangat antusias mengeksplorasi arsitektur jaringan, infrastruktur modern, dan teknologi terkini.
-                </p>
-                <p class="text-textMuted text-lg leading-relaxed mb-8">
-                    Minat utama saya berpusat pada <strong>Networking dan DevOps</strong>, khususnya dalam pemanfaatan <strong>Software-Defined Networking (SDN)</strong> serta teknologi Cloud. Bagi saya, ini adalah ruang yang tepat untuk mengaplikasikan kemampuan teknis dan analitis guna membangun infrastruktur sistem yang andal dan efisien.
-                </p>
+<section id="home" class="bg-marun text-blush overflow-hidden scroll-mt-20">
+    <div class="max-w-6xl mx-auto px-6 pt-10 lg:pt-6 grid lg:grid-cols-[1fr_auto] gap-x-12 gap-y-12 items-end">
+        <div class="lg:pb-20">
+            <p class="text-pink text-xl mb-5">Halo, perkenalkan aku</p>
+            <h1 class="hero-name font-semibold mb-8">Sheren<br>Aulia</h1>
+            <p class="max-w-[34rem] text-lg mb-8">
+                Mahasiswa Teknologi Informasi dengan minat mendalam pada infrastruktur jaringan modern. Berfokus pada inovasi dan implementasi Software-Defined Networking (SDN) serta ekosistem Cloud-Native.
+            </p>
+            <div class="flex flex-wrap items-center gap-x-6 gap-y-4">
+                <a href="#proyek" class="inline-block bg-pink text-marun font-semibold rounded-full px-7 py-3 hover:bg-white transition-colors">Lihat proyek</a>
+                <a href="static/assets/cv.pdf" target="_blank" rel="noopener" class="font-semibold underline underline-offset-4 hover:text-pink">Unduh CV</a>
             </div>
-            
-            <div class="mt-8 transition-all duration-1000 delay-700 transform flex flex-col sm:flex-row justify-center gap-4 w-full"
-                :class="shown ? 'scale-100 opacity-100' : 'scale-50 opacity-0'">
-                <a href="static/assets/cv.pdf" target="_blank" class="btn-shimmer inline-flex items-center justify-center gap-2 bg-slate-900/80 border border-accent/40 text-accent font-bold py-3 px-8 rounded-full shadow-lg hover:shadow-accent/30 transition duration-300 transform hover:-translate-y-1">
-                    📄 Unduh Curriculum Vitae
-                </a>
-                <a href="static/assets/portopdf.pdf" target="_blank" class="btn-shimmer inline-flex items-center justify-center gap-2 bg-gradient-to-r from-accent to-accent2 text-white font-bold py-3 px-8 rounded-full shadow-lg hover:shadow-accent2/30 transition duration-300 transform hover:-translate-y-1">
-                    📊 Unduh Portofolio (PPT)
-                </a>
+        </div>
+        <img src="static/img/profile.jpg?v=2" width="570" height="590" alt="Sheren Aulia berpose dengan kedua tangan di dekat wajah" class="w-full max-w-[26rem] lg:max-w-none lg:w-[30rem] mx-auto rounded-t-full">
+    </div>
+</section>
+
+        
+<section id="tentang" class="py-20 lg:py-24 scroll-mt-20">
+    <div class="max-w-6xl mx-auto px-6 grid lg:grid-cols-[20rem_1fr] gap-x-12 gap-y-8">
+        <h2 class="text-4xl md:text-5xl font-semibold tracking-tight ">Tentang saya</h2>
+        <div class="max-w-[42rem] text-lg space-y-5">
+            <p>
+                Saya <strong>Sheren Aulia Azahra</strong>, mahasiswa aktif S1 Teknologi Informasi di <strong>Telkom University</strong>. Didorong oleh rasa ingin tahu yang mendalam, saya sangat antusias mengeksplorasi arsitektur jaringan, infrastruktur modern, dan teknologi terkini.
+            </p>
+            <p>
+                Minat utama saya berpusat pada <strong>Networking dan DevOps</strong>, khususnya dalam pemanfaatan Software-Defined Networking (SDN) serta teknologi Cloud. Bagi saya, ini adalah ruang yang tepat untuk mengaplikasikan kemampuan teknis dan analitis guna membangun infrastruktur sistem yang andal dan efisien.
+            </p>
+            <div class="flex flex-wrap items-center gap-x-6 gap-y-4 pt-3">
+                <a href="static/assets/cv.pdf" target="_blank" rel="noopener" class="inline-block bg-bata text-white font-semibold rounded-full px-7 py-3 hover:bg-marun transition-colors">Unduh CV</a>
+                <a href="static/assets/portopdf.pdf" target="_blank" rel="noopener" class="font-semibold underline underline-offset-4 hover:text-bata">Unduh portofolio (PDF)</a>
             </div>
         </div>
     </div>
 </section>
 
-<script>
-document.addEventListener("DOMContentLoaded", function() {
-    const container = document.getElementById('tentang-container');
-    let globalDelay = 0;
-    
-    function processNode(node) {
-        if (node.nodeType === Node.TEXT_NODE) {
-            const text = node.textContent;
-            if (text.trim().length === 0) return; // Skip empty whitespace nodes
-            
-            const fragment = document.createDocumentFragment();
-            for (let i = 0; i < text.length; i++) {
-                const span = document.createElement('span');
-                // Gunakan spasi normal agar text-justify bisa bekerja meregangkan spasi
-                span.textContent = text[i];
-                // Jangan animasikan spasi kosong beruntun secara berlebihan
-                if (text[i] !== '\n' && text[i] !== ' ') {
-                    const isPunct = /[.,!?;:]/.test(text[i]);
-                    span.className = `letter-blur-in ${isPunct ? 'inline' : 'inline-block'}`;
-                    span.style.animationDelay = `${globalDelay}s`;
-                    globalDelay += 0.008; // Jeda 8ms per huruf (dipercepat)
-                } else if (text[i] === ' ') {
-                    // Beri class untuk spasi normal agar ukurannya tidak hilang
-                    span.className = 'inline';
-                }
-                fragment.appendChild(span);
-            }
-            node.parentNode.replaceChild(fragment, node);
-        } else if (node.nodeType === Node.ELEMENT_NODE) {
-            Array.from(node.childNodes).forEach(processNode);
-        }
-    }
-    
-    // Simpan clone untuk diproses agar tidak merusak loop
-    const paragraphs = Array.from(container.querySelectorAll('p'));
-    paragraphs.forEach(p => {
-        Array.from(p.childNodes).forEach(processNode);
-    });
-
-    const observer = new IntersectionObserver((entries) => {
-        if (entries[0].isIntersecting) {
-            container.classList.add('start-blur-anim');
-            observer.disconnect();
-        }
-    }, { threshold: 0.1 });
-    
-    observer.observe(container);
-});
-</script>
-        <section id="pendidikan" class="py-24 scroll-mt-24 bg-slate-900/40 relative z-10 overflow-hidden" data-aos="fade-left" data-aos-duration="1200">
-        <div class="max-w-4xl mx-auto px-4">
-            <div class="text-center mb-16" data-aos="fade-up">
-                <h2 class="text-4xl font-bold text-textMain mb-2 font-display">Riwayat <span class="text-accent">Pendidikan</span></h2>
-                <div class="w-16 h-1 bg-accent mx-auto rounded-full"></div>
-            </div>
-
-            <!-- Timeline Container -->
-            <div class="relative border-l-4 border-accent/25 ml-4 md:ml-8" data-aos="fade-up" data-aos-delay="200">
-
-                <!-- Timeline Item 1 (Kuliah) -->
-                <div class="mb-10 ml-8 relative group">
-                    <span class="absolute -left-[42px] top-1.5 flex items-center justify-center w-8 h-8 rounded-full bg-slate-900 border-4 border-accent shadow-lg group-hover:scale-125 transition-transform duration-300"></span>
-                    <div class="glass-card rounded-2xl p-6 shadow-sm hover:shadow-lg hover:shadow-accent/20 transition-all duration-300 transform group-hover:-translate-y-1">
-                        <div class="flex flex-col md:flex-row md:items-center justify-between mb-2">
-                            <h3 class="text-xl font-bold text-textMain">Universitas Telkom</h3>
-                            <span class="text-accent font-semibold bg-slate-800/60 px-3 py-1 rounded-full text-sm mt-2 md:mt-0 w-fit font-mono">2024 - Sekarang</span>
-                        </div>
-                        <h4 class="text-lg text-textMuted font-medium mb-3">S1 Teknologi Informasi</h4>
-                    </div>
+        <section id="pendidikan" class="bg-white pt-20 lg:pt-24 pb-10 scroll-mt-20">
+    <div class="max-w-6xl mx-auto px-6 grid lg:grid-cols-[20rem_1fr] gap-x-12 gap-y-8">
+        <h2 class="text-4xl md:text-5xl font-semibold tracking-tight ">Riwayat pendidikan</h2>
+        <ul class="divide-y divide-pink">
+            <li class="py-6 first:pt-1 flex flex-col sm:flex-row sm:justify-between gap-x-8 gap-y-1">
+                <div>
+                    <h3 class="text-2xl font-semibold">Universitas Telkom</h3>
+                    <p class="text-lg">S1 Teknologi Informasi</p>
                 </div>
-
-                <!-- Timeline Item 2 (SMA/SMK) -->
-                <div class="mb-10 ml-8 relative group">
-                    <span class="absolute -left-[42px] top-1.5 flex items-center justify-center w-8 h-8 rounded-full bg-slate-900 border-4 border-accent2 shadow-lg group-hover:scale-125 transition-transform duration-300"></span>
-                    <div class="glass-card rounded-2xl p-6 shadow-sm hover:shadow-lg hover:shadow-accent2/20 transition-all duration-300 transform group-hover:-translate-y-1">
-                        <div class="flex flex-col md:flex-row md:items-center justify-between mb-2">
-                            <h3 class="text-xl font-bold text-textMain">SMAN 1 Indramayu</h3>
-                            <span class="text-accent2 font-semibold bg-slate-800/60 px-3 py-1 rounded-full text-sm mt-2 md:mt-0 w-fit font-mono">2021 - 2024</span>
-                        </div>
-                        <h4 class="text-lg text-textMuted font-medium mb-3">Jurusan MIPA</h4>
-                    </div>
+                <p class="text-bata font-semibold sm:pt-1 whitespace-nowrap">2024 - Sekarang</p>
+            </li>
+            <li class="py-6 flex flex-col sm:flex-row sm:justify-between gap-x-8 gap-y-1">
+                <div>
+                    <h3 class="text-2xl font-semibold">SMAN 1 Indramayu</h3>
+                    <p class="text-lg">Jurusan MIPA</p>
                 </div>
+                <p class="text-bata font-semibold sm:pt-1 whitespace-nowrap">2021 - 2024</p>
+            </li>
+        </ul>
+    </div>
+</section>
 
-            </div>
-        </div>
-    </section>
-
-        <section id="pengalaman" class="py-24 scroll-mt-24 relative z-10 overflow-hidden" data-aos="fade-up" data-aos-duration="1200">
-        <div class="max-w-4xl mx-auto px-4">
-            <div class="text-center mb-16" data-aos="fade-up">
-                <h2 class="text-4xl font-bold text-textMain mb-2 font-display">Pengalaman <span class="text-accent">Saya</span></h2>
-                <div class="w-16 h-1 bg-accent mx-auto rounded-full"></div>
-            </div>
-
-            <div class="relative border-l-4 border-accent/25 ml-4 md:ml-8" data-aos="fade-up" data-aos-delay="200">
-
-                <!-- Timeline Item (NetSchool) -->
-                <div class="mb-10 ml-8 relative group">
-                    <span class="absolute -left-[42px] top-1.5 flex items-center justify-center w-8 h-8 rounded-full bg-slate-900 border-4 border-cyan-400 shadow-lg group-hover:scale-125 transition-transform duration-300"></span>
-                    <div class="glass-card rounded-2xl p-6 shadow-sm hover:shadow-lg hover:shadow-cyan-400/20 transition-all duration-300 transform group-hover:-translate-y-1">
-                        <div class="flex flex-col md:flex-row md:items-center justify-between mb-2">
-                            <h3 class="text-xl font-bold text-textMain">NetSchool</h3>
-                            <span class="text-cyan-400 font-semibold bg-slate-800/60 px-3 py-1 rounded-full text-sm mt-2 md:mt-0 w-fit font-mono">2025 - 2026</span>
-                        </div>
-                        <h4 class="text-lg text-textMuted font-medium mb-3">Adaptive Network Laboratory</h4>
-                        <ul class="list-disc list-inside text-textMuted text-sm space-y-1">
-                            <li>NetSchool 2025: mempelajari dasar jaringan komputer, Linux, dan Python.</li>
-                            <li>NetSchool 2026: mengajar Python.</li>
-                        </ul>
-                    </div>
+        <section id="pengalaman" class="bg-white pt-10 pb-20 lg:pb-24 scroll-mt-20">
+    <div class="max-w-6xl mx-auto px-6 grid lg:grid-cols-[20rem_1fr] gap-x-12 gap-y-8">
+        <h2 class="text-4xl md:text-5xl font-semibold tracking-tight ">Pengalaman</h2>
+        <ul class="divide-y divide-pink">
+            <li class="py-6 first:pt-1 flex flex-col sm:flex-row sm:justify-between gap-x-8 gap-y-1">
+                <div>
+                    <h3 class="text-2xl font-semibold">NetSchool</h3>
+                    <p class="text-lg">Adaptive Network Laboratory</p>
+                    <ul class="list-disc pl-5 mt-3 space-y-1">
+                        <li>NetSchool 2025: mempelajari dasar jaringan komputer, Linux, dan Python.</li>
+                        <li>NetSchool 2026: mengajar Python.</li>
+                    </ul>
                 </div>
+                <p class="text-bata font-semibold sm:pt-1 whitespace-nowrap">2025 - 2026</p>
+            </li>
+        </ul>
+    </div>
+</section>
 
+        
+<section id="keahlian" class="bg-sage py-20 lg:py-24 scroll-mt-20">
+    <div class="max-w-6xl mx-auto px-6">
+        <h2 class="text-4xl md:text-5xl font-semibold tracking-tight mb-12">Keahlian teknis</h2>
+        <div class="grid md:grid-cols-2 gap-x-16 gap-y-12">
+            <div>
+                <h3 class="text-2xl font-semibold mb-5">Networking &amp; SDN</h3>
+                <ul class="flex flex-wrap gap-x-7 gap-y-5">
+                    <li class="flex items-center gap-2.5"><svg class="h-9 w-9 text-bata" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="16" y="16" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="9" y="2" width="6" height="6" rx="1"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3M12 12V8"/></svg><span>SDN</span></li>
+                    <li class="flex items-center gap-2.5"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" alt="" class="h-9 w-9 object-contain"><span>Linux</span></li>
+                    <li class="flex items-center gap-2.5"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg" alt="" class="h-9 w-9 object-contain"><span>Bash</span></li>
+                </ul>
             </div>
-        </div>
-    </section>
-
-    
-<section id="keahlian" class="py-24 scroll-mt-24 relative z-10 overflow-hidden" data-aos="fade-up" data-aos-duration="1000">
-    <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[400px] bg-gradient-to-r from-accent/20 to-accent2/20 blur-3xl -z-10 rounded-full"></div>
-
-    <div class="w-full text-center mb-16">
-        <h2 class="text-4xl font-bold text-textMain mb-2 font-display">Keahlian <span class="text-accent">Teknis</span></h2>
-        <div class="w-16 h-1 bg-accent mx-auto rounded-full mb-12"></div>
-
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto px-4">
-
-            <div class="bg-slate-900/60 backdrop-blur-lg border border-slate-700/50 rounded-3xl p-8 relative group hover:-translate-y-2 transition-all duration-300 shadow-lg hover:shadow-2xl border-t-4 border-t-accent flex flex-col items-center justify-center min-h-[200px]">
-                <h3 class="text-2xl font-bold text-textMain mb-8">Networking & SDN</h3>
-
-                <div class="flex flex-wrap justify-center items-center gap-6">
-                    <svg xmlns="http://www.w3.org/2000/svg" class="h-14 w-14 text-accent group-hover:scale-110 transition-transform duration-300 drop-shadow-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" title="Network Architecture">
-                        <rect x="16" y="16" width="6" height="6" rx="1"></rect>
-                        <rect x="2" y="16" width="6" height="6" rx="1"></rect>
-                        <rect x="9" y="2" width="6" height="6" rx="1"></rect>
-                        <path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"></path>
-                        <path d="M12 12V8"></path>
-                    </svg>
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" alt="Linux" class="h-14 w-auto group-hover:scale-110 transition-transform duration-300 drop-shadow-[0_0_8px_rgba(250,204,21,0.3)]" title="Linux">
-                    <i class="devicon-bash-plain text-[56px] text-emerald-400 drop-shadow-[0_0_8px_rgba(52,211,153,0.5)] transition-transform duration-300 group-hover:scale-110" title="Bash Scripting"></i>
-                </div>
+            <div>
+                <h3 class="text-2xl font-semibold mb-5">System &amp; DevOps</h3>
+                <ul class="flex flex-wrap gap-x-7 gap-y-5">
+                    <li class="flex items-center gap-2.5"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ubuntu/ubuntu-original.svg" alt="" class="h-9 w-9 object-contain"><span>Ubuntu</span></li>
+                    <li class="flex items-center gap-2.5"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="" class="h-9 w-9 object-contain"><span>Docker</span></li>
+                    <li class="flex items-center gap-2.5"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="" class="h-9 w-9 object-contain"><span>Git</span></li>
+                    <li class="flex items-center gap-2.5"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="" class="h-9 w-9 object-contain"><span>VS Code</span></li>
+                </ul>
             </div>
-
-            <div class="bg-slate-900/60 backdrop-blur-lg border border-slate-700/50 rounded-3xl p-8 relative group hover:-translate-y-2 transition-all duration-300 shadow-lg hover:shadow-2xl border-t-4 border-t-cyan-400 flex flex-col items-center justify-center min-h-[200px]">
-                <h3 class="text-2xl font-bold text-textMain mb-8">System & DevOps</h3>
-                
-                <div class="flex flex-wrap justify-center items-center gap-6">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ubuntu/ubuntu-original.svg" alt="Ubuntu Linux" class="h-14 w-auto group-hover:scale-110 transition-transform duration-300 drop-shadow-[0_0_8px_rgba(234,88,12,0.5)]" title="Ubuntu">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker" class="h-14 w-auto group-hover:scale-110 transition-transform duration-300 drop-shadow-[0_0_8px_rgba(56,189,248,0.5)]" title="Docker">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="VS Code" class="h-14 w-auto group-hover:scale-110 transition-transform duration-300 drop-shadow-[0_0_8px_rgba(37,99,235,0.4)]" title="VS Code">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" class="h-14 w-auto group-hover:scale-110 transition-transform duration-300 drop-shadow-[0_0_8px_rgba(240,80,50,0.4)]" title="Git">
-                </div>
+            <div>
+                <h3 class="text-2xl font-semibold mb-5">Programming &amp; Backend</h3>
+                <ul class="flex flex-wrap gap-x-7 gap-y-5">
+                    <li class="flex items-center gap-2.5"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="" class="h-9 w-9 object-contain"><span>Python</span></li>
+                    <li class="flex items-center gap-2.5"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original.svg" alt="" class="h-9 w-9 object-contain"><span>Go</span></li>
+                    <li class="flex items-center gap-2.5"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" alt="" class="h-9 w-9 object-contain"><span>C++</span></li>
+                    <li class="flex items-center gap-2.5"><i class="devicon-django-plain text-[36px] leading-none text-[#0c4b33]" aria-hidden="true"></i><span>Django</span></li>
+                    <li class="flex items-center gap-2.5"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" alt="" class="h-9 w-9 object-contain"><span>Laravel</span></li>
+                </ul>
             </div>
-
-            <div class="bg-slate-900/60 backdrop-blur-lg border border-slate-700/50 rounded-3xl p-8 relative group hover:-translate-y-2 transition-all duration-300 shadow-lg hover:shadow-2xl border-t-4 border-t-accent2 flex flex-col items-center justify-center min-h-[200px]">
-                <h3 class="text-2xl font-bold text-textMain mb-8">Programming & Backend</h3>
-                
-                <div class="flex flex-wrap justify-center items-center gap-6">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" class="h-14 w-auto group-hover:scale-110 transition-transform duration-300 drop-shadow-[0_0_8px_rgba(250,204,21,0.4)]" title="Python">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original-wordmark.svg" alt="Go" class="h-14 w-auto group-hover:scale-110 transition-transform duration-300 drop-shadow-[0_0_8px_rgba(34,211,238,0.4)]" title="Go">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" alt="C++" class="h-14 w-auto group-hover:scale-110 transition-transform duration-300 drop-shadow-[0_0_8px_rgba(37,99,235,0.4)]" title="C++">
-                    <i class="devicon-django-plain text-[56px] text-[#44b78b] drop-shadow-[0_0_8px_rgba(68,183,139,0.5)] transition-transform duration-300 group-hover:scale-110" title="Django"></i>
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" alt="Laravel" class="h-14 w-auto group-hover:scale-110 transition-transform duration-300 drop-shadow-[0_0_8px_rgba(255,45,32,0.4)]" title="Laravel">
-                </div>
+            <div>
+                <h3 class="text-2xl font-semibold mb-5">IoT &amp; Embedded</h3>
+                <ul class="flex flex-wrap gap-x-7 gap-y-5">
+                    <li class="flex items-center gap-2.5"><img src="static/img/espressif.svg" alt="" class="h-9 w-9 object-contain"><span>ESP32</span></li>
+                    <li class="flex items-center gap-2.5"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-original.svg" alt="" class="h-9 w-9 object-contain"><span>Arduino</span></li>
+                    <li class="flex items-center gap-2.5"><img src="static/img/nodered.svg" alt="" class="h-9 w-9 object-contain"><span>Node-RED</span></li>
+                </ul>
             </div>
-
-            <div class="bg-slate-900/60 backdrop-blur-lg border border-slate-700/50 rounded-3xl p-8 relative group hover:-translate-y-2 transition-all duration-300 shadow-lg hover:shadow-2xl border-t-4 border-t-emerald-400 flex flex-col items-center justify-center min-h-[200px]">
-                <h3 class="text-2xl font-bold text-textMain mb-8">IoT & Embedded</h3>
-
-                <div class="flex flex-wrap justify-center items-center gap-6">
-                    <img src="static/img/espressif.svg" alt="ESP32" class="h-14 w-auto group-hover:scale-110 transition-transform duration-300 drop-shadow-[0_0_8px_rgba(231,53,44,0.4)]" title="ESP32">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-original.svg" alt="Arduino" class="h-14 w-auto group-hover:scale-110 transition-transform duration-300 drop-shadow-[0_0_8px_rgba(0,151,157,0.4)]" title="Arduino">
-                    <img src="static/img/nodered.svg" alt="Node-RED" class="h-14 w-auto group-hover:scale-110 transition-transform duration-300 drop-shadow-[0_0_8px_rgba(143,0,0,0.4)]" title="Node-RED">
-                </div>
-            </div>
-
         </div>
     </div>
 </section>
-    
-    <section id="proyek" class="py-24 scroll-mt-24 relative z-10" data-aos="zoom-in-up" data-aos-duration="1200">
-        <div class="max-w-6xl mx-auto px-4">
-            <div class="text-center mb-16" data-aos="fade-up">
-                <h2 class="text-4xl font-bold text-textMain mb-2 font-display">Proyek <span class="text-accent">Unggulan</span></h2>
-                <div class="w-16 h-1 bg-accent mx-auto rounded-full"></div>
-            </div>
 
-            <div class="flex flex-wrap justify-center gap-8">
-                
-                <!-- Riset 5G-SDN (Open5GS, UERANSIM, OVS, Ryu) -->
-                <div class="w-full md:w-[calc((100%-4rem)/3)] glass-card rounded-2xl p-6 relative group hover:-translate-y-2 transition-transform duration-300" data-aos="fade-up" data-aos-delay="100">
-                    <div class="h-40 bg-accent/10 rounded-xl mb-6 flex items-center justify-center gap-6 overflow-hidden p-4">
-                        <svg class="h-20 w-20 text-accent group-hover:scale-110 transition-transform duration-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.9 16.1a10 10 0 0 1 0-14.2M7.8 13.2a6 6 0 0 1 0-8.4M16.2 4.8a6 6 0 0 1 0 8.4M19.1 1.9a10 10 0 0 1 0 14.2"/><circle cx="12" cy="9" r="2"/><path d="M12 11l-4 11M12 11l4 11M9.5 18h5"/></svg>
-                        <span class="text-4xl font-extrabold text-textMain">5G</span>
-                    </div>
-                    <span class="text-xs font-bold text-accent bg-accent/10 px-2 py-1 rounded-full mb-3 inline-block font-mono">Network/SDN</span>
-                    <h3 class="text-xl font-bold text-textMain mb-3">Riset 5G-SDN</h3>
-                    <p class="text-textMuted text-sm">Integrasi jaringan inti 5G Open5GS dan simulator UERANSIM di Docker dengan Open vSwitch (OVS) dan controller Ryu, dijalankan dalam satu VM.</p>
+        
+<section id="proyek" class="py-20 lg:py-24 scroll-mt-20">
+    <div class="max-w-6xl mx-auto px-6">
+        <h2 class="text-4xl md:text-5xl font-semibold tracking-tight mb-12">Proyek</h2>
+        <div class="grid md:grid-cols-6 gap-6">
+            <article class="md:col-span-6 lg:col-span-4 bg-bata text-white rounded-3xl overflow-hidden grid sm:grid-cols-2">
+                <div class="p-8 flex flex-col">
+                    <h3 class="text-4xl font-semibold tracking-tight">Dompetku</h3>
+                    <p class="text-pink mb-3">Web dengan Laravel</p>
+                    <p>Aplikasi manajemen keuangan pribadi berbasis Laravel dan MySQL, dengan pencatatan multi-dompet, limit anggaran, laporan PDF, dan bot Telegram.</p>
+                    <p class="mt-auto pt-6 flex flex-wrap items-center gap-x-6 gap-y-4">
+                        <a href="https://web-production-d7f8e3d6.up.railway.app" target="_blank" rel="noopener" class="inline-block bg-pink text-marun font-semibold rounded-full px-7 py-3 hover:bg-white transition-colors">Coba demo</a>
+                        <a href="https://github.com/shrlyza22/Dompetku" target="_blank" rel="noopener" class="font-semibold underline underline-offset-4 decoration-2 hover:no-underline">Source code</a>
+                    </p>
                 </div>
-
-                <!-- Dompetku (Laravel) -->
-                <div class="w-full md:w-[calc((100%-4rem)/3)] glass-card rounded-2xl p-6 relative group hover:-translate-y-2 transition-transform duration-300" data-aos="fade-up" data-aos-delay="200">
-                    <div class="h-40 bg-accent2/10 rounded-xl mb-6 overflow-hidden">
-                        <img src="static/img/dompetku.jpg" alt="Tampilan dashboard Dompetku" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-300">
-                    </div>
-                    <span class="text-xs font-bold text-accent2 bg-accent2/10 px-2 py-1 rounded-full mb-3 inline-block font-mono">Web/Laravel</span>
-                    <h3 class="text-xl font-bold text-textMain mb-3">Dompetku</h3>
-                    <p class="text-textMuted text-sm mb-4">Aplikasi manajemen keuangan pribadi berbasis Laravel dan MySQL, dengan pencatatan multi-dompet, limit anggaran, laporan PDF, dan bot Telegram.</p>
-                    <div class="flex flex-wrap gap-x-5 gap-y-2">
-                        <a href="https://web-production-d7f8e3d6.up.railway.app" target="_blank" class="inline-flex items-center gap-2 text-accent font-semibold hover:text-accent2 transition-colors">Coba Demo</a>
-                        <a href="https://github.com/shrlyza22/Dompetku" target="_blank" class="inline-flex items-center gap-2 text-accent font-semibold hover:text-accent2 transition-colors">
-                            <i class="devicon-github-original text-xl"></i> Source Code
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Penyiram Tanaman Otomatis (ESP32, Node-RED) -->
-                <div class="w-full md:w-[calc((100%-4rem)/3)] glass-card rounded-2xl p-6 relative group hover:-translate-y-2 transition-transform duration-300" data-aos="fade-up" data-aos-delay="300">
-                    <div class="h-40 bg-emerald-400/10 rounded-xl mb-6 flex items-center justify-center gap-6 overflow-hidden p-4">
-                        <img src="static/img/espressif.svg" alt="ESP32 (Espressif)" class="h-20 w-auto group-hover:scale-110 transition-transform duration-300">
-                        <img src="static/img/nodered.svg" alt="Node-RED" class="h-20 w-auto group-hover:scale-110 transition-transform duration-300">
-                    </div>
-                    <span class="text-xs font-bold text-emerald-400 bg-emerald-400/10 px-2 py-1 rounded-full mb-3 inline-block font-mono">IoT</span>
-                    <h3 class="text-xl font-bold text-textMain mb-3">Penyiram Tanaman Otomatis</h3>
-                    <p class="text-textMuted text-sm">Sistem penyiraman tanaman otomatis berbasis ESP32 yang dilengkapi dashboard Node-RED.</p>
-                </div>
-
-                <!-- SDN, Ryu, Mininet -->
-                <div class="w-full md:w-[calc((100%-4rem)/3)] glass-card rounded-2xl p-6 relative group hover:-translate-y-2 transition-transform duration-300" data-aos="fade-up" data-aos-delay="100">
-                    <div class="h-40 bg-accent/10 rounded-xl mb-6 flex flex-col items-center justify-center gap-2 overflow-hidden p-2">
-                        <img src="static/img/ryu.png" alt="Ryu Logo" class="h-14 w-auto group-hover:scale-110 transition-transform duration-300 object-contain">
-                        <img src="static/img/mininet.png" alt="Mininet Logo" class="h-10 w-auto group-hover:scale-110 transition-transform duration-300 object-contain">
-                    </div>
-                    <span class="text-xs font-bold text-accent bg-accent/10 px-2 py-1 rounded-full mb-3 inline-block font-mono">Network/SDN</span>
-                    <h3 class="text-xl font-bold text-textMain mb-3">Implementasi SDN (Ryu & Mininet)</h3>
-                    <p class="text-textMuted text-sm mb-4">Simulasi dan implementasi Software Defined Networking (SDN) menggunakan arsitektur controller Ryu dan Mininet untuk mengelola topologi jaringan.</p>
-                    <a href="https://hackmd.io/@pw69oc8DQC24u8J4Fwx-fQ/B19w99VJzl" target="_blank" class="inline-flex items-center gap-2 text-accent font-semibold hover:text-accent2 transition-colors">
-                        <svg class="w-6 h-6 fill-current" viewBox="0 0 208 128"><path d="M30 98V30h20l20 25 20-25h20v68H90V59L70 84 50 59v39H30zm125 0l-30-33h20V30h20v35h20l-30 33z"/></svg>
-                        Baca di HackMD
-                    </a>
-                </div>
-
-                <!-- Django & Docker -->
-                <div class="w-full md:w-[calc((100%-4rem)/3)] glass-card rounded-2xl p-6 relative group hover:-translate-y-2 transition-transform duration-300" data-aos="fade-up" data-aos-delay="200">
-                    <div class="h-40 bg-cyan-400/10 rounded-xl mb-6 flex items-center justify-center gap-4 overflow-hidden p-4">
-                        <i class="devicon-django-plain text-[80px] text-[#44b78b] drop-shadow-[0_0_12px_rgba(68,183,139,0.6)] transition-transform duration-300 group-hover:scale-110"></i>
-                    </div>
-                    <span class="text-xs font-bold text-cyan-400 bg-cyan-400/10 px-2 py-1 rounded-full mb-3 inline-block font-mono">Backend/Monitoring</span>
-                    <h3 class="text-xl font-bold text-textMain mb-3">Website Monitoring Jaringan</h3>
-                    <p class="text-textMuted text-sm mb-4">Membangun sistem monitoring jaringan berbasis website menggunakan framework Django yang diintegrasikan dengan environment Docker.</p>
-                    <a href="https://github.com/shrlyza22/Final-Project-Netdev.git" target="_blank" class="inline-flex items-center gap-2 text-accent font-semibold hover:text-accent2 transition-colors">
-                        <i class="devicon-github-original text-xl"></i> Lihat Source Code
-                    </a>
-                </div>
-
-                <!-- Docker -->
-                <div class="w-full md:w-[calc((100%-4rem)/3)] glass-card rounded-2xl p-6 relative group hover:-translate-y-2 transition-transform duration-300" data-aos="fade-up" data-aos-delay="300">
-                    <div class="h-40 bg-accent2/10 rounded-xl mb-6 flex items-center justify-center overflow-hidden p-4">
-                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker Logo" class="h-24 w-auto group-hover:scale-110 transition-transform duration-300 drop-shadow-[0_0_12px_rgba(56,189,248,0.6)]">
-                    </div>
-                    <span class="text-xs font-bold text-accent2 bg-accent2/10 px-2 py-1 rounded-full mb-3 inline-block font-mono">DevOps/Containerization</span>
-                    <h3 class="text-xl font-bold text-textMain mb-3">Learning Containerization</h3>
-                    <p class="text-textMuted text-sm mb-4">Dokumentasi komprehensif mengenai perjalanan belajar Docker dan arsitektur Django, dicatat secara mendetail menggunakan HackMD.</p>
-                    <a href="https://hackmd.io/@shrlyza22/ByO8lBqUWg" target="_blank" class="inline-flex items-center gap-2 text-accent font-semibold hover:text-accent2 transition-colors">
-                        <svg class="w-6 h-6 fill-current" viewBox="0 0 208 128"><path d="M30 98V30h20l20 25 20-25h20v68H90V59L70 84 50 59v39H30zm125 0l-30-33h20V30h20v35h20l-30 33z"/></svg>
-                        Baca di HackMD
-                    </a>
-                </div>
-
-            </div>
-
-            <!-- CTA Button Portofolio PDF -->
-            <div class="mt-16 text-center" data-aos="fade-up" data-aos-delay="400">
-                <a href="static/assets/portopdf.pdf" target="_blank" class="btn-shimmer inline-flex items-center justify-center gap-3 bg-gradient-to-r from-accent to-accent2 text-white font-bold text-lg py-4 px-10 rounded-full shadow-xl hover:shadow-accent/30 transition-all duration-300 transform hover:-translate-y-2">
-                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
-                    Lihat Portofolio Lengkap (PDF)
-                </a>
-            </div>
+                <img src="static/img/dompetku.jpg" alt="Dashboard Dompetku dengan ringkasan saldo dan grafik pengeluaran" class="w-full h-56 sm:h-full min-h-[20rem] object-cover object-left-top">
+            </article>
+            <article class="md:col-span-6 lg:col-span-2 bg-marun text-blush rounded-3xl p-8 flex flex-col">
+                <div class="flex items-center gap-4 h-14 mb-6"><svg class="h-14 w-14 text-pink" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.9 16.1a10 10 0 0 1 0-14.2M7.8 13.2a6 6 0 0 1 0-8.4M16.2 4.8a6 6 0 0 1 0 8.4M19.1 1.9a10 10 0 0 1 0 14.2"/><circle cx="12" cy="9" r="2"/><path d="M12 11l-4 11M12 11l4 11M9.5 18h5"/></svg></div>
+                <h3 class="text-2xl font-semibold leading-tight">Riset 5G-SDN</h3>
+                <p class="opacity-80 mb-3">Network dan SDN</p>
+                <p>Integrasi jaringan inti 5G Open5GS dan simulator UERANSIM di Docker dengan Open vSwitch (OVS) dan controller Ryu, dijalankan dalam satu VM.</p>
+            </article>
+            <article class="md:col-span-3 bg-sage rounded-3xl p-8 flex flex-col">
+                <div class="flex items-center gap-4 h-14 mb-6"><img src="static/img/espressif.svg" alt="ESP32" class="h-14 w-auto"><img src="static/img/nodered.svg" alt="Node-RED" class="h-14 w-auto"></div>
+                <h3 class="text-2xl font-semibold leading-tight">Penyiram Tanaman Otomatis</h3>
+                <p class="opacity-80 mb-3">IoT</p>
+                <p>Sistem penyiraman tanaman otomatis berbasis ESP32 yang dilengkapi dashboard Node-RED.</p>
+            </article>
+            <article class="md:col-span-3 bg-white rounded-3xl p-8 flex flex-col">
+                <div class="flex items-center gap-4 h-14 mb-6"><img src="static/img/ryu.png" alt="Ryu" class="h-14 w-auto"><img src="static/img/mininet.png" alt="Mininet" class="h-10 w-auto"></div>
+                <h3 class="text-2xl font-semibold leading-tight">Implementasi SDN (Ryu &amp; Mininet)</h3>
+                <p class="opacity-80 mb-3">Network dan SDN</p>
+                <p>Simulasi dan implementasi Software Defined Networking (SDN) menggunakan arsitektur controller Ryu dan Mininet untuk mengelola topologi jaringan.</p>
+                <p class="mt-auto pt-5"><a href="https://hackmd.io/@pw69oc8DQC24u8J4Fwx-fQ/B19w99VJzl" target="_blank" rel="noopener" class="font-semibold underline underline-offset-4 decoration-2 hover:no-underline">Baca di HackMD</a></p>
+            </article>
+            <article class="md:col-span-3 bg-white rounded-3xl p-8 flex flex-col">
+                <div class="flex items-center gap-4 h-14 mb-6"><i class="devicon-django-plain text-[56px] leading-none text-[#0c4b33]" aria-hidden="true"></i></div>
+                <h3 class="text-2xl font-semibold leading-tight">Website Monitoring Jaringan</h3>
+                <p class="opacity-80 mb-3">Backend dan monitoring</p>
+                <p>Membangun sistem monitoring jaringan berbasis website menggunakan framework Django yang diintegrasikan dengan environment Docker.</p>
+                <p class="mt-auto pt-5"><a href="https://github.com/shrlyza22/Final-Project-Netdev.git" target="_blank" rel="noopener" class="font-semibold underline underline-offset-4 decoration-2 hover:no-underline">Lihat source code</a></p>
+            </article>
+            <article class="md:col-span-3 bg-white rounded-3xl p-8 flex flex-col">
+                <div class="flex items-center gap-4 h-14 mb-6"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker" class="h-14 w-auto"></div>
+                <h3 class="text-2xl font-semibold leading-tight">Learning Containerization</h3>
+                <p class="opacity-80 mb-3">DevOps dan containerization</p>
+                <p>Dokumentasi komprehensif mengenai perjalanan belajar Docker dan arsitektur Django, dicatat secara mendetail menggunakan HackMD.</p>
+                <p class="mt-auto pt-5"><a href="https://hackmd.io/@shrlyza22/ByO8lBqUWg" target="_blank" rel="noopener" class="font-semibold underline underline-offset-4 decoration-2 hover:no-underline">Baca di HackMD</a></p>
+            </article>
         </div>
-    </section>
-        <section id="kontak" class="py-24 scroll-mt-24 bg-slate-900/40 relative z-10" data-aos="flip-up" data-aos-duration="1200">
-        <div class="max-w-3xl mx-auto px-4 text-center" data-aos="fade-up">
-            <h2 class="text-4xl font-bold text-textMain mb-2 font-display">Mari Terhubung<span class="text-accent"> Denganku!</span></h2>
-            <div class="w-16 h-1 bg-accent mx-auto rounded-full mb-8"></div>
-            <div class="glass-card rounded-3xl p-10">
-                <p class="text-textMuted text-lg mb-8">Tertarik untuk kolaborasi atau ada pertanyaan soal proyekku? Jangan ragu buat sapa aku ya!</p>
-                <div class="flex flex-col sm:flex-row flex-wrap justify-center items-stretch sm:items-center gap-4">
-                    <a href="https://www.linkedin.com/in/shrlyza/" target="_blank" class="btn-shimmer flex justify-center items-center gap-2 bg-[#0A66C2] hover:bg-[#004182] text-white font-bold py-3 px-8 rounded-full shadow-lg shadow-blue-300/50 transition duration-300 transform hover:-translate-y-1">
-                        <i class="devicon-linkedin-plain"></i> LinkedIn
-                    </a>
-                    <a href="mailto:sherenauliaazahra@gmail.com" class="btn-shimmer flex justify-center items-center gap-2 bg-[#EA4335] text-white font-bold py-3 px-8 rounded-full hover:bg-[#C5221F] hover:shadow-lg hover:shadow-red-300/50 transition duration-300 transform hover:-translate-y-1">
-                        <svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 fill-current inline-block"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg> Gmail
-                    </a>
-                    <a href="https://github.com/shrlyza22" target="_blank" class="btn-shimmer flex justify-center items-center gap-2 bg-gray-800 text-white font-bold py-3 px-8 rounded-full shadow-lg shadow-gray-500/50 hover:bg-black transition duration-300 transform hover:-translate-y-1">
-                        <i class="devicon-github-original"></i> GitHub
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
+        <p class="mt-12">
+            <a href="static/assets/portopdf.pdf" target="_blank" rel="noopener" class="inline-block bg-bata text-white font-semibold rounded-full px-7 py-3 hover:bg-marun transition-colors">Lihat portofolio lengkap (PDF)</a>
+        </p>
+    </div>
+</section>
 
-    <footer class="py-3 text-center text-textMuted text-sm relative z-5 font-mono">
-        <p>&copy; 2026 Sheren Aulia Azahra. Build with Django & Tailwind.</p>
+        <section id="kontak" class="bg-marun text-blush pt-20 lg:pt-24 pb-20 scroll-mt-20">
+    <div class="max-w-6xl mx-auto px-6">
+        <h2 class="text-5xl md:text-7xl font-semibold tracking-tight leading-none mb-6">Mari terhubung</h2>
+        <p class="text-lg max-w-[34rem] mb-9">Tertarik untuk kolaborasi atau ada pertanyaan soal proyekku? Jangan ragu buat sapa aku ya!</p>
+        <div class="flex flex-wrap gap-4">
+            <a href="mailto:sherenauliaazahra@gmail.com" class="inline-block bg-pink text-marun font-semibold rounded-full px-7 py-3 hover:bg-white transition-colors">Kirim email</a>
+            <a href="https://www.linkedin.com/in/shrlyza/" target="_blank" rel="noopener" class="inline-block border-2 border-pink rounded-full px-7 py-3 font-semibold hover:bg-pink hover:text-marun transition-colors">LinkedIn</a>
+            <a href="https://github.com/shrlyza22" target="_blank" rel="noopener" class="inline-block border-2 border-pink rounded-full px-7 py-3 font-semibold hover:bg-pink hover:text-marun transition-colors">GitHub</a>
+        </div>
+    </div>
+</section>
+
+    </main>
+
+    <footer class="bg-marun text-pink text-center text-sm px-6 pb-8">
+        <p>&copy; 2026 Sheren Aulia Azahra. Dibuat dengan Django dan Tailwind.</p>
     </footer>
-
-    <!-- AOS JS -->
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script src="static/script.js?v=1.4"></script>
-    </body>
+</body>
 </html>

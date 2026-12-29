@@ -5,74 +5,55 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Portofolio Sheren Aulia">
+    <meta name="theme-color" content="#431a1f">
     <title>Portofolio | Sheren Aulia</title>
-    
+
     <script src="https://cdn.tailwindcss.com"></script>
-
-    <script defer src="https://cdn.jsdelivr.net/npm/@alpinejs/intersect@3.x.x/dist/cdn.min.js"></script>
-    <!-- Google Fonts: Inter with multiple weights (300 to 900) -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-    <!-- Devicon for real tech logos -->
-    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
-
-    <!-- Alpine.js -->
-    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
-
     <script>
         tailwind.config = {
             theme: {
                 extend: {
                     colors: {
-                        accent: '#818cf8',
-                        accent2: '#fb7185',
-                        textMain: '#e2e8f0',
-                        textMuted: '#94a3b8',
+                        marun: '#431a1f',
+                        bata: '#74303a',
+                        pink: '#f5b8c0',
+                        blush: '#fbeced',
+                        sage: '#dfe8d9',
+                        daun: '#465c40',
                     },
                     fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                        display: ['Inter', 'sans-serif'],
-                        mono: ['Inter', 'sans-serif'],
-                        signature: ['Inter', 'sans-serif'],
+                        sans: ['"Instrument Sans"', 'sans-serif'],
                     }
                 }
             }
         }
     </script>
-    <link rel="stylesheet" href="{% static 'style.css' %}?v=2.0">
-    <!-- AOS CSS -->
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&display=swap" rel="stylesheet">
+    <!-- Devicon untuk logo teknologi -->
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+    <link rel="stylesheet" href="{% static 'style.css' %}?v=3.0">
+
+    <!-- Alpine.js untuk menu di HP -->
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
 </head>
-<body class="font-sans overflow-x-hidden text-textMain relative bg-slate-950">
-    <!-- Efek Latar Belakang: Dark Network Grid + Aurora Glow -->
-    <div class="fixed inset-0 z-0 overflow-hidden pointer-events-none bg-slate-950">
-        <!-- Grid teknis halus -->
-        <div class="absolute inset-0 opacity-[0.35]" style="background-image: linear-gradient(rgba(148,163,184,0.12) 1px, transparent 1px), linear-gradient(90deg, rgba(148,163,184,0.12) 1px, transparent 1px); background-size: 44px 44px;"></div>
-
-        <!-- Aurora glow blobs (Indigo -> Rose signature) -->
-        <div class="aurora-blob w-[36rem] h-[36rem] bg-accent/25 top-[-12%] left-[-10%]" style="animation-duration: 26s;"></div>
-        <div class="aurora-blob w-[32rem] h-[32rem] bg-accent2/20 bottom-[-15%] right-[-10%]" style="animation-duration: 32s; animation-delay: -8s;"></div>
-        <div class="aurora-blob w-[24rem] h-[24rem] bg-cyan-400/10 top-[45%] left-[55%]" style="animation-duration: 38s; animation-delay: -4s;"></div>
-
-        <!-- Dynamic DevOps Canvas Background -->
-        <canvas id="devops-bg" class="absolute inset-0 w-full h-full opacity-75"></canvas>
-    </div>
+<body class="font-sans bg-blush text-marun text-[17px] leading-relaxed antialiased">
 
     {% include 'navbar.html' %}
-    
-    {% include 'home.html' %}
-    {% include 'tentang.html' %}
-    {% include 'pendidikan.html' %}
-    {% include 'pengalaman.html' %}
-    {% include 'keahlian.html' %}
-    {% include 'proyek.html' %}
-    {% include 'kontak.html' %}
 
-    <footer class="py-3 text-center text-textMuted text-sm relative z-5 font-mono">
-        <p>&copy; 2026 Sheren Aulia Azahra. Build with Django & Tailwind.</p>
+    <main>
+        {% include 'home.html' %}
+        {% include 'tentang.html' %}
+        {% include 'pendidikan.html' %}
+        {% include 'pengalaman.html' %}
+        {% include 'keahlian.html' %}
+        {% include 'proyek.html' %}
+        {% include 'kontak.html' %}
+    </main>
+
+    <footer class="bg-marun text-pink text-center text-sm px-6 pb-8">
+        <p>&copy; 2026 Sheren Aulia Azahra. Dibuat dengan Django dan Tailwind.</p>
     </footer>
-
-    <!-- AOS JS -->
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script src="{% static 'script.js' %}?v=1.4"></script>
-    </body>
+</body>
 </html>
