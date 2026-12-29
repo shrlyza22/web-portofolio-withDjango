@@ -152,6 +152,17 @@
         });
     }
 
+    // Simulasi tingkat akses Zero Trust, angka dari hasil uji di makalah
+    const zta = $('.zta');
+    if (zta) {
+        const skor = [90, 69, 38], tombol = $$('button', zta), angka = $('.zta-skor span', zta);
+        tombol.forEach((b, i) => b.addEventListener('click', () => {
+            zta.dataset.tingkat = i;
+            angka.textContent = skor[i];
+            tombol.forEach(t => t.setAttribute('aria-pressed', t === b));
+        }));
+    }
+
     // Sorot kategori keahlian
     const kategori = $$('.kategori'), keping = $$('.keping');
     kategori.forEach(b => b.addEventListener('click', () => {

@@ -33,7 +33,7 @@
 
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&family=Gabarito:wght@600..900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="static/style.css?v=9.0">
+    <link rel="stylesheet" href="static/style.css?v=10.0">
 
     <!-- Alpine.js untuk menu di HP -->
     <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
@@ -192,7 +192,21 @@
 <section id="proyek" class="renda bg-blush pt-24 lg:pt-32 pb-24 lg:pb-32 scroll-mt-10">
     <div class="max-w-6xl mx-auto px-4 sm:px-6">
         <h2 class="text-4xl md:text-5xl font-semibold tracking-tight mb-10 px-2 sm:px-0">Proyek</h2>
-        <article class="panel bg-ceri text-white" style="--n:0">
+        <article class="panel bg-pink" style="--n:0">
+            <div class="panel-isi">
+                <div class="panel-teks">
+                    <h3>Zero Trust untuk Jaringan SDN</h3>
+                    <p class="opacity-80 mb-4">Riset, makalah ICCEREC 2026, penulis pertama</p>
+                    <p class="max-w-[32rem]">Setiap akses ke jaringan dinilai dari identitas, konteks, dan perilaku pengguna. Skornya menentukan akses penuh, terbatas, atau ditolak, lalu diterapkan otomatis sebagai aturan OpenFlow.</p>
+                    <ul class="tag" aria-label="Teknologi"><li>OpenDaylight</li><li>OpenFlow</li><li>Open vSwitch</li><li>Mininet</li></ul>
+                </div>
+                <div class="panel-gambar"><div class="zta" data-tingkat="0">
+<div class="zta-pilih" role="group" aria-label="Pilih kondisi pengguna"><button type="button" aria-pressed="true">Penuh</button><button type="button" aria-pressed="false">Terbatas</button><button type="button" aria-pressed="false">Ditolak</button></div>
+<p class="zta-skor"><span>90</span> skor kepercayaan</p>
+<ul><li><span>Layanan server</span><b></b></li><li><span>Layanan IoT</span><b></b></li></ul></div></div>
+            </div>
+        </article>
+        <article class="panel bg-ceri text-white" style="--n:1">
             <div class="panel-isi">
                 <div class="panel-teks">
                     <h3>Dompetku</h3>
@@ -204,12 +218,12 @@
                 <div class="panel-gambar"><img src="static/img/dompetku.jpg" alt="Dashboard Dompetku dengan ringkasan saldo dan grafik pengeluaran" class="layar"></div>
             </div>
         </article>
-        <article class="panel bg-marun text-blush" style="--n:1">
+        <article class="panel bg-marun text-blush" style="--n:2">
             <div class="panel-isi">
                 <div class="panel-teks">
                     <h3>Riset 5G-SDN</h3>
                     <p class="opacity-80 mb-4">Network dan SDN</p>
-                    <p class="max-w-[32rem]">Integrasi jaringan inti 5G Open5GS dan simulator UERANSIM di Docker dengan Open vSwitch (OVS) dan controller Ryu, dijalankan dalam satu VM.</p>
+                    <p class="max-w-[32rem]">Integrasi jaringan inti 5G Open5GS dan simulator UERANSIM di Docker dengan Open vSwitch (OVS) dan controller Ryu.</p>
                     <ul class="tag" aria-label="Teknologi"><li>Open5GS</li><li>UERANSIM</li><li>Docker</li><li>OVS</li><li>Ryu</li></ul>
                 </div>
                 <div class="panel-gambar"><svg viewBox="0 0 460 300" class="topologi" role="img" aria-label="Alur paket dari UERANSIM lewat OVS ke Open5GS, dikendalikan controller Ryu">
@@ -220,7 +234,7 @@
 <g fill="#fbeced" font-size="17" font-weight="600" text-anchor="middle"><text x="230" y="66">Ryu</text><text x="70" y="276">UERANSIM</text><text x="230" y="276">OVS</text><text x="390" y="276">Open5GS</text></g></svg></div>
             </div>
         </article>
-        <article class="panel bg-sage" style="--n:2">
+        <article class="panel bg-sage" style="--n:3">
             <div class="panel-isi">
                 <div class="panel-teks">
                     <h3>Penyiram Tanaman Otomatis</h3>
@@ -236,7 +250,7 @@
 <button type="button" class="siram">Siram tanaman</button></div></div>
             </div>
         </article>
-        <article class="panel bg-pink" style="--n:3">
+        <article class="panel bg-pink" style="--n:4">
             <div class="panel-isi">
                 <div class="panel-teks">
                     <h3>Implementasi SDN (Ryu &amp; Mininet)</h3>
@@ -248,7 +262,7 @@
                 <div class="panel-gambar"><div class="ryu"><img src="static/img/ryu.png" alt="Logo Ryu"><img src="static/img/mininet.png" alt="Mininet"></div></div>
             </div>
         </article>
-        <article class="panel bg-white" style="--n:4">
+        <article class="panel bg-white" style="--n:5">
             <div class="panel-isi">
                 <div class="panel-teks">
                     <h3>Website Monitoring Jaringan</h3>
@@ -260,7 +274,7 @@
                 <div class="panel-gambar"><div class="duet"><img src="static/img/logo/django.svg" alt="Django"><img src="static/img/logo/docker.svg" alt="Docker"></div></div>
             </div>
         </article>
-        <article class="panel bg-ceri text-white" style="--n:5">
+        <article class="panel bg-ceri text-white" style="--n:6">
             <div class="panel-isi">
                 <div class="panel-teks">
                     <h3>Learning Containerization</h3>
@@ -316,6 +330,6 @@
 
 
     <script src="static/vendor/matter.min.js"></script>
-    <script src="static/script.js?v=9.0"></script>
+    <script src="static/script.js?v=10.0"></script>
 </body>
 </html>
